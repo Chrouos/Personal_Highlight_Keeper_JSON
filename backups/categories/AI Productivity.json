@@ -1,0 +1,220 @@
+{
+  "type": "highlight-keeper-bulk",
+  "version": 2,
+  "category": "AI Productivity",
+  "pages": [
+    {
+      "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "title": "The Organizational AI Gap - by Ethan Mollick",
+      "tags": [
+        "Organizational AI",
+        "Multi-Agent System",
+        "Agent Skills",
+        "Human-AI Collaboration",
+        "Organizational Design",
+        "AI Productivity"
+      ],
+      "entries": [
+        {
+          "color": "#fff5b8",
+          "createdAt": 1796105573777,
+          "id": "hk-1796105573760-51554",
+          "note": "測試",
+          "range": {
+            "anchors": {
+              "createdAt": 1796105573760,
+              "end": {
+                "css": "div.container > div.single-post > div.pencraft.pc-display-contents > article.typography.newsletter-post > div.post-header > h1.post-title.published",
+                "textOffset": 25
+              },
+              "quote": {
+                "exact": "The Organizational AI Gap",
+                "prefix": "\n\n        \n\n        One Useful ThingUpgrade to paidTranslate",
+                "suffix": "Single-player AIs in a multiplayer worldEthan Mollick8 hours"
+              },
+              "start": {
+                "css": "div.container > div.single-post > div.pencraft.pc-display-contents > article.typography.newsletter-post > div.post-header > h1.post-title.published",
+                "textOffset": 0
+              },
+              "version": 1
+            },
+            "endOffset": 0,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/h3[1]",
+            "startOffset": 0,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/h1[1]/text()[1]",
+            "text": "The Organizational AI Gap"
+          },
+          "text": "The Organizational AI Gap",
+          "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap"
+        }
+      ],
+      "note": {
+        "context": "AI 已經讓少數員工的生產力大幅提升，卻沒有同步提升整間企業的生產力，反而引發部門衝突、權責混亂與管理問題。\n\n作者認為根本原因在於 AI 主要是為個人工作（Single-player）設計，而企業的價值來自多人協作（Multiplayer），兩者之間存在結構性落差。\n\n為了解決這個問題，作者提出四種組織導入模式，分別從團隊成員、共享技能、自主化工廠與組織作業系統切入，探討 AI 如何融入或重構企業。\n\n現有研究與實際案例顯示，AI 已具備一定的任務執行與自主協作能力，但仍不擅長理解人類組織中的權責、人際關係與文化，部分模式也仍處於探索階段。\n\n作者最後區分自動化（Automation）與產能擴張（Expansion），指出前者可以依靠個人完成，後者則需要組織共同改變。若無法解決多人協作問題，企業可能只能透過削減成本取得 AI 效益。",
+        "formatVersion": 2,
+        "generatedAt": 1796104982029,
+        "guideHighlights": [
+          {
+            "color": "#ece3fa",
+            "extra": "",
+            "kind": "passage",
+            "reason": "個別員工擁有 AI，不代表企業具備整體 AI 能力。\n=> 建立個人生產力與組織生產力之間的落差。",
+            "source": "",
+            "text": "Today, a company where 10,000 people each have a powerful AI simply has 10,000 private AI accounts. There is no organizational advantage.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "依 AI 的角色與組織變革程度建立分類框架。\n=> 提供理解四種多人協作模式的共同基礎。",
+            "source": "",
+            "text": "I think of these as AI as an entity and AI as a tool. The second dimension is whether the approach is sustaining or disruptive. A sustaining approach keeps roughly the organizational structure you already have. A disruptive one deeply changes the nature of the organization.",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "AI 能完成任務，卻不一定理解組織中的潛規則。\n=> 解釋為何強大的 AI 助手不一定是好的團隊成員。",
+            "source": "",
+            "text": "They can be very good at solving the stated task while missing the unstated social rules around it. They don’t really get the subtleties of hierarchy and who gets to decide what is done.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "AI 應具有團隊共同認可的角色與職責。\n=> 嘗試解決 AI 的權責、歸屬與信任問題。",
+            "source": "",
+            "text": "I do think there is a better version of this quadrant: an AI that belongs to the team, with a role the team has actually agreed on.",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "共享 Skills 能將組織知識融入個人的 AI 工作。\n=> 不改變組織架構，也能建立部分協作效益。",
+            "source": "",
+            "text": "Each use looks single-player, but it has multiplayer baked in as the skill library encourages the AI to do things in the way your organization prefers, presumably giving you a source of competitive advantage.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "Skills 需要由員工、實驗團隊與管理者共同治理。\n=> 說明共享知識庫本身也需要組織協作機制。",
+            "source": "",
+            "text": "The Crowd, the people doing the work, know which skills are worth writing. A Lab has to test them, cut them, and keep them current. Leadership has to decide what the library is for.",
+            "unavailable": false
+          },
+          {
+            "color": "#fff5b8",
+            "extra": "",
+            "kind": "passage",
+            "reason": "Skills 的長期價值可能轉向組織知識與文化。\n=> 模型能力提升後，企業專屬 Context 可能更加重要。",
+            "source": "",
+            "text": "I suspect that the durable value of skills will increasingly come from giving the AI guidance on how to work with an organizations systems and culture.",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "明確目標與驗收機制有助於多 Agent 協作。\n=> 解釋自主化工廠在特定任務中可行的原因。",
+            "source": "",
+            "text": "Agent swarms can be easier to coordinate when they share a clear objective and a way to test whether they have succeeded.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "透過任務分派、人類介入與全局監督建立分工。\n=> 補足自主 Agent 系統缺乏組織治理的問題。",
+            "source": "",
+            "text": "We already have delegators in agentic workflows: an agent orchestrates and delegates the work. We could also add a facilitator, whose job is to decide when to bring in a person. And we should add an auditor with an organizational point-of-view, something like a superego for the swarm, watching for bad behavior that only shows up across the whole system.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "將 AI 作為企業資訊流與工作分配的基礎設施。\n=> 從局部任務自動化延伸至整體組織重構。",
+            "source": "",
+            "text": "Everything in the company is wired into a few very smart models. Information flows up to leaders, instructions flow down, and the AI assigns work to people and builds the workflows.",
+            "unavailable": false
+          },
+          {
+            "color": "#fff5b8",
+            "extra": "",
+            "kind": "passage",
+            "reason": "擴大企業產能需要組織協調，而非個人效率。\n=> 區分降低人力成本與創造額外產值的不同條件。",
+            "source": "",
+            "text": "Expansion is a multiplayer problem. It takes coordination and organizational work, not brilliant individual action.",
+            "unavailable": false
+          },
+          {
+            "color": "#fff5b8",
+            "extra": "",
+            "kind": "passage",
+            "reason": "AI 自主工作的進步速度超過人機協作能力。\n=> 回到全文主線，指出組織 AI 落差尚未獲得解決。",
+            "source": "",
+            "text": "The agents are getting better at working without us faster than they are getting better at working with us, and the AI labs understand single-player work far better than multiplayer.",
+            "unavailable": false
+          }
+        ],
+        "guideTerms": [
+          {
+            "color": "#ffe6cc",
+            "explanation": "讓多人與 AI 在共同的組織環境中協作。\n例子：不同部門透過 AI 共享資訊並協調任務。\n在本文：核心問題，作者提出四種可能的實現模式。",
+            "kind": "term",
+            "reason": "讓多人與 AI 在共同的組織環境中協作。\n例子：不同部門透過 AI 共享資訊並協調任務。\n在本文：核心問題，作者提出四種可能的實現模式。",
+            "text": "multiplayer",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "explanation": "團隊共同掌握誰知道什麼、誰擅長什麼。\n例子：遇到法規問題時，知道應該詢問哪位同事。\n在本文：AI 團隊成員的理想定位，尚未充分驗證。",
+            "kind": "term",
+            "reason": "團隊共同掌握誰知道什麼、誰擅長什麼。\n例子：遇到法規問題時，知道應該詢問哪位同事。\n在本文：AI 團隊成員的理想定位，尚未充分驗證。",
+            "text": "transactive memory system",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "explanation": "由 AI Agents 自主完成整個工作任務。\n例子：多個 Agents 自行分工開發軟體。\n在本文：已有軟體開發案例，但適用範圍仍有限。",
+            "kind": "term",
+            "reason": "由 AI Agents 自主完成整個工作任務。\n例子：多個 Agents 自行分工開發軟體。\n在本文：已有軟體開發案例，但適用範圍仍有限。",
+            "text": "dark factory",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "explanation": "AI 主導工作，必要時主動尋求人類協助。\n例子：Agent 遇到權限問題時向主管取得核准。\n在本文：作者提出的協作模式，仍缺乏成熟實作。",
+            "kind": "term",
+            "reason": "AI 主導工作，必要時主動尋求人類協助。\n例子：Agent 遇到權限問題時向主管取得核准。\n在本文：作者提出的協作模式，仍缺乏成熟實作。",
+            "text": "twilight factory",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "explanation": "透過 AI 突破傳統管理者的資訊處理限制。\n例子：主管透過 AI 掌握各地工廠的營運異常。\n在本文：已有初步案例，但完整組織形態仍未知。",
+            "kind": "term",
+            "reason": "透過 AI 突破傳統管理者的資訊處理限制。\n例子：主管透過 AI 掌握各地工廠的營運異常。\n在本文：已有初步案例，但完整組織形態仍未知。",
+            "text": "infinite span of control",
+            "unavailable": false
+          }
+        ],
+        "model": "chatgpt-web",
+        "provider": "chatgpt",
+        "unlocatedHighlights": [],
+        "unlocatedTerms": [],
+        "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap"
+      },
+      "mindmap": {
+        "generatedAt": 1796104982050,
+        "outline": "# The Organizational AI Gap\n- 組織 AI 落差\n  - 個人生產力提升\n    - 小型高效率團隊\n    - 部門權責衝突\n  - 單人與多人模式\n    - 獨立 AI 帳號\n    - 缺乏組織效益\n- 四種 Multiplayer 模式\n  - 分類維度\n    - AI 的角色\n      - 工作參與者\n      - 共用基礎設施\n    - 組織變革程度\n      - 維持既有架構\n      - 重構組織架構\n  - AI 團隊成員\n    - 角色定位\n      - 權限與職責\n      - 團隊共同認可\n    - 社會互動限制\n      - 階級與潛規則\n      - 信任與忠誠\n    - 團隊共享記憶\n  - 共享 Skills\n    - 組織知識共享\n    - 技能庫治理\n      - Leadership\n      - Lab\n      - Crowd\n    - 模型能力提升\n      - 操作指令價值下降\n      - 組織文化價值提升\n  - 自主化工廠\n    - Dark Factory\n      - Agent 自主協作\n      - 明確目標與驗收\n    - Twilight Factory\n      - 人類專業知識\n      - 人類授權介入\n    - Agent 角色分工\n      - Delegator\n      - Facilitator\n      - Auditor\n  - 組織作業系統\n    - 整合企業資訊\n    - 資訊與指令流動\n    - 無限管理幅度\n    - 管理階層重構\n- Multiplayer 的挑戰\n  - 人際工作仍是弱點\n  - 企業取得 AI 效益\n    - Automation\n      - 個人即可執行\n      - 降低人力成本\n    - Expansion\n      - 需要組織協調\n      - 擴大企業產出\n  - 自主能力與協作落差\n    - 自主能力快速提升\n    - 人機協作發展落後",
+        "title": "The Organizational AI Gap"
+      }
+    }
+  ]
+}
