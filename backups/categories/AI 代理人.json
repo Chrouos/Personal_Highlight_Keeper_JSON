@@ -1649,7 +1649,7 @@
     },
     {
       "url": "https://www.aboutamazon.com/amazon-ergo",
-      "title": "亞馬遜 Ergo 新品上市：一款快速、經濟實惠的開放式重量訓練器",
+      "title": "Introducing Amazon Ergo: A fast, cost-effective open-weights model",
       "tags": [
         "大型語言模型",
         "開源模型",
@@ -2371,6 +2371,20 @@
         "generatedAt": 1796185905778,
         "outline": "# Amazon Ergo\n- 模型定位\n  - 企業 Agent\n  - 軟體工程\n  - 開放權重\n- 模型評測\n  - 公開 Benchmark\n    - 程式開發\n    - 科學與機器學習\n    - 專業工作\n  - 企業內部評測\n    - 未見過的任務\n    - 長程任務能力\n    - 程式碼品質\n  - 任務成本\n    - 完成時間\n    - 單次費用\n- 自主任務執行\n  - 程式開發\n    - 西洋棋遊戲\n    - 黑洞光線模擬\n    - 傅立葉轉換\n    - 流量限制函式庫\n  - 專業工作\n    - 發票審核\n    - 客服郵件分類\n- 推理效率\n  - 軟硬體協同設計\n    - Trainium3\n      - 400+ TPS\n    - Trainium3SR\n      - 2200 TPS\n  - 部署方式\n    - Amazon Bedrock\n    - SGLang\n    - vLLM\n    - SageMaker AI\n- 模型訓練\n  - 訓練基礎設施\n    - 容錯能力\n    - 位元級確定性\n    - 96% goodput\n  - MoE 架構\n    - 1.1T 總參數\n    - 55B 啟用參數\n    - 1M Context Window\n  - 運算效率\n    - 固定 Loss\n    - 訓練算力比較\n    - 未公開評估資料\n  - Scaling Laws\n    - 小模型擬合\n    - 大模型效能預測\n    - 實際 Loss 驗證\n- 安全與隱私\n  - 有害內容\n  - Agent 行為\n    - 危險操作確認\n    - 惡意指令防護\n  - 隱私保護\n    - 零資料保留\n    - 自行部署責任\n- 模型授權與未來\n  - 商業使用\n  - 微調與重新散布\n  - 可接受使用政策\n  - 更大型模型",
         "title": "Amazon Ergo"
+      },
+      "readingDesk": {
+        "cards": [
+          {
+            "collapsed": false,
+            "id": "article-context",
+            "text": "",
+            "type": "context",
+            "x": 1206.3,
+            "y": 153.246
+          }
+        ],
+        "updatedAt": 1796202538646,
+        "version": 1
       }
     },
     {

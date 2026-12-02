@@ -24794,6 +24794,143 @@
       "mindmap": null
     },
     {
+      "url": "https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search",
+      "title": "How Pinterest Built LLM-Powered Search in 20 Languages With Minimal Training",
+      "tags": [],
+      "entries": [
+        {
+          "color": "#fff5b8",
+          "createdAt": 1796197438457,
+          "id": "hk-1796197438437-59082",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1796197438436,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 1940
+              },
+              "quote": {
+                "exact": "Pinterest uses a powerful language model to help judge",
+                "prefix": "」指的是Pinterest上包含圖片或影片的內容。它有時會連結到外部網頁。搜尋相關性旨在衡量內容滿足搜尋查詢意圖的程度。",
+                "suffix": " if a search result is relevant. But running that model agai"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 1886
+              },
+              "version": 1
+            },
+            "endOffset": 54,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[8]/text()[1]",
+            "startOffset": 0,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[8]/text()[1]",
+            "text": "Pinterest uses a powerful language model to help judge"
+          },
+          "text": "Pinterest uses a powerful language model to help judge",
+          "url": "https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1796197486475,
+          "id": "hk-1796197486456-15883",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1796197486456,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 12016
+              },
+              "quote": {
+                "exact": "cross-encoder making useful judgments",
+                "prefix": " Teacher Needs a Smaller Student為什麼老師需要一個小的學生You can have a ",
+                "suffix": ". But every Query-Pin pair also needs joint processing.你可以使用"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 11979
+              },
+              "version": 1
+            },
+            "endOffset": 52,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[35]/text()[1]",
+            "startOffset": 15,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[35]/text()[1]",
+            "text": "cross-encoder making useful judgments"
+          },
+          "text": "cross-encoder making useful judgments",
+          "url": "https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1796197751301,
+          "id": "hk-1796197751281-44280",
+          "note": "Cross-Encoder 的限制\n必須將 Query 與候選文件一起輸入模型，才能判斷相關性。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796197751281,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 9665
+              },
+              "quote": {
+                "exact": "cross-encoder. Its main feature is that it processes the query and the candidate’s text together so that it is able to understand the relationship between the request and the content.",
+                "prefix": "會將該文字與搜尋查詢結合起來，然後將它們都傳遞給 LLM。The architecture is known as a ",
+                "suffix": "這種架構稱為交叉編碼器。它的主要特點是將查詢文字和候選文字一起處理，從而能夠理解請求和內容之間的關係。For examp"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 9482
+              },
+              "version": 1
+            },
+            "endOffset": 214,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[28]/text()[1]",
+            "startOffset": 31,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[28]/text()[1]",
+            "text": "cross-encoder. Its main feature is that it processes the query and the candidate’s text together so that it is able to understand the relationship between the request and the content."
+          },
+          "text": "cross-encoder. Its main feature is that it processes the query and the candidate’s text together so that it is able to understand the relationship between the request and the content.",
+          "url": "https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1796197807793,
+          "id": "hk-1796197807775-70584",
+          "note": "L5\t完全符合搜尋意圖\nL4\t高度相關\nL3\t部分符合需求\nL2\t主題相關，但不符合需求\nL1\t完全無關",
+          "range": {
+            "anchors": {
+              "createdAt": 1796197807774,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 4015
+              },
+              "quote": {
+                "exact": "Relevance also comes in degrees",
+                "prefix": "是估算使用者與內容互動的可能性，而相關性則評估內容是否滿足使用者的搜尋需求。這些指標可以互相補充，但它們回答的問題不同。",
+                "suffix": ". With some results, you are able to match the request close"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 3984
+              },
+              "version": 1
+            },
+            "endOffset": 31,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[14]/text()[1]",
+            "startOffset": 0,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[14]/text()[1]",
+            "text": "Relevance also comes in degrees"
+          },
+          "text": "Relevance also comes in degrees",
+          "url": "https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search"
+        }
+      ],
+      "note": null,
+      "mindmap": null
+    },
+    {
       "url": "https://blog.bytebytego.com/p/how-to-build-models-without-language",
       "title": "如何在沒有語言的情況下，利用邏輯推理構建模型 --- How to Build Models Without Language, with Logical Intelligence",
       "tags": [],
