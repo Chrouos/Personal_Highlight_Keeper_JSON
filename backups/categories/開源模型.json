@@ -3613,7 +3613,7 @@
     },
     {
       "url": "https://www.aboutamazon.com/amazon-ergo",
-      "title": "Introducing Amazon Ergo: A fast, cost-effective open-weights model",
+      "title": "亞馬遜 Ergo 新品上市：一款快速、經濟實惠的開放式重量訓練器",
       "tags": [
         "大型語言模型",
         "開源模型",
@@ -4115,6 +4115,38 @@
             "text": "We’ve designed Ergo to excel at enterprise agent and software development work while being one of the fastest and lowest-cost models available today."
           },
           "text": "We’ve designed Ergo to excel at enterprise agent and software development work while being one of the fastest and lowest-cost models available today.",
+          "url": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1796195358329,
+          "id": "hk-1796195358327-66892",
+          "note": "完全開源",
+          "range": {
+            "anchors": {
+              "createdAt": 1796195358327,
+              "end": {
+                "css": "article > div.contentContainer.block:nth-of-type(2) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
+                "textOffset": 70
+              },
+              "quote": {
+                "exact": "releasing Ergo as a fully open-weights model.",
+                "prefix": "體和軟體開發領域中脫穎而出，同時成為目前速度最快、成本最低的模型之一。We’re also excited to be ",
+                "suffix": " Customers have told us that open-weights put them in contro"
+              },
+              "start": {
+                "css": "article > div.contentContainer.block:nth-of-type(2) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
+                "textOffset": 25
+              },
+              "version": 1
+            },
+            "endOffset": 70,
+            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[2]/div[1]/span[1]/div[1]/span[1]/text()[1]",
+            "startOffset": 25,
+            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[2]/div[1]/span[1]/div[1]/span[1]/text()[1]",
+            "text": "releasing Ergo as a fully open-weights model."
+          },
+          "text": "releasing Ergo as a fully open-weights model.",
           "url": "https://www.aboutamazon.com/amazon-ergo"
         }
       ],
