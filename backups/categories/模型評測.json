@@ -4,494 +4,734 @@
   "category": "模型評測",
   "pages": [
     {
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
-      "title": "隆重介紹 Gemini 4 Carbon",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "title": "Introducing Amazon Ergo: A fast, cost-effective open-weights model",
       "tags": [
         "大型語言模型",
+        "開源模型",
         "AI 代理人",
-        "人工智慧對齊",
         "模型評測",
-        "軟體工程",
-        "資訊安全"
+        "延遲優化",
+        "成本控制"
       ],
       "entries": [
         {
-          "color": "#dff2e0",
-          "createdAt": 1795079307602,
-          "id": "hk-ai-preview-1795079307602-88242",
-          "kind": "passage",
-          "note": "AI：指定的間接提示詞注入評測中沒有成功攻擊。\n=> 提升代理處理外部資料時的安全性，但不代表全面免疫。",
+          "color": "#fff5b8",
+          "createdAt": 1796185801640,
+          "id": "hk-1796185801638-56252",
+          "note": "Amazon 於 2026/12/01 發布的 Open-weights（開放權重）推理模型，主要針對 Software Engineering 與 Agentic Workflow 設計。\n\n核心競爭力是推理速度、低成本，以及自主執行長時間、多步驟任務的能力。",
           "range": {
             "anchors": {
-              "createdAt": 1795079307601,
+              "createdAt": 1796185801638,
               "end": {
-                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(10) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
-                "textOffset": 2116
+                "css": "div#ArticlePage > div.ArticlePage-topContainer.ArticlePageContainer-null > div > div.article-header-v2.standard > div.article-header-v2__title-content",
+                "textOffset": 23
               },
               "quote": {
-                "exact": "Carbon achieves 0.0% — resisting every evaluated attack attempt.",
-                "prefix": "ection resistance with a very low 0.7% attack success rate, ",
-                "suffix": "\n  \n\n\n  \n\n  \n    \n\n\n\n\n\n  \n  \n  \n  \n  \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+                "exact": "Amazon Ergo",
+                "prefix": " for the FutureOur Data Center ApproachSubscribeIntroducing ",
+                "suffix": "A fast, cost-effective frontier open-weights model for softw"
               },
               "start": {
-                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(10) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
-                "textOffset": 2052
+                "css": "div#ArticlePage > div.ArticlePage-topContainer.ArticlePageContainer-null > div > div.article-header-v2.standard > div.article-header-v2__title-content",
+                "textOffset": 12
               },
               "version": 1
             },
-            "endOffset": 223,
-            "endXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[10]/uni-article-paragraph[1]/div[1]/ul[1]/li[5]/text()[1]",
-            "startOffset": 159,
-            "startXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[10]/uni-article-paragraph[1]/div[1]/ul[1]/li[5]/text()[1]",
-            "text": "Carbon achieves 0.0% — resisting every evaluated attack attempt."
+            "endOffset": 23,
+            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/h1[1]/text()[1]",
+            "startOffset": 12,
+            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/h1[1]/text()[1]",
+            "text": "Amazon Ergo"
           },
-          "text": "Carbon achieves 0.0% — resisting every evaluated attack attempt.",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
-        },
-        {
-          "color": "#dff2e0",
-          "createdAt": 1795079307603,
-          "id": "hk-ai-preview-1795079307603-94927",
-          "kind": "passage",
-          "note": "AI：同時減少越權操作與任務執行不足。\n=> 改善代理自主性與使用者控制權之間的平衡。",
-          "range": {
-            "anchors": {
-              "createdAt": 1795079307602,
-              "end": {
-                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(10) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
-                "textOffset": 1721
-              },
-              "quote": {
-                "exact": "Carbon simultaneously reduced overreach by 26% and under-service by 29%",
-                "prefix": "erience with Carbon.Following through without overstepping: ",
-                "suffix": " resulting in much more reliable execution of multi-step pla"
-              },
-              "start": {
-                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(10) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
-                "textOffset": 1650
-              },
-              "version": 1
-            },
-            "endOffset": 72,
-            "endXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[10]/uni-article-paragraph[1]/div[1]/ul[1]/li[4]/text()[1]",
-            "startOffset": 1,
-            "startXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[10]/uni-article-paragraph[1]/div[1]/ul[1]/li[4]/text()[1]",
-            "text": "Carbon simultaneously reduced overreach by 26% and under-service by 29%"
-          },
-          "text": "Carbon simultaneously reduced overreach by 26% and under-service by 29%",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
-        },
-        {
-          "color": "#dff2e0",
-          "createdAt": 1795079307603,
-          "id": "hk-ai-preview-1795079307603-48207",
-          "kind": "passage",
-          "note": "AI：成功作弊率降至 0%，嘗試作弊率降至 0.4%。\n=> 模型能力提升的同時，也降低了投機行為。",
-          "range": {
-            "anchors": {
-              "createdAt": 1795079307603,
-              "end": {
-                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(10) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
-                "textOffset": 839
-              },
-              "quote": {
-                "exact": "Carbon reduced successful cheating on Terminal-Bench 4.0 to 0.0%, with attempts to cheat dropping to 0.4%",
-                "prefix": "in training while ensuring high-quality coding performance. ",
-                "suffix": " — all while improving overall accuracy. In live coding envi"
-              },
-              "start": {
-                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(10) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
-                "textOffset": 734
-              },
-              "version": 1
-            },
-            "endOffset": 218,
-            "endXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[10]/uni-article-paragraph[1]/div[1]/ul[1]/li[1]/text()[1]",
-            "startOffset": 113,
-            "startXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[10]/uni-article-paragraph[1]/div[1]/ul[1]/li[1]/text()[1]",
-            "text": "Carbon reduced successful cheating on Terminal-Bench 4.0 to 0.0%, with attempts to cheat dropping to 0.4%"
-          },
-          "text": "Carbon reduced successful cheating on Terminal-Bench 4.0 to 0.0%, with attempts to cheat dropping to 0.4%",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
-        },
-        {
-          "color": "#dfeefc",
-          "createdAt": 1795079307603,
-          "id": "hk-ai-preview-1795079307603-49259",
-          "kind": "term",
-          "note": "AI：使模型行為符合人類意圖、規範與目標。\n例子：模型不透過竄改測試結果來完成程式設計任務。\n在本文：透過作弊率、越權行為等指標衡量改善程度。",
-          "range": {
-            "anchors": {
-              "createdAt": 1795079307603,
-              "end": {
-                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(10) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
-                "textOffset": 304
-              },
-              "quote": {
-                "exact": "model alignment",
-                "prefix": "t monitoring. In particular, we made significant strides in ",
-                "suffix": " with Argon, and reported its propensities to behave in an a"
-              },
-              "start": {
-                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(10) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
-                "textOffset": 289
-              },
-              "version": 1
-            },
-            "endOffset": 262,
-            "endXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[10]/uni-article-paragraph[1]/div[1]/p[1]/text()[1]",
-            "startOffset": 247,
-            "startXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[10]/uni-article-paragraph[1]/div[1]/p[1]/text()[1]",
-            "text": "model alignment"
-          },
-          "text": "model alignment",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
-        },
-        {
-          "color": "#dfeefc",
-          "createdAt": 1795079307603,
-          "id": "hk-ai-preview-1795079307603-64965",
-          "kind": "term",
-          "note": "AI：模型抵抗惡意指令干擾原始任務的能力。\n例子：忽略網頁中要求洩漏機密資料的隱藏指令。\n在本文：Carbon 抵禦了指定評測中的所有攻擊。",
-          "range": {
-            "anchors": {
-              "createdAt": 1795079307603,
-              "end": {
-                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(10) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
-                "textOffset": 208
-              },
-              "quote": {
-                "exact": "prompt-injection resilience",
-                "prefix": "rgon — combining model training, real-time misuse defenses, ",
-                "suffix": ", and chain-of-thought monitoring. In particular, we made si"
-              },
-              "start": {
-                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(10) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
-                "textOffset": 181
-              },
-              "version": 1
-            },
-            "endOffset": 166,
-            "endXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[10]/uni-article-paragraph[1]/div[1]/p[1]/text()[1]",
-            "startOffset": 139,
-            "startXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[10]/uni-article-paragraph[1]/div[1]/p[1]/text()[1]",
-            "text": "prompt-injection resilience"
-          },
-          "text": "prompt-injection resilience",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+          "text": "Amazon Ergo",
+          "url": "https://www.aboutamazon.com/amazon-ergo"
         },
         {
           "color": "#ffe6cc",
-          "createdAt": 1795079307604,
-          "id": "hk-ai-preview-1795079307604-67091",
+          "createdAt": 1796185905689,
+          "id": "hk-ai-preview-1796185905689-11759",
           "kind": "passage",
-          "note": "AI：外部資安評測是在未啟用安全限制下進行。\n=> 評測能力不一定等同實際部署時的表現。",
+          "note": "AI：自行部署與微調的安全責任由使用者承擔。\n=> 開放權重帶來控制權，也轉移了安全管理責任。",
           "range": {
             "anchors": {
-              "createdAt": 1795079307604,
+              "createdAt": 1796185905688,
               "end": {
-                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(4) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
-                "textOffset": 1188
+                "css": "article > div.contentContainer.block:nth-of-type(39) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2:nth-of-type(2)",
+                "textOffset": 231
               },
               "quote": {
-                "exact": "Carbon excels across key external benchmarks (evaluated without guardrails):",
-                "prefix": "eb 滲透測試基準測試中處於領先地位，而 Web 滲透測試是 Wiz “Scan for Good”計畫的核心功能之一。",
-                "suffix": "Carbon 在關鍵外部基準測試中表現出色（評估時未設定任何限制）：Finding real vulnerabiliti"
+                "exact": "Because the weights are open, customers who fine-tune or self-host Ergo are responsible for evaluating and safeguarding their own deployments, including protecting their own runtime data, and applying appropriate runtime controls.",
+                "prefix": "other optional layer of protection.Self-hosted deployments. ",
+                "suffix": "LicenseErgo’s weights are available under the Amazon Ergo Op"
               },
               "start": {
-                "css": "section.uni-page.uni-grid:nth-of-type(4) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text > p:nth-of-type(2) > span.notranslate.read-frog-translated-content-wrapper > span.notranslate.read-frog-translated-block-content",
-                "textOffset": 222
+                "css": "article > div.contentContainer.block:nth-of-type(39) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2:nth-of-type(2)",
+                "textOffset": 1
               },
               "version": 1
             },
-            "endOffset": 76,
-            "endXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[4]/uni-article-paragraph[1]/div[1]/p[3]/text()[1]",
-            "startOffset": 222,
-            "startXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[4]/uni-article-paragraph[1]/div[1]/p[2]/span[1]/span[1]/text()[1]",
-            "text": "Carbon excels across key external benchmarks (evaluated without guardrails):"
+            "endOffset": 231,
+            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[39]/div[1]/span[1]/div[1]/span[2]/text()[1]",
+            "startOffset": 1,
+            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[39]/div[1]/span[1]/div[1]/span[2]/text()[1]",
+            "text": "Because the weights are open, customers who fine-tune or self-host Ergo are responsible for evaluating and safeguarding their own deployments, including protecting their own runtime data, and applying appropriate runtime controls."
           },
-          "text": "Carbon excels across key external benchmarks (evaluated without guardrails):",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+          "text": "Because the weights are open, customers who fine-tune or self-host Ergo are responsible for evaluating and safeguarding their own deployments, including protecting their own runtime data, and applying appropriate runtime controls.",
+          "url": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1796185905689,
+          "id": "hk-ai-preview-1796185905689-95948",
+          "kind": "term",
+          "note": "AI：以自然對數衡量每個位元組的平均預測損失。\n例子：相同資料下，0.1559 代表比 0.1564 更低的損失。\n在本文：用來比較不同模型的 Loss 與訓練效率。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796185905689,
+              "end": {
+                "css": "p#ergo2-ladder-desc",
+                "textOffset": 124
+              },
+              "quote": {
+                "exact": "nats per byte",
+                "prefix": "one for held-out documents. Each plots loss on unseen text (",
+                "suffix": ", lower is better) against training compute on a log scale, "
+              },
+              "start": {
+                "css": "p#ergo2-ladder-desc",
+                "textOffset": 111
+              },
+              "version": 1
+            },
+            "endOffset": 124,
+            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[34]/div[1]/div[1]/div[1]/div[1]/div[1]/figure[1]/div[1]/p[1]/text()[1]",
+            "startOffset": 111,
+            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[34]/div[1]/div[1]/div[1]/div[1]/div[1]/figure[1]/div[1]/p[1]/text()[1]",
+            "text": "nats per byte"
+          },
+          "text": "nats per byte",
+          "url": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1796185905690,
+          "id": "hk-ai-preview-1796185905689-7441",
+          "kind": "passage",
+          "note": "AI：使用不同規模的小模型預測大型模型的表現。\n=> 降低直接進行大規模訓練的不確定性。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796185905689,
+              "end": {
+                "css": "article > div.contentContainer.block:nth-of-type(33) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
+                "textOffset": 114
+              },
+              "quote": {
+                "exact": "We used scaling laws to predict the performance of our largest models by fitting against a ladder of smaller ones.",
+                "prefix": "a with the same scorer. * Post-trained models.Scaling ladder",
+                "suffix": " Our intermediate and largest models match the prediction al"
+              },
+              "start": {
+                "css": "h3#scaling-ladder",
+                "textOffset": 14
+              },
+              "version": 1
+            },
+            "endOffset": 114,
+            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[33]/div[1]/span[1]/div[1]/span[1]/text()[1]",
+            "startOffset": 14,
+            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[32]/div[1]/h3[1]/text()[1]",
+            "text": "We used scaling laws to predict the performance of our largest models by fitting against a ladder of smaller ones."
+          },
+          "text": "We used scaling laws to predict the performance of our largest models by fitting against a ladder of smaller ones.",
+          "url": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1796185905690,
+          "id": "hk-ai-preview-1796185905690-34532",
+          "kind": "passage",
+          "note": "AI：評估資料經過訓練資料去重，但未對外公開。\n=> 降低資料洩漏風險，卻也限制第三方重現結果。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796185905690,
+              "end": {
+                "css": "article > div.contentContainer.block:nth-of-type(29) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2:nth-of-type(2)",
+                "textOffset": 322
+              },
+              "quote": {
+                "exact": "Neither is publicly available, and both were deduplicated against Ergo’s training data.",
+                "prefix": "predates widespread use of AI coding agents, and documents. ",
+                "suffix": "With much less training compute, Ergo’s base model has lower"
+              },
+              "start": {
+                "css": "article > div.contentContainer.block:nth-of-type(29) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2:nth-of-type(2)",
+                "textOffset": 235
+              },
+              "version": 1
+            },
+            "endOffset": 322,
+            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[29]/div[1]/span[1]/div[1]/span[2]/text()[1]",
+            "startOffset": 235,
+            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[29]/div[1]/span[1]/div[1]/span[2]/text()[1]",
+            "text": "Neither is publicly available, and both were deduplicated against Ergo’s training data."
+          },
+          "text": "Neither is publicly available, and both were deduplicated against Ergo’s training data.",
+          "url": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1796185905690,
+          "id": "hk-ai-preview-1796185905690-92165",
+          "kind": "passage",
+          "note": "AI：在相同 Loss 下比較不同模型所需的訓練算力。\n=> 說明效率倍數並不是直接比較推理速度。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796185905690,
+              "end": {
+                "css": "article > div.contentContainer.block:nth-of-type(29) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2:nth-of-type(2)",
+                "textOffset": 105
+              },
+              "quote": {
+                "exact": "Efficiency is defined as the ratio of compute necessary to achieve a fixed loss (in nats per byte, NPB).",
+                "prefix": "07.24653 (Aug 2026), Sec. 3.2 and Fig. 7.How we measure it. ",
+                "suffix": " We measure loss on two held-out datasets: code, from a snap"
+              },
+              "start": {
+                "css": "article > div.contentContainer.block:nth-of-type(29) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2:nth-of-type(2)",
+                "textOffset": 1
+              },
+              "version": 1
+            },
+            "endOffset": 105,
+            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[29]/div[1]/span[1]/div[1]/span[2]/text()[1]",
+            "startOffset": 1,
+            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[29]/div[1]/span[1]/div[1]/span[2]/text()[1]",
+            "text": "Efficiency is defined as the ratio of compute necessary to achieve a fixed loss (in nats per byte, NPB)."
+          },
+          "text": "Efficiency is defined as the ratio of compute necessary to achieve a fixed loss (in nats per byte, NPB).",
+          "url": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1796185905691,
+          "id": "hk-ai-preview-1796185905690-52712",
+          "kind": "passage",
+          "note": "AI：MoE 讓模型容量與單次運算量不必等比例增加。\n=> 大幅提高參數規模，同時控制每個 Token 的運算量。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796185905690,
+              "end": {
+                "css": "article > div.contentContainer.block:nth-of-type(24) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
+                "textOffset": 200
+              },
+              "quote": {
+                "exact": "Each token passes through only a small part of the network, so the model has 1.1 trillion parameters in total but uses only 55 billion of them for each token.",
+                "prefix": "ining.ArchitectureErgo is a mixture-of-experts transformer. ",
+                "suffix": "1.1TTotal parameters55BActive per token1MContext window, tok"
+              },
+              "start": {
+                "css": "article > div.contentContainer.block:nth-of-type(24) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
+                "textOffset": 42
+              },
+              "version": 1
+            },
+            "endOffset": 200,
+            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[24]/div[1]/span[1]/div[1]/span[1]/text()[1]",
+            "startOffset": 42,
+            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[24]/div[1]/span[1]/div[1]/span[1]/text()[1]",
+            "text": "Each token passes through only a small part of the network, so the model has 1.1 trillion parameters in total but uses only 55 billion of them for each token."
+          },
+          "text": "Each token passes through only a small part of the network, so the model has 1.1 trillion parameters in total but uses only 55 billion of them for each token.",
+          "url": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1796185905691,
+          "id": "hk-ai-preview-1796185905691-848",
+          "kind": "term",
+          "note": "AI：由多個專家網路組成，每次只啟用部分專家的模型。\n例子：1.1T 參數中，每個 Token 僅使用 55B。\n在本文：作為 Ergo 降低單次運算量的核心架構。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796185905691,
+              "end": {
+                "css": "article > div.contentContainer.block:nth-of-type(24) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
+                "textOffset": 40
+              },
+              "quote": {
+                "exact": "mixture-of-experts transformer",
+                "prefix": "ng 96% goodput throughout pretraining.ArchitectureErgo is a ",
+                "suffix": ". Each token passes through only a small part of the network"
+              },
+              "start": {
+                "css": "article > div.contentContainer.block:nth-of-type(24) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
+                "textOffset": 10
+              },
+              "version": 1
+            },
+            "endOffset": 40,
+            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[24]/div[1]/span[1]/div[1]/span[1]/text()[1]",
+            "startOffset": 10,
+            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[24]/div[1]/span[1]/div[1]/span[1]/text()[1]",
+            "text": "mixture-of-experts transformer"
+          },
+          "text": "mixture-of-experts transformer",
+          "url": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1796185905691,
+          "id": "hk-ai-preview-1796185905691-3983",
+          "kind": "passage",
+          "note": "AI：建立具容錯能力與位元級確定性的訓練設施。\n=> 降低大規模訓練過程中的無效運算。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796185905691,
+              "end": {
+                "css": "article > div.contentContainer.block:nth-of-type(22) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
+                "textOffset": 359
+              },
+              "quote": {
+                "exact": "Our pretraining infrastructure is fault-tolerant and bitwise deterministic, achieving 96% goodput throughout pretraining.",
+                "prefix": " post-trained on a mix of accelerators, including Trainium. ",
+                "suffix": "ArchitectureErgo is a mixture-of-experts transformer. Each t"
+              },
+              "start": {
+                "css": "article > div.contentContainer.block:nth-of-type(22) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
+                "textOffset": 238
+              },
+              "version": 1
+            },
+            "endOffset": 359,
+            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[22]/div[1]/span[1]/div[1]/span[1]/text()[1]",
+            "startOffset": 238,
+            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[22]/div[1]/span[1]/div[1]/span[1]/text()[1]",
+            "text": "Our pretraining infrastructure is fault-tolerant and bitwise deterministic, achieving 96% goodput throughout pretraining."
+          },
+          "text": "Our pretraining infrastructure is fault-tolerant and bitwise deterministic, achieving 96% goodput throughout pretraining.",
+          "url": "https://www.aboutamazon.com/amazon-ergo"
         },
         {
           "color": "#dff2e0",
-          "createdAt": 1795079307604,
-          "id": "hk-ai-preview-1795079307604-86111",
+          "createdAt": 1796185905691,
+          "id": "hk-ai-preview-1796185905691-77213",
           "kind": "passage",
-          "note": "AI：資安能力涵蓋漏洞偵測、驗證與修復。\n=> 模型能參與完整的資安防禦流程。",
+          "note": "AI：搭配 SRAM 專用晶片進一步加速 Token 生成。\n=> 透過異質硬體分工改善推理階段的效能。",
           "range": {
             "anchors": {
-              "createdAt": 1795079307604,
+              "createdAt": 1796185905691,
               "end": {
-                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(4) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
-                "textOffset": 304
+                "css": "article > div.contentContainer.block:nth-of-type(20) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2:nth-of-type(2)",
+                "textOffset": 285
               },
               "quote": {
-                "exact": "It achieves state-of-the-art performance across the cybersecurity defense lifecycle — vulnerability detection, validation, and remediation.",
-                "prefix": " delivers a significant leap in cybersecurity capabilities. ",
-                "suffix": "Gemini 4 Carbon 在網路安全能力方面實現了重大飛躍。它在網路安全防禦生命週期的各個階段——漏洞檢測、驗證和"
+                "exact": "Running on both chips, Ergo reaches 2,200 output tokens per second, nearly 5x its already industry-leading standard speed.",
+                "prefix": " take on work from the token generation phase of inference. ",
+                "suffix": " Turbo mode is available in limited preview, and its pricing"
               },
               "start": {
-                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(4) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
-                "textOffset": 165
+                "css": "article > div.contentContainer.block:nth-of-type(20) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2:nth-of-type(2)",
+                "textOffset": 163
               },
               "version": 1
             },
-            "endOffset": 214,
-            "endXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[4]/uni-article-paragraph[1]/div[1]/p[1]/text()[1]",
-            "startOffset": 75,
-            "startXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[4]/uni-article-paragraph[1]/div[1]/p[1]/text()[1]",
-            "text": "It achieves state-of-the-art performance across the cybersecurity defense lifecycle — vulnerability detection, validation, and remediation."
+            "endOffset": 285,
+            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[20]/div[1]/span[1]/div[1]/span[2]/text()[1]",
+            "startOffset": 163,
+            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[20]/div[1]/span[1]/div[1]/span[2]/text()[1]",
+            "text": "Running on both chips, Ergo reaches 2,200 output tokens per second, nearly 5x its already industry-leading standard speed."
           },
-          "text": "It achieves state-of-the-art performance across the cybersecurity defense lifecycle — vulnerability detection, validation, and remediation.",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+          "text": "Running on both chips, Ergo reaches 2,200 output tokens per second, nearly 5x its already industry-leading standard speed.",
+          "url": "https://www.aboutamazon.com/amazon-ergo"
         },
         {
           "color": "#dfeefc",
-          "createdAt": 1795079307604,
-          "id": "hk-ai-preview-1795079307604-91024",
+          "createdAt": 1796185905692,
+          "id": "hk-ai-preview-1796185905692-64126",
           "kind": "passage",
-          "note": "AI：模型設計著重於持續執行多步驟代理任務。\n=> 從單次問答轉向長時間自主解決問題。",
+          "note": "AI：透過模型、硬體與軟體的協同設計提高速度。\n=> 推理優化不只依賴模型架構，也涉及基礎設施。",
           "range": {
             "anchors": {
-              "createdAt": 1795079307604,
+              "createdAt": 1796185905691,
               "end": {
-                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(2) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
-                "textOffset": 204
+                "css": "article > div.contentContainer.block:nth-of-type(18) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
+                "textOffset": 358
               },
               "quote": {
-                "exact": "Carbon is built for sustained agentic workflows.",
-                "prefix": " to take on much harder, long-horizon engineering problems, ",
-                "suffix": " Internally, our teams have seen Carbon run for days to pers"
+                "exact": "Ergo’s speed comes from co-designing the model, hardware, and software.",
+                "prefix": "a fraction of the cost of models with similar capabilities. ",
+                "suffix": "\nOn Amazon BedrockUse on Amazon Bedrock\n\nPrice per million t"
               },
               "start": {
-                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(2) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
-                "textOffset": 156
+                "css": "article > div.contentContainer.block:nth-of-type(18) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
+                "textOffset": 287
               },
               "version": 1
             },
-            "endOffset": 116,
-            "endXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[2]/uni-article-paragraph[1]/div[1]/p[1]/text()[1]",
-            "startOffset": 68,
-            "startXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[2]/uni-article-paragraph[1]/div[1]/p[1]/text()[1]",
-            "text": "Carbon is built for sustained agentic workflows."
+            "endOffset": 358,
+            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[18]/div[1]/span[1]/div[1]/span[1]/text()[1]",
+            "startOffset": 287,
+            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[18]/div[1]/span[1]/div[1]/span[1]/text()[1]",
+            "text": "Ergo’s speed comes from co-designing the model, hardware, and software."
           },
-          "text": "Carbon is built for sustained agentic workflows.",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+          "text": "Ergo’s speed comes from co-designing the model, hardware, and software.",
+          "url": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1796185905692,
+          "id": "hk-ai-preview-1796185905692-8897",
+          "kind": "passage",
+          "note": "AI：能自主探索問題、執行任務並驗證結果。\n=> 展現模型作為 AI Agent 的核心能力。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796185905692,
+              "end": {
+                "css": "article > div.contentContainer.block:nth-of-type(15) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
+                "textOffset": 136
+              },
+              "quote": {
+                "exact": "Ergo can carry out long, multi-step tasks autonomously: it explores the problem, verifies its work, and stops once the task is complete.",
+                "prefix": "go50% faster and 10% lower cost vs Kimi K3.1 ProErgo at work",
+                "suffix": " Engineers can hand it a design document and get a working f"
+              },
+              "start": {
+                "css": "h2#ergo-at-work",
+                "textOffset": 12
+              },
+              "version": 1
+            },
+            "endOffset": 136,
+            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[15]/div[1]/span[1]/div[1]/span[1]/text()[1]",
+            "startOffset": 12,
+            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[14]/div[1]/h2[1]/text()[1]",
+            "text": "Ergo can carry out long, multi-step tasks autonomously: it explores the problem, verifies its work, and stops once the task is complete."
+          },
+          "text": "Ergo can carry out long, multi-step tasks autonomously: it explores the problem, verifies its work, and stops once the task is complete.",
+          "url": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1796185905693,
+          "id": "hk-ai-preview-1796185905692-21647",
+          "kind": "passage",
+          "note": "AI：除了答題能力，也比較完成任務的時間與成本。\n=> 將模型評估延伸至實際部署的經濟效益。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796185905692,
+              "end": {
+                "css": "article > div.contentContainer.block:nth-of-type(12) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
+                "textOffset": 153
+              },
+              "quote": {
+                "exact": "On AI SWE, it averages 14.3 minutes and $1.41 per task: 50% faster than Kimi K3.1 Pro, at about 10% lower cost.",
+                "prefix": "d cells: our runs.Ergo is also faster and cheaper per task. ",
+                "suffix": "Ergo leads on speed and cost in this comparisonAI SWE (FMR-B"
+              },
+              "start": {
+                "css": "article > div.contentContainer.block:nth-of-type(12) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
+                "textOffset": 42
+              },
+              "version": 1
+            },
+            "endOffset": 153,
+            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[12]/div[1]/span[1]/div[1]/span[1]/text()[1]",
+            "startOffset": 42,
+            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[12]/div[1]/span[1]/div[1]/span[1]/text()[1]",
+            "text": "On AI SWE, it averages 14.3 minutes and $1.41 per task: 50% faster than Kimi K3.1 Pro, at about 10% lower cost."
+          },
+          "text": "On AI SWE, it averages 14.3 minutes and $1.41 per task: 50% faster than Kimi K3.1 Pro, at about 10% lower cost.",
+          "url": "https://www.aboutamazon.com/amazon-ergo"
         },
         {
           "color": "#dfeefc",
-          "createdAt": 1795079307604,
-          "id": "hk-ai-preview-1795079307604-71668",
-          "kind": "term",
-          "note": "AI：模型跨越長時間與多個步驟完成複雜任務的能力。\n例子：持續分析大型程式碼庫，直到找到並修復錯誤。\n在本文：Google 內部觀察到 Carbon 能持續執行數天。",
+          "createdAt": 1796185905693,
+          "id": "hk-ai-preview-1796185905693-81327",
+          "kind": "passage",
+          "note": "AI：使用未參與訓練的真實企業任務評估模型。\n=> 補充公開 Benchmark 無法完整反映的實務能力。",
           "range": {
             "anchors": {
-              "createdAt": 1795079307604,
+              "createdAt": 1796185905693,
               "end": {
-                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(2) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
-                "textOffset": 60
+                "css": "article > div.contentContainer.block:nth-of-type(5) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
+                "textOffset": 310
               },
               "quote": {
-                "exact": "long-horizon",
-                "prefix": "  \n\n\n  \n    Improving coding and reasoning for challenging, ",
-                "suffix": " tasks提高應對具有挑戰性的長期任務的編碼和推理能力Designed to take on much harder,"
+                "exact": "These are held-out tasks: their data is kept out of training, so we believe they are the most objective measure of how Ergo will perform on the varied, real problems customers use AI to solve.",
+                "prefix": "ss Amazon’s businesses, ranging from retail to chip design. ",
+                "suffix": " On this held-out set, Ergo outperforms every open-weights m"
               },
               "start": {
-                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(2) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
-                "textOffset": 48
+                "css": "article > div.contentContainer.block:nth-of-type(5) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
+                "textOffset": 118
               },
               "version": 1
             },
-            "endOffset": 60,
-            "endXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[2]/uni-article-paragraph[1]/div[1]/h2[1]/text()[1]",
-            "startOffset": 48,
-            "startXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[2]/uni-article-paragraph[1]/div[1]/h2[1]/text()[1]",
-            "text": "long-horizon"
+            "endOffset": 310,
+            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[5]/div[1]/span[1]/div[1]/span[1]/text()[1]",
+            "startOffset": 118,
+            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[5]/div[1]/span[1]/div[1]/span[1]/text()[1]",
+            "text": "These are held-out tasks: their data is kept out of training, so we believe they are the most objective measure of how Ergo will perform on the varied, real problems customers use AI to solve."
           },
-          "text": "long-horizon",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+          "text": "These are held-out tasks: their data is kept out of training, so we believe they are the most objective measure of how Ergo will perform on the varied, real problems customers use AI to solve.",
+          "url": "https://www.aboutamazon.com/amazon-ergo"
         },
         {
-          "color": "#dfeefc",
-          "createdAt": 1795079307605,
-          "id": "hk-ai-preview-1795079307604-70532",
-          "kind": "term",
-          "note": "AI：限制模型產生或執行不當行為的安全機制。\n例子：阻止模型執行未經授權的系統操作。\n在本文：外部資安評測未啟用這些安全機制。",
+          "color": "#ece3fa",
+          "createdAt": 1796185905693,
+          "id": "hk-ai-preview-1796185905693-98386",
+          "kind": "passage",
+          "note": "AI：同時追求企業 Agent 能力、推理速度與低成本。\n=> 確立模型定位，而非單純追求最高 Benchmark。",
           "range": {
             "anchors": {
-              "createdAt": 1795079307604,
+              "createdAt": 1796185905693,
               "end": {
-                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
-                "textOffset": 1735
+                "css": "article > div.contentContainer.block > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
+                "textOffset": 241
               },
               "quote": {
-                "exact": "guardrails",
-                "prefix": "Program. We’re continuing to gather feedback and iterate on ",
-                "suffix": " before making Carbon available to developers, businesses, a"
+                "exact": "We’ve designed Ergo to excel at enterprise agent and software development work while being one of the fastest and lowest-cost models available today.",
+                "prefix": "Ergo, an agentic reasoning model built for real-world work. ",
+                "suffix": "We’re also excited to be releasing Ergo as a fully open-weig"
               },
               "start": {
-                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
-                "textOffset": 1725
+                "css": "article > div.contentContainer.block > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
+                "textOffset": 92
               },
               "version": 1
             },
-            "endOffset": 63,
-            "endXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[1]/uni-article-paragraph[1]/div[1]/p[4]/text()[2]",
-            "startOffset": 53,
-            "startXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[1]/uni-article-paragraph[1]/div[1]/p[4]/text()[2]",
-            "text": "guardrails"
+            "endOffset": 241,
+            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[1]/div[1]/span[1]/div[1]/span[1]/text()[1]",
+            "startOffset": 92,
+            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[1]/div[1]/span[1]/div[1]/span[1]/text()[1]",
+            "text": "We’ve designed Ergo to excel at enterprise agent and software development work while being one of the fastest and lowest-cost models available today."
           },
-          "text": "guardrails",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+          "text": "We’ve designed Ergo to excel at enterprise agent and software development work while being one of the fastest and lowest-cost models available today.",
+          "url": "https://www.aboutamazon.com/amazon-ergo"
         },
         {
           "color": "#fff5b8",
-          "createdAt": 1795079307605,
-          "id": "hk-ai-preview-1795079307605-12683",
-          "kind": "passage",
-          "note": "AI：Carbon 以 59 分取得綜合智慧指標第一名。\n=> 建立模型整體能力提升的量化證據。",
+          "createdAt": 1796195358329,
+          "id": "hk-1796195358327-66892",
+          "note": "完全開源",
           "range": {
             "anchors": {
-              "createdAt": 1795079307605,
+              "createdAt": 1796195358327,
               "end": {
-                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
-                "textOffset": 307
+                "css": "article > div.contentContainer.block:nth-of-type(2) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
+                "textOffset": 70
               },
               "quote": {
-                "exact": "Carbon ranks #1 on the recently updated v5.0 of Artificial Analysis Intelligence Index at 59.",
-                "prefix": "，我們宣布推出下一代前沿機型：Gemini 4 Carbon，這是我們最強大的機型，擁有最先進的網路安全和長遠發展能力。",
-                "suffix": " It shows significant gains across coding and agentic tasks "
+                "exact": "releasing Ergo as a fully open-weights model.",
+                "prefix": "體和軟體開發領域中脫穎而出，同時成為目前速度最快、成本最低的模型之一。We’re also excited to be ",
+                "suffix": " Customers have told us that open-weights put them in contro"
               },
               "start": {
-                "css": "section.uni-page.uni-grid > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text > p > span.notranslate.read-frog-translated-content-wrapper > span.notranslate.read-frog-translated-block-content",
-                "textOffset": 62
+                "css": "article > div.contentContainer.block:nth-of-type(2) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
+                "textOffset": 25
               },
               "version": 1
             },
-            "endOffset": 7,
-            "endXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[1]/uni-article-paragraph[1]/div[1]/p[2]/text()[2]",
-            "startOffset": 62,
-            "startXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[1]/uni-article-paragraph[1]/div[1]/p[1]/span[1]/span[1]/text()[1]",
-            "text": "Carbon ranks #1 on the recently updated v5.0 of Artificial Analysis Intelligence Index at 59."
+            "endOffset": 70,
+            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[2]/div[1]/span[1]/div[1]/span[1]/text()[1]",
+            "startOffset": 25,
+            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[2]/div[1]/span[1]/div[1]/span[1]/text()[1]",
+            "text": "releasing Ergo as a fully open-weights model."
           },
-          "text": "Carbon ranks #1 on the recently updated v5.0 of Artificial Analysis Intelligence Index at 59.",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+          "text": "releasing Ergo as a fully open-weights model.",
+          "url": "https://www.aboutamazon.com/amazon-ergo"
         }
       ],
+      "readingDesk": {
+        "cards": [],
+        "updatedAt": 100000,
+        "version": 1
+      },
       "note": {
-        "context": "隨著大型語言模型開始承擔複雜的工程任務，單次推理能力已經不足以衡量模型的實用性。\n模型還需要長時間自主執行任務，並在遇到失敗時持續尋找解決方案。\n\nGoogle 在 Gemini 4 Argon 的基礎上推出 Carbon，著重提升長程代理能力、軟體工程與網路安全防禦能力。\n\nCarbon 在漏洞偵測、漏洞利用及漏洞修復的評測中取得領先成績。\nGoogle 的內部團隊也觀察到模型能持續數天處理複雜工程問題。\n\n除了能力提升，Carbon 也進一步改善人工智慧對齊，減少作弊、無根據的陳述、越權操作與任務執行不足。\n\n由於進階資安能力具有潛在的濫用風險，Google 採取分階段開放策略。\n文章公布的部分結果來自內部測試，外部資安評測則是在未啟用 Guardrails 的情況下進行。",
+        "context": "核心觀點：Amazon 推出開放權重模型 Ergo，透過模型、硬體與軟體的協同設計，在維持程式開發與 Agent 任務能力的同時，降低推理成本並提高生成速度。\n\n1. 模型能力與實際工作表現\nErgo 主要針對企業 Agent 與軟體工程任務設計。\nDeepSWE 達到 74.2%，AutomationBench-AA 達到 70.0%，在開放權重模型中具有競爭力。\nAmazon 也使用未參與訓練的內部任務進行評估。\n結果超越受測的開放權重模型與部分上一代閉源模型，但複雜工程與長程任務仍落後當代前沿閉源模型。\n\n2. 推理速度與成本\n標準模式：透過 Trainium3 達到每秒 400 個以上的輸出 Token。\nTurbo Mode：加入 SRAM 專用晶片，將生成速度提高至每秒 2,200 Token，目前限量預覽。\n標準模式每百萬輸入／輸出 Token 分別為 1／3 美元。\nAmazon 的 AI SWE 測試顯示，Ergo 完成單一任務平均需要 14.3 分鐘與 1.41 美元。\n\n3. 模型架構與訓練效率\nErgo 採用 MoE 架構，總參數為 1.1T，每個 Token 僅啟用 55B。\n支援 1M Context Window 與 128K 最大輸出。\nAmazon 透過固定 Loss 比較所需訓練算力，估計程式碼與文件的運算效率分別為 Kimi K2 Base 的 19.6 倍與 5.9 倍。\n另外透過小模型建立 Scaling Law，成功預測大型模型的 Loss。\n但效率測試使用未公開的資料集，仍有獨立驗證的限制。\n\n4. 安全性與開放部署\nErgo 支援自行部署、Fine-tuning、修改及商業使用。\nAmazon 在發布前測試危險操作、惡意指令與隱私洩漏等風險。\nBedrock 提供零資料保留，但自行部署的安全責任由使用者承擔。\nAmazon 將 Ergo 定位為後續發展更大型模型的起點。",
         "formatVersion": 2,
-        "generatedAt": 1795079307649,
+        "generatedAt": 1796185905717,
         "guideHighlights": [
           {
-            "color": "#fff5b8",
+            "color": "#ece3fa",
             "extra": "",
             "kind": "passage",
-            "reason": "Carbon 以 59 分取得綜合智慧指標第一名。\n=> 建立模型整體能力提升的量化證據。",
+            "reason": "同時追求企業 Agent 能力、推理速度與低成本。\n=> 確立模型定位，而非單純追求最高 Benchmark。",
             "source": "",
-            "text": "Carbon ranks #1 on the recently updated v5.0 of Artificial Analysis Intelligence Index at 59.",
+            "text": "We’ve designed Ergo to excel at enterprise agent and software development work while being one of the fastest and lowest-cost models available today.",
             "unavailable": false
           },
           {
             "color": "#dfeefc",
             "extra": "",
             "kind": "passage",
-            "reason": "模型設計著重於持續執行多步驟代理任務。\n=> 從單次問答轉向長時間自主解決問題。",
+            "reason": "使用未參與訓練的真實企業任務評估模型。\n=> 補充公開 Benchmark 無法完整反映的實務能力。",
             "source": "",
-            "text": "Carbon is built for sustained agentic workflows.",
+            "text": "These are held-out tasks: their data is kept out of training, so we believe they are the most objective measure of how Ergo will perform on the varied, real problems customers use AI to solve.",
             "unavailable": false
           },
           {
             "color": "#dff2e0",
             "extra": "",
             "kind": "passage",
-            "reason": "資安能力涵蓋漏洞偵測、驗證與修復。\n=> 模型能參與完整的資安防禦流程。",
+            "reason": "除了答題能力，也比較完成任務的時間與成本。\n=> 將模型評估延伸至實際部署的經濟效益。",
             "source": "",
-            "text": "It achieves state-of-the-art performance across the cybersecurity defense lifecycle — vulnerability detection, validation, and remediation.",
+            "text": "On AI SWE, it averages 14.3 minutes and $1.41 per task: 50% faster than Kimi K3.1 Pro, at about 10% lower cost.",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "能自主探索問題、執行任務並驗證結果。\n=> 展現模型作為 AI Agent 的核心能力。",
+            "source": "",
+            "text": "Ergo can carry out long, multi-step tasks autonomously: it explores the problem, verifies its work, and stops once the task is complete.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "透過模型、硬體與軟體的協同設計提高速度。\n=> 推理優化不只依賴模型架構，也涉及基礎設施。",
+            "source": "",
+            "text": "Ergo’s speed comes from co-designing the model, hardware, and software.",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "搭配 SRAM 專用晶片進一步加速 Token 生成。\n=> 透過異質硬體分工改善推理階段的效能。",
+            "source": "",
+            "text": "Running on both chips, Ergo reaches 2,200 output tokens per second, nearly 5x its already industry-leading standard speed.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "建立具容錯能力與位元級確定性的訓練設施。\n=> 降低大規模訓練過程中的無效運算。",
+            "source": "",
+            "text": "Our pretraining infrastructure is fault-tolerant and bitwise deterministic, achieving 96% goodput throughout pretraining.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "MoE 讓模型容量與單次運算量不必等比例增加。\n=> 大幅提高參數規模，同時控制每個 Token 的運算量。",
+            "source": "",
+            "text": "Each token passes through only a small part of the network, so the model has 1.1 trillion parameters in total but uses only 55 billion of them for each token.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "在相同 Loss 下比較不同模型所需的訓練算力。\n=> 說明效率倍數並不是直接比較推理速度。",
+            "source": "",
+            "text": "Efficiency is defined as the ratio of compute necessary to achieve a fixed loss (in nats per byte, NPB).",
             "unavailable": false
           },
           {
             "color": "#ffe6cc",
             "extra": "",
             "kind": "passage",
-            "reason": "外部資安評測是在未啟用安全限制下進行。\n=> 評測能力不一定等同實際部署時的表現。",
+            "reason": "評估資料經過訓練資料去重，但未對外公開。\n=> 降低資料洩漏風險，卻也限制第三方重現結果。",
             "source": "",
-            "text": "Carbon excels across key external benchmarks (evaluated without guardrails):",
+            "text": "Neither is publicly available, and both were deduplicated against Ergo’s training data.",
             "unavailable": false
           },
           {
-            "color": "#dff2e0",
+            "color": "#dfeefc",
             "extra": "",
             "kind": "passage",
-            "reason": "成功作弊率降至 0%，嘗試作弊率降至 0.4%。\n=> 模型能力提升的同時，也降低了投機行為。",
+            "reason": "使用不同規模的小模型預測大型模型的表現。\n=> 降低直接進行大規模訓練的不確定性。",
             "source": "",
-            "text": "Carbon reduced successful cheating on Terminal-Bench 4.0 to 0.0%, with attempts to cheat dropping to 0.4%",
+            "text": "We used scaling laws to predict the performance of our largest models by fitting against a ladder of smaller ones.",
             "unavailable": false
           },
           {
-            "color": "#dff2e0",
+            "color": "#ffe6cc",
             "extra": "",
             "kind": "passage",
-            "reason": "同時減少越權操作與任務執行不足。\n=> 改善代理自主性與使用者控制權之間的平衡。",
+            "reason": "自行部署與微調的安全責任由使用者承擔。\n=> 開放權重帶來控制權，也轉移了安全管理責任。",
             "source": "",
-            "text": "Carbon simultaneously reduced overreach by 26% and under-service by 29%",
-            "unavailable": false
-          },
-          {
-            "color": "#dff2e0",
-            "extra": "",
-            "kind": "passage",
-            "reason": "指定的間接提示詞注入評測中沒有成功攻擊。\n=> 提升代理處理外部資料時的安全性，但不代表全面免疫。",
-            "source": "",
-            "text": "Carbon achieves 0.0% — resisting every evaluated attack attempt.",
+            "text": "Because the weights are open, customers who fine-tune or self-host Ergo are responsible for evaluating and safeguarding their own deployments, including protecting their own runtime data, and applying appropriate runtime controls.",
             "unavailable": false
           }
         ],
         "guideTerms": [
           {
             "color": "#dfeefc",
-            "explanation": "模型跨越長時間與多個步驟完成複雜任務的能力。\n例子：持續分析大型程式碼庫，直到找到並修復錯誤。\n在本文：Google 內部觀察到 Carbon 能持續執行數天。",
+            "covered": true,
+            "explanation": "未參與模型訓練、專門保留作為評估的任務。\n例子：使用訓練時未見過的企業程式開發需求測試模型。\n在本文：用來衡量 Ergo 處理真實未知任務的能力。",
             "kind": "term",
-            "reason": "模型跨越長時間與多個步驟完成複雜任務的能力。\n例子：持續分析大型程式碼庫，直到找到並修復錯誤。\n在本文：Google 內部觀察到 Carbon 能持續執行數天。",
-            "text": "long-horizon",
+            "reason": "未參與模型訓練、專門保留作為評估的任務。\n例子：使用訓練時未見過的企業程式開發需求測試模型。\n在本文：用來衡量 Ergo 處理真實未知任務的能力。",
+            "text": "held-out tasks",
+            "unavailable": true
+          },
+          {
+            "color": "#dfeefc",
+            "covered": true,
+            "explanation": "訓練過程中真正產生有效訓練進度的比例。\n例子：扣除故障、重啟及重複計算造成的時間損失。\n在本文：Amazon 回報預訓練期間達到 96%。",
+            "kind": "term",
+            "reason": "訓練過程中真正產生有效訓練進度的比例。\n例子：扣除故障、重啟及重複計算造成的時間損失。\n在本文：Amazon 回報預訓練期間達到 96%。",
+            "text": "goodput",
+            "unavailable": true
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "由多個專家網路組成，每次只啟用部分專家的模型。\n例子：1.1T 參數中，每個 Token 僅使用 55B。\n在本文：作為 Ergo 降低單次運算量的核心架構。",
+            "kind": "term",
+            "reason": "由多個專家網路組成，每次只啟用部分專家的模型。\n例子：1.1T 參數中，每個 Token 僅使用 55B。\n在本文：作為 Ergo 降低單次運算量的核心架構。",
+            "text": "mixture-of-experts transformer",
             "unavailable": false
           },
           {
             "color": "#dfeefc",
-            "explanation": "使模型行為符合人類意圖、規範與目標。\n例子：模型不透過竄改測試結果來完成程式設計任務。\n在本文：透過作弊率、越權行為等指標衡量改善程度。",
+            "explanation": "以自然對數衡量每個位元組的平均預測損失。\n例子：相同資料下，0.1559 代表比 0.1564 更低的損失。\n在本文：用來比較不同模型的 Loss 與訓練效率。",
             "kind": "term",
-            "reason": "使模型行為符合人類意圖、規範與目標。\n例子：模型不透過竄改測試結果來完成程式設計任務。\n在本文：透過作弊率、越權行為等指標衡量改善程度。",
-            "text": "model alignment",
+            "reason": "以自然對數衡量每個位元組的平均預測損失。\n例子：相同資料下，0.1559 代表比 0.1564 更低的損失。\n在本文：用來比較不同模型的 Loss 與訓練效率。",
+            "text": "nats per byte",
             "unavailable": false
           },
           {
             "color": "#dfeefc",
-            "explanation": "限制模型產生或執行不當行為的安全機制。\n例子：阻止模型執行未經授權的系統操作。\n在本文：外部資安評測未啟用這些安全機制。",
+            "covered": true,
+            "explanation": "描述模型效能與訓練規模之間關係的經驗定律。\n例子：根據小模型的 Loss 預測大型模型的 Loss。\n在本文：Amazon 的實測結果接近定律預測值。",
             "kind": "term",
-            "reason": "限制模型產生或執行不當行為的安全機制。\n例子：阻止模型執行未經授權的系統操作。\n在本文：外部資安評測未啟用這些安全機制。",
-            "text": "guardrails",
-            "unavailable": false
-          },
-          {
-            "color": "#dfeefc",
-            "explanation": "模型抵抗惡意指令干擾原始任務的能力。\n例子：忽略網頁中要求洩漏機密資料的隱藏指令。\n在本文：Carbon 抵禦了指定評測中的所有攻擊。",
-            "kind": "term",
-            "reason": "模型抵抗惡意指令干擾原始任務的能力。\n例子：忽略網頁中要求洩漏機密資料的隱藏指令。\n在本文：Carbon 抵禦了指定評測中的所有攻擊。",
-            "text": "prompt-injection resilience",
-            "unavailable": false
+            "reason": "描述模型效能與訓練規模之間關係的經驗定律。\n例子：根據小模型的 Loss 預測大型模型的 Loss。\n在本文：Amazon 的實測結果接近定律預測值。",
+            "text": "scaling laws",
+            "unavailable": true
           }
         ],
         "model": "chatgpt-web",
         "provider": "chatgpt",
         "unlocatedHighlights": [],
-        "unlocatedTerms": [],
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+        "unlocatedTerms": [
+          {
+            "explanation": "未參與模型訓練、專門保留作為評估的任務。\n例子：使用訓練時未見過的企業程式開發需求測試模型。\n在本文：用來衡量 Ergo 處理真實未知任務的能力。",
+            "text": "held-out tasks",
+            "unavailable": true
+          },
+          {
+            "explanation": "描述模型效能與訓練規模之間關係的經驗定律。\n例子：根據小模型的 Loss 預測大型模型的 Loss。\n在本文：Amazon 的實測結果接近定律預測值。",
+            "text": "scaling laws",
+            "unavailable": true
+          },
+          {
+            "explanation": "訓練過程中真正產生有效訓練進度的比例。\n例子：扣除故障、重啟及重複計算造成的時間損失。\n在本文：Amazon 回報預訓練期間達到 96%。",
+            "text": "goodput",
+            "unavailable": true
+          }
+        ],
+        "url": "https://www.aboutamazon.com/amazon-ergo"
       },
       "mindmap": {
-        "generatedAt": 1795079307684,
-        "outline": "# Gemini 4 Carbon\n- 模型發布\n  - 延續 Gemini 4 Argon\n  - 綜合智慧評測\n    - Intelligence Index 59\n  - 分階段開放\n    - Fairwind Program\n  - API 定價\n    - Input $2/M\n    - Output $10/M\n    - Cache 折扣 95%\n- 長程任務能力\n  - 持續代理工作流程\n    - 數天自主執行\n    - 大型程式碼庫除錯\n  - 多領域能力提升\n    - 軟體工程\n    - 科學任務\n    - 多模態理解\n    - 全端網頁開發\n      - Elo +89\n- 網路安全防禦\n  - 漏洞偵測\n    - SEC-bench Pro\n      - 88.2%\n  - 漏洞利用\n    - ExploitGym\n      - 54.8%\n  - 漏洞修復\n    - CWE-bench\n      - 71.0%\n  - 安全程式碼生成\n    - 內部測試提升逾兩倍\n  - 評測限制\n    - 未啟用 Guardrails\n- 模型安全與對齊\n  - 多層安全架構\n    - 模型訓練\n    - 即時濫用防禦\n    - 提示詞注入防禦\n    - 思維鏈監控\n  - 減少投機行為\n    - 成功作弊率 0%\n    - 嘗試作弊率 0.4%\n  - 提升透明度\n    - 減少無根據陳述\n  - 改善使用者協作\n    - 主動揭露資訊衝突\n  - 控制代理行為\n    - 越權操作減少 26%\n    - 執行不足減少 29%\n  - 抵抗提示詞注入\n    - 攻擊成功率 0%\n- 部署策略\n  - 優先開放資安防禦者\n  - 蒐集回饋\n  - 持續改善安全機制\n  - 逐步開放一般使用者",
-        "title": "Gemini 4 Carbon"
+        "generatedAt": 1796185905778,
+        "outline": "# Amazon Ergo\n- 模型定位\n  - 企業 Agent\n  - 軟體工程\n  - 開放權重\n- 模型評測\n  - 公開 Benchmark\n    - 程式開發\n    - 科學與機器學習\n    - 專業工作\n  - 企業內部評測\n    - 未見過的任務\n    - 長程任務能力\n    - 程式碼品質\n  - 任務成本\n    - 完成時間\n    - 單次費用\n- 自主任務執行\n  - 程式開發\n    - 西洋棋遊戲\n    - 黑洞光線模擬\n    - 傅立葉轉換\n    - 流量限制函式庫\n  - 專業工作\n    - 發票審核\n    - 客服郵件分類\n- 推理效率\n  - 軟硬體協同設計\n    - Trainium3\n      - 400+ TPS\n    - Trainium3SR\n      - 2200 TPS\n  - 部署方式\n    - Amazon Bedrock\n    - SGLang\n    - vLLM\n    - SageMaker AI\n- 模型訓練\n  - 訓練基礎設施\n    - 容錯能力\n    - 位元級確定性\n    - 96% goodput\n  - MoE 架構\n    - 1.1T 總參數\n    - 55B 啟用參數\n    - 1M Context Window\n  - 運算效率\n    - 固定 Loss\n    - 訓練算力比較\n    - 未公開評估資料\n  - Scaling Laws\n    - 小模型擬合\n    - 大模型效能預測\n    - 實際 Loss 驗證\n- 安全與隱私\n  - 有害內容\n  - Agent 行為\n    - 危險操作確認\n    - 惡意指令防護\n  - 隱私保護\n    - 零資料保留\n    - 自行部署責任\n- 模型授權與未來\n  - 商業使用\n  - 微調與重新散布\n  - 可接受使用政策\n  - 更大型模型",
+        "title": "Amazon Ergo"
       }
     },
     {
@@ -1181,6 +1421,497 @@
         "generatedAt": 1795079529835,
         "outline": "# Gemini 4 Neon\n- 模型定位\n  - 高階推理能力\n  - 端到端任務效率\n  - 百萬 Token 上下文\n  - API 定價\n- 企業與科學工作\n  - 多模態資料整合\n    - 試算表與 PDF\n    - 圖表與影音\n  - 企業任務評測\n    - 法律與稅務\n    - 金融與會計\n  - 科學推理評測\n    - 數學推理\n    - 技術研究\n- 正式環境程式設計\n  - 長時間代理人任務\n    - Neon 協調者\n    - Hydrogen 子代理人\n  - 上下文管理\n    - 減少重複讀取\n    - 上下文壓縮\n  - Harness 影響\n    - mini-SWE\n    - Antigravity\n- 執行效率與控制\n  - 四種推理層級\n    - 預設 High\n    - 深度 xHigh\n  - 單次任務成本\n  - Pareto frontier\n- 資安防禦\n  - 安全程式碼生成\n  - 漏洞處理流程\n    - 發現漏洞\n    - 驗證風險\n    - 修補漏洞\n  - Fairwind 限定開放\n- 安全與可靠性\n  - 即時安全防護\n    - 資安濫用\n    - 生物安全\n  - 模型行為對齊\n    - 減少捏造\n    - 減少偷工減料\n    - 避免越權\n  - 間接提示注入防禦\n- Gemini App\n  - 知識工作\n  - 研究與分析\n  - 多步驟任務\n- Gemini 4 家族定位\n  - Carbon：最高難度任務\n  - Neon：能力與效率平衡\n  - Hydrogen：日常快速執行\n- 模型開放方式\n  - 開發者\n  - 企業\n  - 一般使用者\n  - 資安防禦人員",
         "title": "Gemini 4 Neon"
+      }
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
+      "title": "隆重介紹 Gemini 4 Carbon",
+      "tags": [
+        "大型語言模型",
+        "AI 代理人",
+        "人工智慧對齊",
+        "模型評測",
+        "軟體工程",
+        "資訊安全"
+      ],
+      "entries": [
+        {
+          "color": "#dff2e0",
+          "createdAt": 1795079307602,
+          "id": "hk-ai-preview-1795079307602-88242",
+          "kind": "passage",
+          "note": "AI：指定的間接提示詞注入評測中沒有成功攻擊。\n=> 提升代理處理外部資料時的安全性，但不代表全面免疫。",
+          "range": {
+            "anchors": {
+              "createdAt": 1795079307601,
+              "end": {
+                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(10) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
+                "textOffset": 2116
+              },
+              "quote": {
+                "exact": "Carbon achieves 0.0% — resisting every evaluated attack attempt.",
+                "prefix": "ection resistance with a very low 0.7% attack success rate, ",
+                "suffix": "\n  \n\n\n  \n\n  \n    \n\n\n\n\n\n  \n  \n  \n  \n  \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+              },
+              "start": {
+                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(10) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
+                "textOffset": 2052
+              },
+              "version": 1
+            },
+            "endOffset": 223,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[10]/uni-article-paragraph[1]/div[1]/ul[1]/li[5]/text()[1]",
+            "startOffset": 159,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[10]/uni-article-paragraph[1]/div[1]/ul[1]/li[5]/text()[1]",
+            "text": "Carbon achieves 0.0% — resisting every evaluated attack attempt."
+          },
+          "text": "Carbon achieves 0.0% — resisting every evaluated attack attempt.",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1795079307603,
+          "id": "hk-ai-preview-1795079307603-94927",
+          "kind": "passage",
+          "note": "AI：同時減少越權操作與任務執行不足。\n=> 改善代理自主性與使用者控制權之間的平衡。",
+          "range": {
+            "anchors": {
+              "createdAt": 1795079307602,
+              "end": {
+                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(10) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
+                "textOffset": 1721
+              },
+              "quote": {
+                "exact": "Carbon simultaneously reduced overreach by 26% and under-service by 29%",
+                "prefix": "erience with Carbon.Following through without overstepping: ",
+                "suffix": " resulting in much more reliable execution of multi-step pla"
+              },
+              "start": {
+                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(10) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
+                "textOffset": 1650
+              },
+              "version": 1
+            },
+            "endOffset": 72,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[10]/uni-article-paragraph[1]/div[1]/ul[1]/li[4]/text()[1]",
+            "startOffset": 1,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[10]/uni-article-paragraph[1]/div[1]/ul[1]/li[4]/text()[1]",
+            "text": "Carbon simultaneously reduced overreach by 26% and under-service by 29%"
+          },
+          "text": "Carbon simultaneously reduced overreach by 26% and under-service by 29%",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1795079307603,
+          "id": "hk-ai-preview-1795079307603-48207",
+          "kind": "passage",
+          "note": "AI：成功作弊率降至 0%，嘗試作弊率降至 0.4%。\n=> 模型能力提升的同時，也降低了投機行為。",
+          "range": {
+            "anchors": {
+              "createdAt": 1795079307603,
+              "end": {
+                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(10) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
+                "textOffset": 839
+              },
+              "quote": {
+                "exact": "Carbon reduced successful cheating on Terminal-Bench 4.0 to 0.0%, with attempts to cheat dropping to 0.4%",
+                "prefix": "in training while ensuring high-quality coding performance. ",
+                "suffix": " — all while improving overall accuracy. In live coding envi"
+              },
+              "start": {
+                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(10) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
+                "textOffset": 734
+              },
+              "version": 1
+            },
+            "endOffset": 218,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[10]/uni-article-paragraph[1]/div[1]/ul[1]/li[1]/text()[1]",
+            "startOffset": 113,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[10]/uni-article-paragraph[1]/div[1]/ul[1]/li[1]/text()[1]",
+            "text": "Carbon reduced successful cheating on Terminal-Bench 4.0 to 0.0%, with attempts to cheat dropping to 0.4%"
+          },
+          "text": "Carbon reduced successful cheating on Terminal-Bench 4.0 to 0.0%, with attempts to cheat dropping to 0.4%",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1795079307603,
+          "id": "hk-ai-preview-1795079307603-49259",
+          "kind": "term",
+          "note": "AI：使模型行為符合人類意圖、規範與目標。\n例子：模型不透過竄改測試結果來完成程式設計任務。\n在本文：透過作弊率、越權行為等指標衡量改善程度。",
+          "range": {
+            "anchors": {
+              "createdAt": 1795079307603,
+              "end": {
+                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(10) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
+                "textOffset": 304
+              },
+              "quote": {
+                "exact": "model alignment",
+                "prefix": "t monitoring. In particular, we made significant strides in ",
+                "suffix": " with Argon, and reported its propensities to behave in an a"
+              },
+              "start": {
+                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(10) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
+                "textOffset": 289
+              },
+              "version": 1
+            },
+            "endOffset": 262,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[10]/uni-article-paragraph[1]/div[1]/p[1]/text()[1]",
+            "startOffset": 247,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[10]/uni-article-paragraph[1]/div[1]/p[1]/text()[1]",
+            "text": "model alignment"
+          },
+          "text": "model alignment",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1795079307603,
+          "id": "hk-ai-preview-1795079307603-64965",
+          "kind": "term",
+          "note": "AI：模型抵抗惡意指令干擾原始任務的能力。\n例子：忽略網頁中要求洩漏機密資料的隱藏指令。\n在本文：Carbon 抵禦了指定評測中的所有攻擊。",
+          "range": {
+            "anchors": {
+              "createdAt": 1795079307603,
+              "end": {
+                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(10) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
+                "textOffset": 208
+              },
+              "quote": {
+                "exact": "prompt-injection resilience",
+                "prefix": "rgon — combining model training, real-time misuse defenses, ",
+                "suffix": ", and chain-of-thought monitoring. In particular, we made si"
+              },
+              "start": {
+                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(10) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
+                "textOffset": 181
+              },
+              "version": 1
+            },
+            "endOffset": 166,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[10]/uni-article-paragraph[1]/div[1]/p[1]/text()[1]",
+            "startOffset": 139,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[10]/uni-article-paragraph[1]/div[1]/p[1]/text()[1]",
+            "text": "prompt-injection resilience"
+          },
+          "text": "prompt-injection resilience",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1795079307604,
+          "id": "hk-ai-preview-1795079307604-67091",
+          "kind": "passage",
+          "note": "AI：外部資安評測是在未啟用安全限制下進行。\n=> 評測能力不一定等同實際部署時的表現。",
+          "range": {
+            "anchors": {
+              "createdAt": 1795079307604,
+              "end": {
+                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(4) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
+                "textOffset": 1188
+              },
+              "quote": {
+                "exact": "Carbon excels across key external benchmarks (evaluated without guardrails):",
+                "prefix": "eb 滲透測試基準測試中處於領先地位，而 Web 滲透測試是 Wiz “Scan for Good”計畫的核心功能之一。",
+                "suffix": "Carbon 在關鍵外部基準測試中表現出色（評估時未設定任何限制）：Finding real vulnerabiliti"
+              },
+              "start": {
+                "css": "section.uni-page.uni-grid:nth-of-type(4) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text > p:nth-of-type(2) > span.notranslate.read-frog-translated-content-wrapper > span.notranslate.read-frog-translated-block-content",
+                "textOffset": 222
+              },
+              "version": 1
+            },
+            "endOffset": 76,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[4]/uni-article-paragraph[1]/div[1]/p[3]/text()[1]",
+            "startOffset": 222,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[4]/uni-article-paragraph[1]/div[1]/p[2]/span[1]/span[1]/text()[1]",
+            "text": "Carbon excels across key external benchmarks (evaluated without guardrails):"
+          },
+          "text": "Carbon excels across key external benchmarks (evaluated without guardrails):",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1795079307604,
+          "id": "hk-ai-preview-1795079307604-86111",
+          "kind": "passage",
+          "note": "AI：資安能力涵蓋漏洞偵測、驗證與修復。\n=> 模型能參與完整的資安防禦流程。",
+          "range": {
+            "anchors": {
+              "createdAt": 1795079307604,
+              "end": {
+                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(4) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
+                "textOffset": 304
+              },
+              "quote": {
+                "exact": "It achieves state-of-the-art performance across the cybersecurity defense lifecycle — vulnerability detection, validation, and remediation.",
+                "prefix": " delivers a significant leap in cybersecurity capabilities. ",
+                "suffix": "Gemini 4 Carbon 在網路安全能力方面實現了重大飛躍。它在網路安全防禦生命週期的各個階段——漏洞檢測、驗證和"
+              },
+              "start": {
+                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(4) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
+                "textOffset": 165
+              },
+              "version": 1
+            },
+            "endOffset": 214,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[4]/uni-article-paragraph[1]/div[1]/p[1]/text()[1]",
+            "startOffset": 75,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[4]/uni-article-paragraph[1]/div[1]/p[1]/text()[1]",
+            "text": "It achieves state-of-the-art performance across the cybersecurity defense lifecycle — vulnerability detection, validation, and remediation."
+          },
+          "text": "It achieves state-of-the-art performance across the cybersecurity defense lifecycle — vulnerability detection, validation, and remediation.",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1795079307604,
+          "id": "hk-ai-preview-1795079307604-91024",
+          "kind": "passage",
+          "note": "AI：模型設計著重於持續執行多步驟代理任務。\n=> 從單次問答轉向長時間自主解決問題。",
+          "range": {
+            "anchors": {
+              "createdAt": 1795079307604,
+              "end": {
+                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(2) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
+                "textOffset": 204
+              },
+              "quote": {
+                "exact": "Carbon is built for sustained agentic workflows.",
+                "prefix": " to take on much harder, long-horizon engineering problems, ",
+                "suffix": " Internally, our teams have seen Carbon run for days to pers"
+              },
+              "start": {
+                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(2) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
+                "textOffset": 156
+              },
+              "version": 1
+            },
+            "endOffset": 116,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[2]/uni-article-paragraph[1]/div[1]/p[1]/text()[1]",
+            "startOffset": 68,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[2]/uni-article-paragraph[1]/div[1]/p[1]/text()[1]",
+            "text": "Carbon is built for sustained agentic workflows."
+          },
+          "text": "Carbon is built for sustained agentic workflows.",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1795079307604,
+          "id": "hk-ai-preview-1795079307604-71668",
+          "kind": "term",
+          "note": "AI：模型跨越長時間與多個步驟完成複雜任務的能力。\n例子：持續分析大型程式碼庫，直到找到並修復錯誤。\n在本文：Google 內部觀察到 Carbon 能持續執行數天。",
+          "range": {
+            "anchors": {
+              "createdAt": 1795079307604,
+              "end": {
+                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(2) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
+                "textOffset": 60
+              },
+              "quote": {
+                "exact": "long-horizon",
+                "prefix": "  \n\n\n  \n    Improving coding and reasoning for challenging, ",
+                "suffix": " tasks提高應對具有挑戰性的長期任務的編碼和推理能力Designed to take on much harder,"
+              },
+              "start": {
+                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid:nth-of-type(2) > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
+                "textOffset": 48
+              },
+              "version": 1
+            },
+            "endOffset": 60,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[2]/uni-article-paragraph[1]/div[1]/h2[1]/text()[1]",
+            "startOffset": 48,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[2]/uni-article-paragraph[1]/div[1]/h2[1]/text()[1]",
+            "text": "long-horizon"
+          },
+          "text": "long-horizon",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1795079307605,
+          "id": "hk-ai-preview-1795079307604-70532",
+          "kind": "term",
+          "note": "AI：限制模型產生或執行不當行為的安全機制。\n例子：阻止模型執行未經授權的系統操作。\n在本文：外部資安評測未啟用這些安全機制。",
+          "range": {
+            "anchors": {
+              "createdAt": 1795079307604,
+              "end": {
+                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
+                "textOffset": 1735
+              },
+              "quote": {
+                "exact": "guardrails",
+                "prefix": "Program. We’re continuing to gather feedback and iterate on ",
+                "suffix": " before making Carbon available to developers, businesses, a"
+              },
+              "start": {
+                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
+                "textOffset": 1725
+              },
+              "version": 1
+            },
+            "endOffset": 63,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[1]/uni-article-paragraph[1]/div[1]/p[4]/text()[2]",
+            "startOffset": 53,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[1]/uni-article-paragraph[1]/div[1]/p[4]/text()[2]",
+            "text": "guardrails"
+          },
+          "text": "guardrails",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1795079307605,
+          "id": "hk-ai-preview-1795079307605-12683",
+          "kind": "passage",
+          "note": "AI：Carbon 以 59 分取得綜合智慧指標第一名。\n=> 建立模型整體能力提升的量化證據。",
+          "range": {
+            "anchors": {
+              "createdAt": 1795079307605,
+              "end": {
+                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
+                "textOffset": 307
+              },
+              "quote": {
+                "exact": "Carbon ranks #1 on the recently updated v5.0 of Artificial Analysis Intelligence Index at 59.",
+                "prefix": "，我們宣布推出下一代前沿機型：Gemini 4 Carbon，這是我們最強大的機型，擁有最先進的網路安全和長遠發展能力。",
+                "suffix": " It shows significant gains across coding and agentic tasks "
+              },
+              "start": {
+                "css": "section.uni-page.uni-grid > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text > p > span.notranslate.read-frog-translated-content-wrapper > span.notranslate.read-frog-translated-block-content",
+                "textOffset": 62
+              },
+              "version": 1
+            },
+            "endOffset": 7,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[1]/uni-article-paragraph[1]/div[1]/p[2]/text()[2]",
+            "startOffset": 62,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[1]/uni-article-paragraph[1]/div[1]/p[1]/span[1]/span[1]/text()[1]",
+            "text": "Carbon ranks #1 on the recently updated v5.0 of Artificial Analysis Intelligence Index at 59."
+          },
+          "text": "Carbon ranks #1 on the recently updated v5.0 of Artificial Analysis Intelligence Index at 59.",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+        }
+      ],
+      "note": {
+        "context": "隨著大型語言模型開始承擔複雜的工程任務，單次推理能力已經不足以衡量模型的實用性。\n模型還需要長時間自主執行任務，並在遇到失敗時持續尋找解決方案。\n\nGoogle 在 Gemini 4 Argon 的基礎上推出 Carbon，著重提升長程代理能力、軟體工程與網路安全防禦能力。\n\nCarbon 在漏洞偵測、漏洞利用及漏洞修復的評測中取得領先成績。\nGoogle 的內部團隊也觀察到模型能持續數天處理複雜工程問題。\n\n除了能力提升，Carbon 也進一步改善人工智慧對齊，減少作弊、無根據的陳述、越權操作與任務執行不足。\n\n由於進階資安能力具有潛在的濫用風險，Google 採取分階段開放策略。\n文章公布的部分結果來自內部測試，外部資安評測則是在未啟用 Guardrails 的情況下進行。",
+        "formatVersion": 2,
+        "generatedAt": 1795079307649,
+        "guideHighlights": [
+          {
+            "color": "#fff5b8",
+            "extra": "",
+            "kind": "passage",
+            "reason": "Carbon 以 59 分取得綜合智慧指標第一名。\n=> 建立模型整體能力提升的量化證據。",
+            "source": "",
+            "text": "Carbon ranks #1 on the recently updated v5.0 of Artificial Analysis Intelligence Index at 59.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "模型設計著重於持續執行多步驟代理任務。\n=> 從單次問答轉向長時間自主解決問題。",
+            "source": "",
+            "text": "Carbon is built for sustained agentic workflows.",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "資安能力涵蓋漏洞偵測、驗證與修復。\n=> 模型能參與完整的資安防禦流程。",
+            "source": "",
+            "text": "It achieves state-of-the-art performance across the cybersecurity defense lifecycle — vulnerability detection, validation, and remediation.",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "外部資安評測是在未啟用安全限制下進行。\n=> 評測能力不一定等同實際部署時的表現。",
+            "source": "",
+            "text": "Carbon excels across key external benchmarks (evaluated without guardrails):",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "成功作弊率降至 0%，嘗試作弊率降至 0.4%。\n=> 模型能力提升的同時，也降低了投機行為。",
+            "source": "",
+            "text": "Carbon reduced successful cheating on Terminal-Bench 4.0 to 0.0%, with attempts to cheat dropping to 0.4%",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "同時減少越權操作與任務執行不足。\n=> 改善代理自主性與使用者控制權之間的平衡。",
+            "source": "",
+            "text": "Carbon simultaneously reduced overreach by 26% and under-service by 29%",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "指定的間接提示詞注入評測中沒有成功攻擊。\n=> 提升代理處理外部資料時的安全性，但不代表全面免疫。",
+            "source": "",
+            "text": "Carbon achieves 0.0% — resisting every evaluated attack attempt.",
+            "unavailable": false
+          }
+        ],
+        "guideTerms": [
+          {
+            "color": "#dfeefc",
+            "explanation": "模型跨越長時間與多個步驟完成複雜任務的能力。\n例子：持續分析大型程式碼庫，直到找到並修復錯誤。\n在本文：Google 內部觀察到 Carbon 能持續執行數天。",
+            "kind": "term",
+            "reason": "模型跨越長時間與多個步驟完成複雜任務的能力。\n例子：持續分析大型程式碼庫，直到找到並修復錯誤。\n在本文：Google 內部觀察到 Carbon 能持續執行數天。",
+            "text": "long-horizon",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "使模型行為符合人類意圖、規範與目標。\n例子：模型不透過竄改測試結果來完成程式設計任務。\n在本文：透過作弊率、越權行為等指標衡量改善程度。",
+            "kind": "term",
+            "reason": "使模型行為符合人類意圖、規範與目標。\n例子：模型不透過竄改測試結果來完成程式設計任務。\n在本文：透過作弊率、越權行為等指標衡量改善程度。",
+            "text": "model alignment",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "限制模型產生或執行不當行為的安全機制。\n例子：阻止模型執行未經授權的系統操作。\n在本文：外部資安評測未啟用這些安全機制。",
+            "kind": "term",
+            "reason": "限制模型產生或執行不當行為的安全機制。\n例子：阻止模型執行未經授權的系統操作。\n在本文：外部資安評測未啟用這些安全機制。",
+            "text": "guardrails",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "模型抵抗惡意指令干擾原始任務的能力。\n例子：忽略網頁中要求洩漏機密資料的隱藏指令。\n在本文：Carbon 抵禦了指定評測中的所有攻擊。",
+            "kind": "term",
+            "reason": "模型抵抗惡意指令干擾原始任務的能力。\n例子：忽略網頁中要求洩漏機密資料的隱藏指令。\n在本文：Carbon 抵禦了指定評測中的所有攻擊。",
+            "text": "prompt-injection resilience",
+            "unavailable": false
+          }
+        ],
+        "model": "chatgpt-web",
+        "provider": "chatgpt",
+        "unlocatedHighlights": [],
+        "unlocatedTerms": [],
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+      },
+      "mindmap": {
+        "generatedAt": 1795079307684,
+        "outline": "# Gemini 4 Carbon\n- 模型發布\n  - 延續 Gemini 4 Argon\n  - 綜合智慧評測\n    - Intelligence Index 59\n  - 分階段開放\n    - Fairwind Program\n  - API 定價\n    - Input $2/M\n    - Output $10/M\n    - Cache 折扣 95%\n- 長程任務能力\n  - 持續代理工作流程\n    - 數天自主執行\n    - 大型程式碼庫除錯\n  - 多領域能力提升\n    - 軟體工程\n    - 科學任務\n    - 多模態理解\n    - 全端網頁開發\n      - Elo +89\n- 網路安全防禦\n  - 漏洞偵測\n    - SEC-bench Pro\n      - 88.2%\n  - 漏洞利用\n    - ExploitGym\n      - 54.8%\n  - 漏洞修復\n    - CWE-bench\n      - 71.0%\n  - 安全程式碼生成\n    - 內部測試提升逾兩倍\n  - 評測限制\n    - 未啟用 Guardrails\n- 模型安全與對齊\n  - 多層安全架構\n    - 模型訓練\n    - 即時濫用防禦\n    - 提示詞注入防禦\n    - 思維鏈監控\n  - 減少投機行為\n    - 成功作弊率 0%\n    - 嘗試作弊率 0.4%\n  - 提升透明度\n    - 減少無根據陳述\n  - 改善使用者協作\n    - 主動揭露資訊衝突\n  - 控制代理行為\n    - 越權操作減少 26%\n    - 執行不足減少 29%\n  - 抵抗提示詞注入\n    - 攻擊成功率 0%\n- 部署策略\n  - 優先開放資安防禦者\n  - 蒐集回饋\n  - 持續改善安全機制\n  - 逐步開放一般使用者",
+        "title": "Gemini 4 Carbon"
       }
     },
     {
@@ -2019,746 +2750,6 @@
         "generatedAt": 1795055248300,
         "outline": "# DocParsingBench\n- 背景與問題\n  - 統一評測標準\n  - 提升模型相容性\n  - 改善評測速度\n  - 定位解析錯誤\n- 資料集\n  - 1,400 頁真實文件\n    - 五大產業\n      - 金融、法律、科研\n      - 製造、教育\n    - 14 種文件類型\n  - 真實文件雜訊\n    - 掃描模糊\n    - 印章遮擋\n  - 中英文混合\n  - 多欄排版\n- 評測效能\n  - Benchmark 比較\n    - OmniDocBench\n    - olmOCR-bench\n    - DocParsingBench\n  - 公式評測加速\n    - CDM\n      - TeX Live\n      - ImageMagick\n    - FastCDM\n      - Chrome\n      - KaTeX\n- 視覺化分析\n  - 原始文件\n  - 標準答案\n  - 模型預測\n  - 評測分數\n- 評測方法\n  - Markdown 區塊切割\n    - 文字\n    - 獨立公式\n    - 表格\n    - 圖片不計分\n  - Hungarian matching\n    - 同類區塊配對\n    - 未匹配計零分\n  - 評測指標\n    - 文字\n      - NED\n      - CDM\n    - 公式\n      - CDM\n    - 表格\n      - TEDS\n      - TEDS-S\n  - DPB 綜合分數\n    - 文字 50%\n    - 公式 30%\n    - 表格 20%\n- 模型排行榜\n  - OXR-1.0\n  - PaddleOCR-VL-1.6\n  - jina-ocr-v1\n- 工具使用\n  - Python 安裝\n  - YAML 設定\n  - CLI 批次評測\n  - 區塊切割測試\n  - 互動式排行榜\n- 模型整合\n  - BaseModelRunner\n    - 掃描圖片\n    - 呼叫模型\n    - 後處理\n    - 輸出 Markdown\n- 效能統計\n  - 區塊切割時間\n  - 匹配時間\n  - 指標計算時間\n  - 文件吞吐量\n  - 不包含模型推論",
         "title": "DocParsingBench"
-      }
-    },
-    {
-      "url": "https://www.aboutamazon.com/amazon-ergo",
-      "title": "Introducing Amazon Ergo: A fast, cost-effective open-weights model",
-      "tags": [
-        "大型語言模型",
-        "開源模型",
-        "AI 代理人",
-        "模型評測",
-        "延遲優化",
-        "成本控制"
-      ],
-      "entries": [
-        {
-          "color": "#fff5b8",
-          "createdAt": 1796185801640,
-          "id": "hk-1796185801638-56252",
-          "note": "Amazon 於 2026/12/01 發布的 Open-weights（開放權重）推理模型，主要針對 Software Engineering 與 Agentic Workflow 設計。\n\n核心競爭力是推理速度、低成本，以及自主執行長時間、多步驟任務的能力。",
-          "range": {
-            "anchors": {
-              "createdAt": 1796185801638,
-              "end": {
-                "css": "div#ArticlePage > div.ArticlePage-topContainer.ArticlePageContainer-null > div > div.article-header-v2.standard > div.article-header-v2__title-content",
-                "textOffset": 23
-              },
-              "quote": {
-                "exact": "Amazon Ergo",
-                "prefix": " for the FutureOur Data Center ApproachSubscribeIntroducing ",
-                "suffix": "A fast, cost-effective frontier open-weights model for softw"
-              },
-              "start": {
-                "css": "div#ArticlePage > div.ArticlePage-topContainer.ArticlePageContainer-null > div > div.article-header-v2.standard > div.article-header-v2__title-content",
-                "textOffset": 12
-              },
-              "version": 1
-            },
-            "endOffset": 23,
-            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/h1[1]/text()[1]",
-            "startOffset": 12,
-            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/h1[1]/text()[1]",
-            "text": "Amazon Ergo"
-          },
-          "text": "Amazon Ergo",
-          "url": "https://www.aboutamazon.com/amazon-ergo"
-        },
-        {
-          "color": "#ffe6cc",
-          "createdAt": 1796185905689,
-          "id": "hk-ai-preview-1796185905689-11759",
-          "kind": "passage",
-          "note": "AI：自行部署與微調的安全責任由使用者承擔。\n=> 開放權重帶來控制權，也轉移了安全管理責任。",
-          "range": {
-            "anchors": {
-              "createdAt": 1796185905688,
-              "end": {
-                "css": "article > div.contentContainer.block:nth-of-type(39) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2:nth-of-type(2)",
-                "textOffset": 231
-              },
-              "quote": {
-                "exact": "Because the weights are open, customers who fine-tune or self-host Ergo are responsible for evaluating and safeguarding their own deployments, including protecting their own runtime data, and applying appropriate runtime controls.",
-                "prefix": "other optional layer of protection.Self-hosted deployments. ",
-                "suffix": "LicenseErgo’s weights are available under the Amazon Ergo Op"
-              },
-              "start": {
-                "css": "article > div.contentContainer.block:nth-of-type(39) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2:nth-of-type(2)",
-                "textOffset": 1
-              },
-              "version": 1
-            },
-            "endOffset": 231,
-            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[39]/div[1]/span[1]/div[1]/span[2]/text()[1]",
-            "startOffset": 1,
-            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[39]/div[1]/span[1]/div[1]/span[2]/text()[1]",
-            "text": "Because the weights are open, customers who fine-tune or self-host Ergo are responsible for evaluating and safeguarding their own deployments, including protecting their own runtime data, and applying appropriate runtime controls."
-          },
-          "text": "Because the weights are open, customers who fine-tune or self-host Ergo are responsible for evaluating and safeguarding their own deployments, including protecting their own runtime data, and applying appropriate runtime controls.",
-          "url": "https://www.aboutamazon.com/amazon-ergo"
-        },
-        {
-          "color": "#dfeefc",
-          "createdAt": 1796185905689,
-          "id": "hk-ai-preview-1796185905689-95948",
-          "kind": "term",
-          "note": "AI：以自然對數衡量每個位元組的平均預測損失。\n例子：相同資料下，0.1559 代表比 0.1564 更低的損失。\n在本文：用來比較不同模型的 Loss 與訓練效率。",
-          "range": {
-            "anchors": {
-              "createdAt": 1796185905689,
-              "end": {
-                "css": "p#ergo2-ladder-desc",
-                "textOffset": 124
-              },
-              "quote": {
-                "exact": "nats per byte",
-                "prefix": "one for held-out documents. Each plots loss on unseen text (",
-                "suffix": ", lower is better) against training compute on a log scale, "
-              },
-              "start": {
-                "css": "p#ergo2-ladder-desc",
-                "textOffset": 111
-              },
-              "version": 1
-            },
-            "endOffset": 124,
-            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[34]/div[1]/div[1]/div[1]/div[1]/div[1]/figure[1]/div[1]/p[1]/text()[1]",
-            "startOffset": 111,
-            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[34]/div[1]/div[1]/div[1]/div[1]/div[1]/figure[1]/div[1]/p[1]/text()[1]",
-            "text": "nats per byte"
-          },
-          "text": "nats per byte",
-          "url": "https://www.aboutamazon.com/amazon-ergo"
-        },
-        {
-          "color": "#dfeefc",
-          "createdAt": 1796185905690,
-          "id": "hk-ai-preview-1796185905689-7441",
-          "kind": "passage",
-          "note": "AI：使用不同規模的小模型預測大型模型的表現。\n=> 降低直接進行大規模訓練的不確定性。",
-          "range": {
-            "anchors": {
-              "createdAt": 1796185905689,
-              "end": {
-                "css": "article > div.contentContainer.block:nth-of-type(33) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
-                "textOffset": 114
-              },
-              "quote": {
-                "exact": "We used scaling laws to predict the performance of our largest models by fitting against a ladder of smaller ones.",
-                "prefix": "a with the same scorer. * Post-trained models.Scaling ladder",
-                "suffix": " Our intermediate and largest models match the prediction al"
-              },
-              "start": {
-                "css": "h3#scaling-ladder",
-                "textOffset": 14
-              },
-              "version": 1
-            },
-            "endOffset": 114,
-            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[33]/div[1]/span[1]/div[1]/span[1]/text()[1]",
-            "startOffset": 14,
-            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[32]/div[1]/h3[1]/text()[1]",
-            "text": "We used scaling laws to predict the performance of our largest models by fitting against a ladder of smaller ones."
-          },
-          "text": "We used scaling laws to predict the performance of our largest models by fitting against a ladder of smaller ones.",
-          "url": "https://www.aboutamazon.com/amazon-ergo"
-        },
-        {
-          "color": "#ffe6cc",
-          "createdAt": 1796185905690,
-          "id": "hk-ai-preview-1796185905690-34532",
-          "kind": "passage",
-          "note": "AI：評估資料經過訓練資料去重，但未對外公開。\n=> 降低資料洩漏風險，卻也限制第三方重現結果。",
-          "range": {
-            "anchors": {
-              "createdAt": 1796185905690,
-              "end": {
-                "css": "article > div.contentContainer.block:nth-of-type(29) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2:nth-of-type(2)",
-                "textOffset": 322
-              },
-              "quote": {
-                "exact": "Neither is publicly available, and both were deduplicated against Ergo’s training data.",
-                "prefix": "predates widespread use of AI coding agents, and documents. ",
-                "suffix": "With much less training compute, Ergo’s base model has lower"
-              },
-              "start": {
-                "css": "article > div.contentContainer.block:nth-of-type(29) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2:nth-of-type(2)",
-                "textOffset": 235
-              },
-              "version": 1
-            },
-            "endOffset": 322,
-            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[29]/div[1]/span[1]/div[1]/span[2]/text()[1]",
-            "startOffset": 235,
-            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[29]/div[1]/span[1]/div[1]/span[2]/text()[1]",
-            "text": "Neither is publicly available, and both were deduplicated against Ergo’s training data."
-          },
-          "text": "Neither is publicly available, and both were deduplicated against Ergo’s training data.",
-          "url": "https://www.aboutamazon.com/amazon-ergo"
-        },
-        {
-          "color": "#dfeefc",
-          "createdAt": 1796185905690,
-          "id": "hk-ai-preview-1796185905690-92165",
-          "kind": "passage",
-          "note": "AI：在相同 Loss 下比較不同模型所需的訓練算力。\n=> 說明效率倍數並不是直接比較推理速度。",
-          "range": {
-            "anchors": {
-              "createdAt": 1796185905690,
-              "end": {
-                "css": "article > div.contentContainer.block:nth-of-type(29) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2:nth-of-type(2)",
-                "textOffset": 105
-              },
-              "quote": {
-                "exact": "Efficiency is defined as the ratio of compute necessary to achieve a fixed loss (in nats per byte, NPB).",
-                "prefix": "07.24653 (Aug 2026), Sec. 3.2 and Fig. 7.How we measure it. ",
-                "suffix": " We measure loss on two held-out datasets: code, from a snap"
-              },
-              "start": {
-                "css": "article > div.contentContainer.block:nth-of-type(29) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2:nth-of-type(2)",
-                "textOffset": 1
-              },
-              "version": 1
-            },
-            "endOffset": 105,
-            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[29]/div[1]/span[1]/div[1]/span[2]/text()[1]",
-            "startOffset": 1,
-            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[29]/div[1]/span[1]/div[1]/span[2]/text()[1]",
-            "text": "Efficiency is defined as the ratio of compute necessary to achieve a fixed loss (in nats per byte, NPB)."
-          },
-          "text": "Efficiency is defined as the ratio of compute necessary to achieve a fixed loss (in nats per byte, NPB).",
-          "url": "https://www.aboutamazon.com/amazon-ergo"
-        },
-        {
-          "color": "#dfeefc",
-          "createdAt": 1796185905691,
-          "id": "hk-ai-preview-1796185905690-52712",
-          "kind": "passage",
-          "note": "AI：MoE 讓模型容量與單次運算量不必等比例增加。\n=> 大幅提高參數規模，同時控制每個 Token 的運算量。",
-          "range": {
-            "anchors": {
-              "createdAt": 1796185905690,
-              "end": {
-                "css": "article > div.contentContainer.block:nth-of-type(24) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
-                "textOffset": 200
-              },
-              "quote": {
-                "exact": "Each token passes through only a small part of the network, so the model has 1.1 trillion parameters in total but uses only 55 billion of them for each token.",
-                "prefix": "ining.ArchitectureErgo is a mixture-of-experts transformer. ",
-                "suffix": "1.1TTotal parameters55BActive per token1MContext window, tok"
-              },
-              "start": {
-                "css": "article > div.contentContainer.block:nth-of-type(24) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
-                "textOffset": 42
-              },
-              "version": 1
-            },
-            "endOffset": 200,
-            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[24]/div[1]/span[1]/div[1]/span[1]/text()[1]",
-            "startOffset": 42,
-            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[24]/div[1]/span[1]/div[1]/span[1]/text()[1]",
-            "text": "Each token passes through only a small part of the network, so the model has 1.1 trillion parameters in total but uses only 55 billion of them for each token."
-          },
-          "text": "Each token passes through only a small part of the network, so the model has 1.1 trillion parameters in total but uses only 55 billion of them for each token.",
-          "url": "https://www.aboutamazon.com/amazon-ergo"
-        },
-        {
-          "color": "#dfeefc",
-          "createdAt": 1796185905691,
-          "id": "hk-ai-preview-1796185905691-848",
-          "kind": "term",
-          "note": "AI：由多個專家網路組成，每次只啟用部分專家的模型。\n例子：1.1T 參數中，每個 Token 僅使用 55B。\n在本文：作為 Ergo 降低單次運算量的核心架構。",
-          "range": {
-            "anchors": {
-              "createdAt": 1796185905691,
-              "end": {
-                "css": "article > div.contentContainer.block:nth-of-type(24) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
-                "textOffset": 40
-              },
-              "quote": {
-                "exact": "mixture-of-experts transformer",
-                "prefix": "ng 96% goodput throughout pretraining.ArchitectureErgo is a ",
-                "suffix": ". Each token passes through only a small part of the network"
-              },
-              "start": {
-                "css": "article > div.contentContainer.block:nth-of-type(24) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
-                "textOffset": 10
-              },
-              "version": 1
-            },
-            "endOffset": 40,
-            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[24]/div[1]/span[1]/div[1]/span[1]/text()[1]",
-            "startOffset": 10,
-            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[24]/div[1]/span[1]/div[1]/span[1]/text()[1]",
-            "text": "mixture-of-experts transformer"
-          },
-          "text": "mixture-of-experts transformer",
-          "url": "https://www.aboutamazon.com/amazon-ergo"
-        },
-        {
-          "color": "#dfeefc",
-          "createdAt": 1796185905691,
-          "id": "hk-ai-preview-1796185905691-3983",
-          "kind": "passage",
-          "note": "AI：建立具容錯能力與位元級確定性的訓練設施。\n=> 降低大規模訓練過程中的無效運算。",
-          "range": {
-            "anchors": {
-              "createdAt": 1796185905691,
-              "end": {
-                "css": "article > div.contentContainer.block:nth-of-type(22) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
-                "textOffset": 359
-              },
-              "quote": {
-                "exact": "Our pretraining infrastructure is fault-tolerant and bitwise deterministic, achieving 96% goodput throughout pretraining.",
-                "prefix": " post-trained on a mix of accelerators, including Trainium. ",
-                "suffix": "ArchitectureErgo is a mixture-of-experts transformer. Each t"
-              },
-              "start": {
-                "css": "article > div.contentContainer.block:nth-of-type(22) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
-                "textOffset": 238
-              },
-              "version": 1
-            },
-            "endOffset": 359,
-            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[22]/div[1]/span[1]/div[1]/span[1]/text()[1]",
-            "startOffset": 238,
-            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[22]/div[1]/span[1]/div[1]/span[1]/text()[1]",
-            "text": "Our pretraining infrastructure is fault-tolerant and bitwise deterministic, achieving 96% goodput throughout pretraining."
-          },
-          "text": "Our pretraining infrastructure is fault-tolerant and bitwise deterministic, achieving 96% goodput throughout pretraining.",
-          "url": "https://www.aboutamazon.com/amazon-ergo"
-        },
-        {
-          "color": "#dff2e0",
-          "createdAt": 1796185905691,
-          "id": "hk-ai-preview-1796185905691-77213",
-          "kind": "passage",
-          "note": "AI：搭配 SRAM 專用晶片進一步加速 Token 生成。\n=> 透過異質硬體分工改善推理階段的效能。",
-          "range": {
-            "anchors": {
-              "createdAt": 1796185905691,
-              "end": {
-                "css": "article > div.contentContainer.block:nth-of-type(20) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2:nth-of-type(2)",
-                "textOffset": 285
-              },
-              "quote": {
-                "exact": "Running on both chips, Ergo reaches 2,200 output tokens per second, nearly 5x its already industry-leading standard speed.",
-                "prefix": " take on work from the token generation phase of inference. ",
-                "suffix": " Turbo mode is available in limited preview, and its pricing"
-              },
-              "start": {
-                "css": "article > div.contentContainer.block:nth-of-type(20) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2:nth-of-type(2)",
-                "textOffset": 163
-              },
-              "version": 1
-            },
-            "endOffset": 285,
-            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[20]/div[1]/span[1]/div[1]/span[2]/text()[1]",
-            "startOffset": 163,
-            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[20]/div[1]/span[1]/div[1]/span[2]/text()[1]",
-            "text": "Running on both chips, Ergo reaches 2,200 output tokens per second, nearly 5x its already industry-leading standard speed."
-          },
-          "text": "Running on both chips, Ergo reaches 2,200 output tokens per second, nearly 5x its already industry-leading standard speed.",
-          "url": "https://www.aboutamazon.com/amazon-ergo"
-        },
-        {
-          "color": "#dfeefc",
-          "createdAt": 1796185905692,
-          "id": "hk-ai-preview-1796185905692-64126",
-          "kind": "passage",
-          "note": "AI：透過模型、硬體與軟體的協同設計提高速度。\n=> 推理優化不只依賴模型架構，也涉及基礎設施。",
-          "range": {
-            "anchors": {
-              "createdAt": 1796185905691,
-              "end": {
-                "css": "article > div.contentContainer.block:nth-of-type(18) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
-                "textOffset": 358
-              },
-              "quote": {
-                "exact": "Ergo’s speed comes from co-designing the model, hardware, and software.",
-                "prefix": "a fraction of the cost of models with similar capabilities. ",
-                "suffix": "\nOn Amazon BedrockUse on Amazon Bedrock\n\nPrice per million t"
-              },
-              "start": {
-                "css": "article > div.contentContainer.block:nth-of-type(18) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
-                "textOffset": 287
-              },
-              "version": 1
-            },
-            "endOffset": 358,
-            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[18]/div[1]/span[1]/div[1]/span[1]/text()[1]",
-            "startOffset": 287,
-            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[18]/div[1]/span[1]/div[1]/span[1]/text()[1]",
-            "text": "Ergo’s speed comes from co-designing the model, hardware, and software."
-          },
-          "text": "Ergo’s speed comes from co-designing the model, hardware, and software.",
-          "url": "https://www.aboutamazon.com/amazon-ergo"
-        },
-        {
-          "color": "#dff2e0",
-          "createdAt": 1796185905692,
-          "id": "hk-ai-preview-1796185905692-8897",
-          "kind": "passage",
-          "note": "AI：能自主探索問題、執行任務並驗證結果。\n=> 展現模型作為 AI Agent 的核心能力。",
-          "range": {
-            "anchors": {
-              "createdAt": 1796185905692,
-              "end": {
-                "css": "article > div.contentContainer.block:nth-of-type(15) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
-                "textOffset": 136
-              },
-              "quote": {
-                "exact": "Ergo can carry out long, multi-step tasks autonomously: it explores the problem, verifies its work, and stops once the task is complete.",
-                "prefix": "go50% faster and 10% lower cost vs Kimi K3.1 ProErgo at work",
-                "suffix": " Engineers can hand it a design document and get a working f"
-              },
-              "start": {
-                "css": "h2#ergo-at-work",
-                "textOffset": 12
-              },
-              "version": 1
-            },
-            "endOffset": 136,
-            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[15]/div[1]/span[1]/div[1]/span[1]/text()[1]",
-            "startOffset": 12,
-            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[14]/div[1]/h2[1]/text()[1]",
-            "text": "Ergo can carry out long, multi-step tasks autonomously: it explores the problem, verifies its work, and stops once the task is complete."
-          },
-          "text": "Ergo can carry out long, multi-step tasks autonomously: it explores the problem, verifies its work, and stops once the task is complete.",
-          "url": "https://www.aboutamazon.com/amazon-ergo"
-        },
-        {
-          "color": "#dff2e0",
-          "createdAt": 1796185905693,
-          "id": "hk-ai-preview-1796185905692-21647",
-          "kind": "passage",
-          "note": "AI：除了答題能力，也比較完成任務的時間與成本。\n=> 將模型評估延伸至實際部署的經濟效益。",
-          "range": {
-            "anchors": {
-              "createdAt": 1796185905692,
-              "end": {
-                "css": "article > div.contentContainer.block:nth-of-type(12) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
-                "textOffset": 153
-              },
-              "quote": {
-                "exact": "On AI SWE, it averages 14.3 minutes and $1.41 per task: 50% faster than Kimi K3.1 Pro, at about 10% lower cost.",
-                "prefix": "d cells: our runs.Ergo is also faster and cheaper per task. ",
-                "suffix": "Ergo leads on speed and cost in this comparisonAI SWE (FMR-B"
-              },
-              "start": {
-                "css": "article > div.contentContainer.block:nth-of-type(12) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
-                "textOffset": 42
-              },
-              "version": 1
-            },
-            "endOffset": 153,
-            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[12]/div[1]/span[1]/div[1]/span[1]/text()[1]",
-            "startOffset": 42,
-            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[12]/div[1]/span[1]/div[1]/span[1]/text()[1]",
-            "text": "On AI SWE, it averages 14.3 minutes and $1.41 per task: 50% faster than Kimi K3.1 Pro, at about 10% lower cost."
-          },
-          "text": "On AI SWE, it averages 14.3 minutes and $1.41 per task: 50% faster than Kimi K3.1 Pro, at about 10% lower cost.",
-          "url": "https://www.aboutamazon.com/amazon-ergo"
-        },
-        {
-          "color": "#dfeefc",
-          "createdAt": 1796185905693,
-          "id": "hk-ai-preview-1796185905693-81327",
-          "kind": "passage",
-          "note": "AI：使用未參與訓練的真實企業任務評估模型。\n=> 補充公開 Benchmark 無法完整反映的實務能力。",
-          "range": {
-            "anchors": {
-              "createdAt": 1796185905693,
-              "end": {
-                "css": "article > div.contentContainer.block:nth-of-type(5) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
-                "textOffset": 310
-              },
-              "quote": {
-                "exact": "These are held-out tasks: their data is kept out of training, so we believe they are the most objective measure of how Ergo will perform on the varied, real problems customers use AI to solve.",
-                "prefix": "ss Amazon’s businesses, ranging from retail to chip design. ",
-                "suffix": " On this held-out set, Ergo outperforms every open-weights m"
-              },
-              "start": {
-                "css": "article > div.contentContainer.block:nth-of-type(5) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
-                "textOffset": 118
-              },
-              "version": 1
-            },
-            "endOffset": 310,
-            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[5]/div[1]/span[1]/div[1]/span[1]/text()[1]",
-            "startOffset": 118,
-            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[5]/div[1]/span[1]/div[1]/span[1]/text()[1]",
-            "text": "These are held-out tasks: their data is kept out of training, so we believe they are the most objective measure of how Ergo will perform on the varied, real problems customers use AI to solve."
-          },
-          "text": "These are held-out tasks: their data is kept out of training, so we believe they are the most objective measure of how Ergo will perform on the varied, real problems customers use AI to solve.",
-          "url": "https://www.aboutamazon.com/amazon-ergo"
-        },
-        {
-          "color": "#ece3fa",
-          "createdAt": 1796185905693,
-          "id": "hk-ai-preview-1796185905693-98386",
-          "kind": "passage",
-          "note": "AI：同時追求企業 Agent 能力、推理速度與低成本。\n=> 確立模型定位，而非單純追求最高 Benchmark。",
-          "range": {
-            "anchors": {
-              "createdAt": 1796185905693,
-              "end": {
-                "css": "article > div.contentContainer.block > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
-                "textOffset": 241
-              },
-              "quote": {
-                "exact": "We’ve designed Ergo to excel at enterprise agent and software development work while being one of the fastest and lowest-cost models available today.",
-                "prefix": "Ergo, an agentic reasoning model built for real-world work. ",
-                "suffix": "We’re also excited to be releasing Ergo as a fully open-weig"
-              },
-              "start": {
-                "css": "article > div.contentContainer.block > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
-                "textOffset": 92
-              },
-              "version": 1
-            },
-            "endOffset": 241,
-            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[1]/div[1]/span[1]/div[1]/span[1]/text()[1]",
-            "startOffset": 92,
-            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[1]/div[1]/span[1]/div[1]/span[1]/text()[1]",
-            "text": "We’ve designed Ergo to excel at enterprise agent and software development work while being one of the fastest and lowest-cost models available today."
-          },
-          "text": "We’ve designed Ergo to excel at enterprise agent and software development work while being one of the fastest and lowest-cost models available today.",
-          "url": "https://www.aboutamazon.com/amazon-ergo"
-        },
-        {
-          "color": "#fff5b8",
-          "createdAt": 1796195358329,
-          "id": "hk-1796195358327-66892",
-          "note": "完全開源",
-          "range": {
-            "anchors": {
-              "createdAt": 1796195358327,
-              "end": {
-                "css": "article > div.contentContainer.block:nth-of-type(2) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
-                "textOffset": 70
-              },
-              "quote": {
-                "exact": "releasing Ergo as a fully open-weights model.",
-                "prefix": "體和軟體開發領域中脫穎而出，同時成為目前速度最快、成本最低的模型之一。We’re also excited to be ",
-                "suffix": " Customers have told us that open-weights put them in contro"
-              },
-              "start": {
-                "css": "article > div.contentContainer.block:nth-of-type(2) > div.contentItem-role-text > span.text.v2 > div.text > span.text.v2",
-                "textOffset": 25
-              },
-              "version": 1
-            },
-            "endOffset": 70,
-            "endXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[2]/div[1]/span[1]/div[1]/span[1]/text()[1]",
-            "startOffset": 25,
-            "startXPath": "/html[1]/body[1]/div[2]/section[1]/div[2]/main[1]/article[1]/div[1]/article[1]/div[2]/div[1]/span[1]/div[1]/span[1]/text()[1]",
-            "text": "releasing Ergo as a fully open-weights model."
-          },
-          "text": "releasing Ergo as a fully open-weights model.",
-          "url": "https://www.aboutamazon.com/amazon-ergo"
-        }
-      ],
-      "note": {
-        "context": "核心觀點：Amazon 推出開放權重模型 Ergo，透過模型、硬體與軟體的協同設計，在維持程式開發與 Agent 任務能力的同時，降低推理成本並提高生成速度。\n\n1. 模型能力與實際工作表現\nErgo 主要針對企業 Agent 與軟體工程任務設計。\nDeepSWE 達到 74.2%，AutomationBench-AA 達到 70.0%，在開放權重模型中具有競爭力。\nAmazon 也使用未參與訓練的內部任務進行評估。\n結果超越受測的開放權重模型與部分上一代閉源模型，但複雜工程與長程任務仍落後當代前沿閉源模型。\n\n2. 推理速度與成本\n標準模式：透過 Trainium3 達到每秒 400 個以上的輸出 Token。\nTurbo Mode：加入 SRAM 專用晶片，將生成速度提高至每秒 2,200 Token，目前限量預覽。\n標準模式每百萬輸入／輸出 Token 分別為 1／3 美元。\nAmazon 的 AI SWE 測試顯示，Ergo 完成單一任務平均需要 14.3 分鐘與 1.41 美元。\n\n3. 模型架構與訓練效率\nErgo 採用 MoE 架構，總參數為 1.1T，每個 Token 僅啟用 55B。\n支援 1M Context Window 與 128K 最大輸出。\nAmazon 透過固定 Loss 比較所需訓練算力，估計程式碼與文件的運算效率分別為 Kimi K2 Base 的 19.6 倍與 5.9 倍。\n另外透過小模型建立 Scaling Law，成功預測大型模型的 Loss。\n但效率測試使用未公開的資料集，仍有獨立驗證的限制。\n\n4. 安全性與開放部署\nErgo 支援自行部署、Fine-tuning、修改及商業使用。\nAmazon 在發布前測試危險操作、惡意指令與隱私洩漏等風險。\nBedrock 提供零資料保留，但自行部署的安全責任由使用者承擔。\nAmazon 將 Ergo 定位為後續發展更大型模型的起點。",
-        "formatVersion": 2,
-        "generatedAt": 1796185905717,
-        "guideHighlights": [
-          {
-            "color": "#ece3fa",
-            "extra": "",
-            "kind": "passage",
-            "reason": "同時追求企業 Agent 能力、推理速度與低成本。\n=> 確立模型定位，而非單純追求最高 Benchmark。",
-            "source": "",
-            "text": "We’ve designed Ergo to excel at enterprise agent and software development work while being one of the fastest and lowest-cost models available today.",
-            "unavailable": false
-          },
-          {
-            "color": "#dfeefc",
-            "extra": "",
-            "kind": "passage",
-            "reason": "使用未參與訓練的真實企業任務評估模型。\n=> 補充公開 Benchmark 無法完整反映的實務能力。",
-            "source": "",
-            "text": "These are held-out tasks: their data is kept out of training, so we believe they are the most objective measure of how Ergo will perform on the varied, real problems customers use AI to solve.",
-            "unavailable": false
-          },
-          {
-            "color": "#dff2e0",
-            "extra": "",
-            "kind": "passage",
-            "reason": "除了答題能力，也比較完成任務的時間與成本。\n=> 將模型評估延伸至實際部署的經濟效益。",
-            "source": "",
-            "text": "On AI SWE, it averages 14.3 minutes and $1.41 per task: 50% faster than Kimi K3.1 Pro, at about 10% lower cost.",
-            "unavailable": false
-          },
-          {
-            "color": "#dff2e0",
-            "extra": "",
-            "kind": "passage",
-            "reason": "能自主探索問題、執行任務並驗證結果。\n=> 展現模型作為 AI Agent 的核心能力。",
-            "source": "",
-            "text": "Ergo can carry out long, multi-step tasks autonomously: it explores the problem, verifies its work, and stops once the task is complete.",
-            "unavailable": false
-          },
-          {
-            "color": "#dfeefc",
-            "extra": "",
-            "kind": "passage",
-            "reason": "透過模型、硬體與軟體的協同設計提高速度。\n=> 推理優化不只依賴模型架構，也涉及基礎設施。",
-            "source": "",
-            "text": "Ergo’s speed comes from co-designing the model, hardware, and software.",
-            "unavailable": false
-          },
-          {
-            "color": "#dff2e0",
-            "extra": "",
-            "kind": "passage",
-            "reason": "搭配 SRAM 專用晶片進一步加速 Token 生成。\n=> 透過異質硬體分工改善推理階段的效能。",
-            "source": "",
-            "text": "Running on both chips, Ergo reaches 2,200 output tokens per second, nearly 5x its already industry-leading standard speed.",
-            "unavailable": false
-          },
-          {
-            "color": "#dfeefc",
-            "extra": "",
-            "kind": "passage",
-            "reason": "建立具容錯能力與位元級確定性的訓練設施。\n=> 降低大規模訓練過程中的無效運算。",
-            "source": "",
-            "text": "Our pretraining infrastructure is fault-tolerant and bitwise deterministic, achieving 96% goodput throughout pretraining.",
-            "unavailable": false
-          },
-          {
-            "color": "#dfeefc",
-            "extra": "",
-            "kind": "passage",
-            "reason": "MoE 讓模型容量與單次運算量不必等比例增加。\n=> 大幅提高參數規模，同時控制每個 Token 的運算量。",
-            "source": "",
-            "text": "Each token passes through only a small part of the network, so the model has 1.1 trillion parameters in total but uses only 55 billion of them for each token.",
-            "unavailable": false
-          },
-          {
-            "color": "#dfeefc",
-            "extra": "",
-            "kind": "passage",
-            "reason": "在相同 Loss 下比較不同模型所需的訓練算力。\n=> 說明效率倍數並不是直接比較推理速度。",
-            "source": "",
-            "text": "Efficiency is defined as the ratio of compute necessary to achieve a fixed loss (in nats per byte, NPB).",
-            "unavailable": false
-          },
-          {
-            "color": "#ffe6cc",
-            "extra": "",
-            "kind": "passage",
-            "reason": "評估資料經過訓練資料去重，但未對外公開。\n=> 降低資料洩漏風險，卻也限制第三方重現結果。",
-            "source": "",
-            "text": "Neither is publicly available, and both were deduplicated against Ergo’s training data.",
-            "unavailable": false
-          },
-          {
-            "color": "#dfeefc",
-            "extra": "",
-            "kind": "passage",
-            "reason": "使用不同規模的小模型預測大型模型的表現。\n=> 降低直接進行大規模訓練的不確定性。",
-            "source": "",
-            "text": "We used scaling laws to predict the performance of our largest models by fitting against a ladder of smaller ones.",
-            "unavailable": false
-          },
-          {
-            "color": "#ffe6cc",
-            "extra": "",
-            "kind": "passage",
-            "reason": "自行部署與微調的安全責任由使用者承擔。\n=> 開放權重帶來控制權，也轉移了安全管理責任。",
-            "source": "",
-            "text": "Because the weights are open, customers who fine-tune or self-host Ergo are responsible for evaluating and safeguarding their own deployments, including protecting their own runtime data, and applying appropriate runtime controls.",
-            "unavailable": false
-          }
-        ],
-        "guideTerms": [
-          {
-            "color": "#dfeefc",
-            "covered": true,
-            "explanation": "未參與模型訓練、專門保留作為評估的任務。\n例子：使用訓練時未見過的企業程式開發需求測試模型。\n在本文：用來衡量 Ergo 處理真實未知任務的能力。",
-            "kind": "term",
-            "reason": "未參與模型訓練、專門保留作為評估的任務。\n例子：使用訓練時未見過的企業程式開發需求測試模型。\n在本文：用來衡量 Ergo 處理真實未知任務的能力。",
-            "text": "held-out tasks",
-            "unavailable": true
-          },
-          {
-            "color": "#dfeefc",
-            "covered": true,
-            "explanation": "訓練過程中真正產生有效訓練進度的比例。\n例子：扣除故障、重啟及重複計算造成的時間損失。\n在本文：Amazon 回報預訓練期間達到 96%。",
-            "kind": "term",
-            "reason": "訓練過程中真正產生有效訓練進度的比例。\n例子：扣除故障、重啟及重複計算造成的時間損失。\n在本文：Amazon 回報預訓練期間達到 96%。",
-            "text": "goodput",
-            "unavailable": true
-          },
-          {
-            "color": "#dfeefc",
-            "explanation": "由多個專家網路組成，每次只啟用部分專家的模型。\n例子：1.1T 參數中，每個 Token 僅使用 55B。\n在本文：作為 Ergo 降低單次運算量的核心架構。",
-            "kind": "term",
-            "reason": "由多個專家網路組成，每次只啟用部分專家的模型。\n例子：1.1T 參數中，每個 Token 僅使用 55B。\n在本文：作為 Ergo 降低單次運算量的核心架構。",
-            "text": "mixture-of-experts transformer",
-            "unavailable": false
-          },
-          {
-            "color": "#dfeefc",
-            "explanation": "以自然對數衡量每個位元組的平均預測損失。\n例子：相同資料下，0.1559 代表比 0.1564 更低的損失。\n在本文：用來比較不同模型的 Loss 與訓練效率。",
-            "kind": "term",
-            "reason": "以自然對數衡量每個位元組的平均預測損失。\n例子：相同資料下，0.1559 代表比 0.1564 更低的損失。\n在本文：用來比較不同模型的 Loss 與訓練效率。",
-            "text": "nats per byte",
-            "unavailable": false
-          },
-          {
-            "color": "#dfeefc",
-            "covered": true,
-            "explanation": "描述模型效能與訓練規模之間關係的經驗定律。\n例子：根據小模型的 Loss 預測大型模型的 Loss。\n在本文：Amazon 的實測結果接近定律預測值。",
-            "kind": "term",
-            "reason": "描述模型效能與訓練規模之間關係的經驗定律。\n例子：根據小模型的 Loss 預測大型模型的 Loss。\n在本文：Amazon 的實測結果接近定律預測值。",
-            "text": "scaling laws",
-            "unavailable": true
-          }
-        ],
-        "model": "chatgpt-web",
-        "provider": "chatgpt",
-        "unlocatedHighlights": [],
-        "unlocatedTerms": [
-          {
-            "explanation": "未參與模型訓練、專門保留作為評估的任務。\n例子：使用訓練時未見過的企業程式開發需求測試模型。\n在本文：用來衡量 Ergo 處理真實未知任務的能力。",
-            "text": "held-out tasks",
-            "unavailable": true
-          },
-          {
-            "explanation": "描述模型效能與訓練規模之間關係的經驗定律。\n例子：根據小模型的 Loss 預測大型模型的 Loss。\n在本文：Amazon 的實測結果接近定律預測值。",
-            "text": "scaling laws",
-            "unavailable": true
-          },
-          {
-            "explanation": "訓練過程中真正產生有效訓練進度的比例。\n例子：扣除故障、重啟及重複計算造成的時間損失。\n在本文：Amazon 回報預訓練期間達到 96%。",
-            "text": "goodput",
-            "unavailable": true
-          }
-        ],
-        "url": "https://www.aboutamazon.com/amazon-ergo"
-      },
-      "mindmap": {
-        "generatedAt": 1796185905778,
-        "outline": "# Amazon Ergo\n- 模型定位\n  - 企業 Agent\n  - 軟體工程\n  - 開放權重\n- 模型評測\n  - 公開 Benchmark\n    - 程式開發\n    - 科學與機器學習\n    - 專業工作\n  - 企業內部評測\n    - 未見過的任務\n    - 長程任務能力\n    - 程式碼品質\n  - 任務成本\n    - 完成時間\n    - 單次費用\n- 自主任務執行\n  - 程式開發\n    - 西洋棋遊戲\n    - 黑洞光線模擬\n    - 傅立葉轉換\n    - 流量限制函式庫\n  - 專業工作\n    - 發票審核\n    - 客服郵件分類\n- 推理效率\n  - 軟硬體協同設計\n    - Trainium3\n      - 400+ TPS\n    - Trainium3SR\n      - 2200 TPS\n  - 部署方式\n    - Amazon Bedrock\n    - SGLang\n    - vLLM\n    - SageMaker AI\n- 模型訓練\n  - 訓練基礎設施\n    - 容錯能力\n    - 位元級確定性\n    - 96% goodput\n  - MoE 架構\n    - 1.1T 總參數\n    - 55B 啟用參數\n    - 1M Context Window\n  - 運算效率\n    - 固定 Loss\n    - 訓練算力比較\n    - 未公開評估資料\n  - Scaling Laws\n    - 小模型擬合\n    - 大模型效能預測\n    - 實際 Loss 驗證\n- 安全與隱私\n  - 有害內容\n  - Agent 行為\n    - 危險操作確認\n    - 惡意指令防護\n  - 隱私保護\n    - 零資料保留\n    - 自行部署責任\n- 模型授權與未來\n  - 商業使用\n  - 微調與重新散布\n  - 可接受使用政策\n  - 更大型模型",
-        "title": "Amazon Ergo"
-      },
-      "readingDesk": {
-        "cards": [
-          {
-            "collapsed": false,
-            "id": "article-context",
-            "text": "",
-            "type": "context",
-            "x": 1206.3,
-            "y": 153.246
-          }
-        ],
-        "updatedAt": 1796202538646,
-        "version": 1
       }
     },
     {
