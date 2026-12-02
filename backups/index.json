@@ -1,7 +1,7 @@
 {
   "type": "highlight-keeper-index",
   "version": 1,
-  "totalPages": 704,
+  "totalPages": 705,
   "fullBackup": "highlight-keeper.json",
   "categories": [
     {
@@ -16,14 +16,24 @@
       "pageCount": 17
     },
     {
+      "tag": "成本控制",
+      "file": "categories/成本控制.json",
+      "pageCount": 13
+    },
+    {
       "tag": "多模態模型",
       "file": "categories/多模態模型.json",
       "pageCount": 12
     },
     {
-      "tag": "成本控制",
-      "file": "categories/成本控制.json",
-      "pageCount": 12
+      "tag": "大型語言模型",
+      "file": "categories/大型語言模型.json",
+      "pageCount": 10
+    },
+    {
+      "tag": "延遲優化",
+      "file": "categories/延遲優化.json",
+      "pageCount": 10
     },
     {
       "tag": "機器學習",
@@ -36,19 +46,9 @@
       "pageCount": 10
     },
     {
-      "tag": "大型語言模型",
-      "file": "categories/大型語言模型.json",
-      "pageCount": 9
-    },
-    {
-      "tag": "延遲優化",
-      "file": "categories/延遲優化.json",
-      "pageCount": 9
-    },
-    {
       "tag": "開源模型",
       "file": "categories/開源模型.json",
-      "pageCount": 8
+      "pageCount": 9
     },
     {
       "tag": "人工智慧對齊",
@@ -61,19 +61,24 @@
       "pageCount": 7
     },
     {
+      "tag": "AI 代理人",
+      "file": "categories/AI 代理人.json",
+      "pageCount": 5
+    },
+    {
       "tag": "提示詞工程",
       "file": "categories/提示詞工程.json",
+      "pageCount": 5
+    },
+    {
+      "tag": "模型評測",
+      "file": "categories/模型評測.json",
       "pageCount": 5
     },
     {
       "tag": "開發者指南",
       "file": "categories/開發者指南.json",
       "pageCount": 5
-    },
-    {
-      "tag": "AI 代理人",
-      "file": "categories/AI 代理人.json",
-      "pageCount": 4
     },
     {
       "tag": "RAG",
@@ -88,11 +93,6 @@
     {
       "tag": "智慧體記憶",
       "file": "categories/智慧體記憶.json",
-      "pageCount": 4
-    },
-    {
-      "tag": "模型評測",
-      "file": "categories/模型評測.json",
       "pageCount": 4
     },
     {
