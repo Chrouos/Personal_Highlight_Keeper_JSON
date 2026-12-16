@@ -1,34 +1,34 @@
 {
   "type": "highlight-keeper-index",
   "version": 1,
-  "totalPages": 711,
+  "totalPages": 731,
   "fullBackup": "highlight-keeper.json",
   "categories": [
     {
       "tag": null,
       "untagged": true,
       "file": "categories/_untagged.json",
-      "pageCount": 672
+      "pageCount": 689
     },
     {
       "tag": "人工智慧",
       "file": "categories/人工智慧.json",
-      "pageCount": 17
+      "pageCount": 18
     },
     {
       "tag": "成本控制",
       "file": "categories/成本控制.json",
-      "pageCount": 13
+      "pageCount": 14
     },
     {
       "tag": "多模態模型",
       "file": "categories/多模態模型.json",
-      "pageCount": 12
+      "pageCount": 13
     },
     {
       "tag": "大型語言模型",
       "file": "categories/大型語言模型.json",
-      "pageCount": 10
+      "pageCount": 13
     },
     {
       "tag": "延遲優化",
@@ -48,12 +48,17 @@
     {
       "tag": "開源模型",
       "file": "categories/開源模型.json",
-      "pageCount": 9
+      "pageCount": 10
     },
     {
       "tag": "人工智慧對齊",
       "file": "categories/人工智慧對齊.json",
-      "pageCount": 7
+      "pageCount": 9
+    },
+    {
+      "tag": "模型評測",
+      "file": "categories/模型評測.json",
+      "pageCount": 8
     },
     {
       "tag": "自然語言處理",
@@ -63,16 +68,11 @@
     {
       "tag": "AI 代理人",
       "file": "categories/AI 代理人.json",
-      "pageCount": 5
+      "pageCount": 6
     },
     {
       "tag": "提示詞工程",
       "file": "categories/提示詞工程.json",
-      "pageCount": 5
-    },
-    {
-      "tag": "模型評測",
-      "file": "categories/模型評測.json",
       "pageCount": 5
     },
     {
@@ -123,11 +123,21 @@
     {
       "tag": "具身智能",
       "file": "categories/具身智能.json",
+      "pageCount": 3
+    },
+    {
+      "tag": "AI 安全",
+      "file": "categories/AI 安全.json",
       "pageCount": 2
     },
     {
       "tag": "即時語音",
       "file": "categories/即時語音.json",
+      "pageCount": 2
+    },
+    {
+      "tag": "強化學習",
+      "file": "categories/強化學習.json",
       "pageCount": 2
     },
     {
@@ -251,6 +261,11 @@
       "pageCount": 1
     },
     {
+      "tag": "Perplexity",
+      "file": "categories/Perplexity.json",
+      "pageCount": 1
+    },
+    {
       "tag": "PlayStation",
       "file": "categories/PlayStation.json",
       "pageCount": 1
@@ -323,11 +338,6 @@
     {
       "tag": "工作轉型",
       "file": "categories/工作轉型.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "強化學習",
-      "file": "categories/強化學習.json",
       "pageCount": 1
     },
     {
@@ -443,6 +453,11 @@
     {
       "tag": "電玩產業趨勢",
       "file": "categories/電玩產業趨勢.json",
+      "pageCount": 1
+    },
+    {
+      "tag": "預訓練",
+      "file": "categories/預訓練.json",
       "pageCount": 1
     }
   ]

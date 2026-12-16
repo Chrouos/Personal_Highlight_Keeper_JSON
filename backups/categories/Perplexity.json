@@ -1,0 +1,797 @@
+{
+  "type": "highlight-keeper-bulk",
+  "version": 2,
+  "category": "Perplexity",
+  "pages": [
+    {
+      "url": "https://openai.com/index/perplexity-and-intelligence/",
+      "title": "困惑與智慧 | OpenAI",
+      "tags": [
+        "大型語言模型",
+        "模型評測",
+        "AI 安全",
+        "人工智慧對齊",
+        "預訓練",
+        "Perplexity"
+      ],
+      "entries": [
+        {
+          "color": "#fff5b8",
+          "createdAt": 1796617311850,
+          "id": "hk-1796617311831-83741",
+          "note": "衡量 AI 智慧的發展，Pretraining Loss 可能比下游任務的 Benchmark 更具長期參考價值\n\n[翻譯] 我主張建立困惑度（或等效的交叉熵損失）作為模型開發人員之間進行比較並告知共享安全標準的指標。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796617311830,
+              "end": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(3) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 294
+              },
+              "quote": {
+                "exact": "I argue for establishing perplexity (or, equivalently, cross-entropy loss) as a metric to compare between model developers and inform shared safety standards.",
+                "prefix": "y to understanding the arc of advances in AI. In this post, ",
+                "suffix": " As a first step, I provide more transparency into pretraini"
+              },
+              "start": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(3) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 136
+              },
+              "version": 1
+            },
+            "endOffset": 294,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[3]/p[1]/span[1]/text()[1]",
+            "startOffset": 136,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[3]/p[1]/span[1]/text()[1]",
+            "text": "I argue for establishing perplexity (or, equivalently, cross-entropy loss) as a metric to compare between model developers and inform shared safety standards."
+          },
+          "text": "I argue for establishing perplexity (or, equivalently, cross-entropy loss) as a metric to compare between model developers and inform shared safety standards.",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1796617392905,
+          "id": "hk-1796617392885-64681",
+          "note": "Pretraining 負責形成潛在能力\nPost-training 則負責引導模型展現這些能力",
+          "range": {
+            "anchors": {
+              "createdAt": 1796617392885,
+              "end": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(4) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 43
+              },
+              "quote": {
+                "exact": "A simplified, but fundamentally informative",
+                "prefix": "建立共同安全措施的緊迫性相比，這種擔憂顯得微不足道。 OpenAI希望這能成為建構未來速度控制工作的共同科學基礎的一步。",
+                "suffix": ", view of AI development is that first, one builds a large c"
+              },
+              "start": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(4) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 0
+              },
+              "version": 1
+            },
+            "endOffset": 43,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[4]/p[1]/span[1]/text()[1]",
+            "startOffset": 0,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[4]/p[1]/span[1]/text()[1]",
+            "text": "A simplified, but fundamentally informative"
+          },
+          "text": "A simplified, but fundamentally informative",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1796617521207,
+          "id": "hk-1796617521187-657",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1796617521187,
+              "end": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(4) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 351
+              },
+              "quote": {
+                "exact": "finetuning or reinforcement learning—in different contexts to elicit the latent capabilities of that model.",
+                "prefix": "taset, then applies a variety of techniques—like prompting, ",
+                "suffix": " Algorithmic progress can blur the distinction between train"
+              },
+              "start": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(4) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 244
+              },
+              "version": 1
+            },
+            "endOffset": 214,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[4]/p[1]/span[2]/text()[1]",
+            "startOffset": 107,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[4]/p[1]/span[2]/text()[1]",
+            "text": "finetuning or reinforcement learning—in different contexts to elicit the latent capabilities of that model."
+          },
+          "text": "finetuning or reinforcement learning—in different contexts to elicit the latent capabilities of that model.",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1796630314931,
+          "id": "hk-ai-preview-1796630314930-35080",
+          "kind": "passage",
+          "note": "AI：公開數值源於固定的內部程式碼評估資料。\n=> 本文的能力門檻不能直接套用至其他資料集。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796630314930,
+              "end": {
+                "css": "li#citation-bottom-3 > div.mb-0.\\[\\&_p\\]\\:mb-0\\! > p.wrap-break-word.\\[word-break\\:break-word\\]",
+                "textOffset": 99
+              },
+              "quote": {
+                "exact": "The primary held-out datasets we’ve been using since GPT-3.5 are sourced from our internal codebase",
+                "prefix": "rack the log of perplexity, also called cross-entropy loss.3",
+                "suffix": ", and those are the numbers reported here (for a fixed snaps"
+              },
+              "start": {
+                "css": "li#citation-bottom-3 > span.my-0\\!.w-4",
+                "textOffset": 1
+              },
+              "version": 1
+            },
+            "endOffset": 99,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/section[1]/div[1]/div[1]/div[2]/div[1]/ol[1]/li[3]/div[1]/p[1]/span[1]/text()[1]",
+            "startOffset": 1,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/section[1]/div[1]/div[1]/div[2]/div[1]/ol[1]/li[3]/span[1]/text()[1]",
+            "text": "The primary held-out datasets we’ve been using since GPT-3.5 are sourced from our internal codebase"
+          },
+          "text": "The primary held-out datasets we’ve been using since GPT-3.5 are sourced from our internal codebase",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1796630314931,
+          "id": "hk-ai-preview-1796630314931-56143",
+          "kind": "passage",
+          "note": "AI：資料本身的不可預測程度未知，損失下限難以確定。\n=> 困惑度下降幅度與智慧提升幅度未必成正比。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796630314931,
+              "end": {
+                "css": "div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(12) > ul.mb-8.marker\\:text-inherit > li.mb-2.\\[\\&\\>p\\:only-of-type\\]\\:mb-0:nth-of-type(4) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 219
+              },
+              "quote": {
+                "exact": "But we do not know what the inherent entropy of the data is.",
+                "prefix": "ing able to predict the dataset entirely deterministically. ",
+                "suffix": " As we approach it, the apparent progress on perplexity will"
+              },
+              "start": {
+                "css": "div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(12) > ul.mb-8.marker\\:text-inherit > li.mb-2.\\[\\&\\>p\\:only-of-type\\]\\:mb-0:nth-of-type(4) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 159
+              },
+              "version": 1
+            },
+            "endOffset": 204,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[12]/ul[1]/li[4]/p[1]/span[1]/text()[1]",
+            "startOffset": 144,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[12]/ul[1]/li[4]/p[1]/span[1]/text()[1]",
+            "text": "But we do not know what the inherent entropy of the data is."
+          },
+          "text": "But we do not know what the inherent entropy of the data is.",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1796630314932,
+          "id": "hk-ai-preview-1796630314931-27612",
+          "kind": "passage",
+          "note": "AI：思維鏈可大幅提升能力，卻不會降低原有困惑度。\n=> 單靠預訓練指標會漏掉其他能力提升來源。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796630314931,
+              "end": {
+                "css": "div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(12) > ul.mb-8.marker\\:text-inherit > li.mb-2.\\[\\&\\>p\\:only-of-type\\]\\:mb-0:nth-of-type(3) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 202
+              },
+              "quote": {
+                "exact": "Most notably, chain-of-thought reasoning does not reduce perplexity achieved by the model, even though it leads to a drastic increase in capabilities.",
+                "prefix": "ilities.Not accounting for advances outside of pretraining. ",
+                "suffix": "Unknown floor. We do not expect it is possible to achieve a "
+              },
+              "start": {
+                "css": "div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(12) > ul.mb-8.marker\\:text-inherit > li.mb-2.\\[\\&\\>p\\:only-of-type\\]\\:mb-0:nth-of-type(3) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 52
+              },
+              "version": 1
+            },
+            "endOffset": 150,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[12]/ul[1]/li[3]/p[1]/span[1]/text()[1]",
+            "startOffset": 52,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[12]/ul[1]/li[3]/p[1]/b[1]/span[1]/text()[1]",
+            "text": "Most notably, chain-of-thought reasoning does not reduce perplexity achieved by the model, even though it leads to a drastic increase in capabilities."
+          },
+          "text": "Most notably, chain-of-thought reasoning does not reduce perplexity achieved by the model, even though it leads to a drastic increase in capabilities.",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1796630314932,
+          "id": "hk-ai-preview-1796630314932-4576",
+          "kind": "passage",
+          "note": "AI：困惑度無法直接反映特定任務的實際表現。\n=> 不能直接取代下游任務與安全能力評估。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796630314932,
+              "end": {
+                "css": "div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(12) > ul.mb-8.marker\\:text-inherit > li.mb-2.\\[\\&\\>p\\:only-of-type\\]\\:mb-0:nth-of-type(2) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 104
+              },
+              "quote": {
+                "exact": "Perplexity does not directly correspond to a task we care about.",
+                "prefix": "fferent base models.Detachment from actionable evaluations. ",
+                "suffix": " The reason to care about it is that we can expect advances "
+              },
+              "start": {
+                "css": "div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(12) > ul.mb-8.marker\\:text-inherit > li.mb-2.\\[\\&\\>p\\:only-of-type\\]\\:mb-0:nth-of-type(2) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 40
+              },
+              "version": 1
+            },
+            "endOffset": 64,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[12]/ul[1]/li[2]/p[1]/span[1]/text()[1]",
+            "startOffset": 40,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[12]/ul[1]/li[2]/p[1]/b[1]/span[1]/text()[1]",
+            "text": "Perplexity does not directly correspond to a task we care about."
+          },
+          "text": "Perplexity does not directly correspond to a task we care about.",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1796630314932,
+          "id": "hk-ai-preview-1796630314932-90471",
+          "kind": "passage",
+          "note": "AI：不同訓練資料與評估資料使數值難以直接比較。\n=> 跨研究機構採用共同指標前必須解決可比較性。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796630314932,
+              "end": {
+                "css": "div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(12) > ul.mb-8.marker\\:text-inherit > li.mb-2.\\[\\&\\>p\\:only-of-type\\]\\:mb-0 > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 130
+              },
+              "quote": {
+                "exact": "Different developers use different evaluation datasets and train on different data mixtures.",
+                "prefix": "metric has challenges:Difficulty of comparison across labs. ",
+                "suffix": " Here, we report the numbers on the main dataset we have bee"
+              },
+              "start": {
+                "css": "div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(12) > ul.mb-8.marker\\:text-inherit > li.mb-2.\\[\\&\\>p\\:only-of-type\\]\\:mb-0 > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 38
+              },
+              "version": 1
+            },
+            "endOffset": 92,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[12]/ul[1]/li[1]/p[1]/span[1]/text()[1]",
+            "startOffset": 38,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[12]/ul[1]/li[1]/p[1]/b[1]/span[1]/text()[1]",
+            "text": "Different developers use different evaluation datasets and train on different data mixtures."
+          },
+          "text": "Different developers use different evaluation datasets and train on different data mixtures.",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1796630314933,
+          "id": "hk-ai-preview-1796630314932-40804",
+          "kind": "passage",
+          "note": "AI：達成具體安全里程碑前，不得跨越共同研發上限。\n=> 將能力衡量指標轉化為實際的安全治理機制。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796630314932,
+              "end": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(10) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 1111
+              },
+              "quote": {
+                "exact": "I further propose common limits, based on perplexity and other measurements, that developers are committed to not crossing until our ability to understand and monitor AI behavior achieves a certain concrete milestone",
+                "prefix": "ey are first used, including shared transparency standards. ",
+                "suffix": " (such as the development of a successor to CoT monitors). T"
+              },
+              "start": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(10) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 895
+              },
+              "version": 1
+            },
+            "endOffset": 185,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[10]/p[1]/span[3]/text()[1]",
+            "startOffset": 339,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[10]/p[1]/span[2]/text()[1]",
+            "text": "I further propose common limits, based on perplexity and other measurements, that developers are committed to not crossing until our ability to understand and monitor AI behavior achieves a certain concrete milestone"
+          },
+          "text": "I further propose common limits, based on perplexity and other measurements, that developers are committed to not crossing until our ability to understand and monitor AI behavior achieves a certain concrete milestone",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1796630314933,
+          "id": "hk-ai-preview-1796630314933-26454",
+          "kind": "passage",
+          "note": "AI：作者推測下一個區間可能出現變革性能力。\n=> 提醒研究機構提前準備未知能力的安全措施。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796630314933,
+              "end": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(10) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 384
+              },
+              "quote": {
+                "exact": "Extrapolating from recent progress, we should expect further transformative capabilities as we enter the ~0.68-0.7 log-perplexity window.",
+                "prefix": "ess of the degree of automation of the development process. ",
+                "suffix": " I don’t know what those capabilities will be, and we may no"
+              },
+              "start": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(10) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 247
+              },
+              "version": 1
+            },
+            "endOffset": 384,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[10]/p[1]/span[1]/text()[1]",
+            "startOffset": 247,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[10]/p[1]/span[1]/text()[1]",
+            "text": "Extrapolating from recent progress, we should expect further transformative capabilities as we enter the ~0.68-0.7 log-perplexity window."
+          },
+          "text": "Extrapolating from recent progress, we should expect further transformative capabilities as we enter the ~0.68-0.7 log-perplexity window.",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1796630314933,
+          "id": "hk-ai-preview-1796630314933-45243",
+          "kind": "passage",
+          "note": "AI：作者觀察到模型開始產出突破性的數學研究成果。\n=> 作為推測預訓練研究也可能突然突破的依據。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796630314933,
+              "end": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(9) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 294
+              },
+              "quote": {
+                "exact": "Once we upgraded to a model of log-perplexity ~0.76, it started producing groundbreaking results.",
+                "prefix": "matics to our models as one of the ways of evaluating them. ",
+                "suffix": " For many of us that have previously worked in mathematics a"
+              },
+              "start": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(9) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 197
+              },
+              "version": 1
+            },
+            "endOffset": 294,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[9]/p[1]/span[1]/text()[1]",
+            "startOffset": 197,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[9]/p[1]/span[1]/text()[1]",
+            "text": "Once we upgraded to a model of log-perplexity ~0.76, it started producing groundbreaking results."
+          },
+          "text": "Once we upgraded to a model of log-perplexity ~0.76, it started producing groundbreaking results.",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1796630314933,
+          "id": "hk-ai-preview-1796630314933-11735",
+          "kind": "passage",
+          "note": "AI：AI 參與預訓練演算法研究可能帶來發展速度突變。\n=> 不必完全自動化研發，也可能產生智慧加速。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796630314933,
+              "end": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(8) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 719
+              },
+              "quote": {
+                "exact": "There is a potential step change that may come from AI participation in one key part of the development process: algorithmic research on pretraining.",
+                "prefix": "trol, I find this general framing misses something crucial. ",
+                "suffix": "人工智慧發展速度的顯著變化源自於其對自身發展的貢獻日益增強。最常被討論的指標是人工智慧在開發週期的各個階段增強甚至取代人"
+              },
+              "start": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(8) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 570
+              },
+              "version": 1
+            },
+            "endOffset": 719,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[8]/p[1]/span[1]/text()[1]",
+            "startOffset": 570,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[8]/p[1]/span[1]/text()[1]",
+            "text": "There is a potential step change that may come from AI participation in one key part of the development process: algorithmic research on pretraining."
+          },
+          "text": "There is a potential step change that may come from AI participation in one key part of the development process: algorithmic research on pretraining.",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1796630314933,
+          "id": "hk-ai-preview-1796630314933-21909",
+          "kind": "term",
+          "note": "AI：AI 自主完成研發循環，持續改進自身能力。\n例子：AI 自行設計、訓練及評估下一代模型。\n在本文：作者反對無人監督的完全自動化研發狀態。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796630314933,
+              "end": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(8) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 324
+              },
+              "quote": {
+                "exact": "full recursive self-improvement",
+                "prefix": "velopment cycle; with an ultimate inflection point seen at “",
+                "suffix": "”, where the process would be entirely automated with no hum"
+              },
+              "start": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(8) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 293
+              },
+              "version": 1
+            },
+            "endOffset": 324,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[8]/p[1]/span[1]/text()[1]",
+            "startOffset": 293,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[8]/p[1]/span[1]/text()[1]",
+            "text": "full recursive self-improvement"
+          },
+          "text": "full recursive self-improvement",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1796630314934,
+          "id": "hk-ai-preview-1796630314933-17017",
+          "kind": "passage",
+          "note": "AI：預訓練指標可能比容易飽和的 Benchmark 更持久。\n=> 支持建立跨世代模型的長期衡量標準。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796630314933,
+              "end": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(7) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 347
+              },
+              "quote": {
+                "exact": "In contrast, I believe looking at progress on pretraining is likely to stay informative.",
+                "prefix": "e benchmarks used then were largely saturated around GPT‑4. ",
+                "suffix": "隨著人工智慧的快速發展，我們衡量下游能力的範圍和方式可能會迅速變化。用大多數現代基準測試來評估 GPT-2 和 GPT-"
+              },
+              "start": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(7) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 259
+              },
+              "version": 1
+            },
+            "endOffset": 347,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[7]/p[1]/span[1]/text()[1]",
+            "startOffset": 259,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[7]/p[1]/span[1]/text()[1]",
+            "text": "In contrast, I believe looking at progress on pretraining is likely to stay informative."
+          },
+          "text": "In contrast, I believe looking at progress on pretraining is likely to stay informative.",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1796630314934,
+          "id": "hk-ai-preview-1796630314934-68205",
+          "kind": "passage",
+          "note": "AI：特定困惑度門檻會出現什麼能力，事前並不知道。\n=> 能追蹤能力發展，不代表能預測具體能力。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796630314934,
+              "end": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(6) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 1008
+              },
+              "quote": {
+                "exact": "I want to reemphasize that it was not at all clear a priori that these capabilities would appear once those precise perplexity thresholds are met",
+                "prefix": " capabilities in fields like cybersecurity and mathematics. ",
+                "suffix": "—they can fundamentally be seen as emergent latent capabilit"
+              },
+              "start": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(6) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 863
+              },
+              "version": 1
+            },
+            "endOffset": 86,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[6]/p[1]/span[3]/text()[1]",
+            "startOffset": 706,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[6]/p[1]/span[2]/text()[1]",
+            "text": "I want to reemphasize that it was not at all clear a priori that these capabilities would appear once those precise perplexity thresholds are met"
+          },
+          "text": "I want to reemphasize that it was not at all clear a priori that these capabilities would appear once those precise perplexity thresholds are met",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1796630314934,
+          "id": "hk-ai-preview-1796630314934-48964",
+          "kind": "passage",
+          "note": "AI：透過下一個 Token 的預測能力衡量模型進展。\n=> 建立追蹤預訓練進展的基礎指標。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796630314934,
+              "end": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(5) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 314
+              },
+              "quote": {
+                "exact": "Perplexity measures how well a model predicts the next token on average; lower perplexity means better predictions.",
+                "prefix": "ing the perplexity of the models on a held-out dataset.2, 3 ",
+                "suffix": " The plot opening this blog post shows how this metric evolv"
+              },
+              "start": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(5) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 199
+              },
+              "version": 1
+            },
+            "endOffset": 116,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[5]/p[1]/span[3]/text()[1]",
+            "startOffset": 1,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[5]/p[1]/span[3]/text()[1]",
+            "text": "Perplexity measures how well a model predicts the next token on average; lower perplexity means better predictions."
+          },
+          "text": "Perplexity measures how well a model predicts the next token on average; lower perplexity means better predictions.",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1796630314934,
+          "id": "hk-ai-preview-1796630314934-24447",
+          "kind": "term",
+          "note": "AI：預留給模型評估、不用於訓練的資料集。\n例子：保留一批程式碼，專門測試模型的預測能力。\n在本文：使用固定的內部程式碼資料集追蹤預訓練進展。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796630314934,
+              "end": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(5) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 193
+              },
+              "quote": {
+                "exact": "held-out dataset",
+                "prefix": "ars—we have been tracking the perplexity of the models on a ",
+                "suffix": ".2, 3 Perplexity measures how well a model predicts the next"
+              },
+              "start": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(5) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 177
+              },
+              "version": 1
+            },
+            "endOffset": 36,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[5]/p[1]/span[2]/text()[1]",
+            "startOffset": 20,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[5]/p[1]/span[2]/text()[1]",
+            "text": "held-out dataset"
+          },
+          "text": "held-out dataset",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1796630314935,
+          "id": "hk-ai-preview-1796630314935-72913",
+          "kind": "term",
+          "note": "AI：困惑度，衡量模型對下一個 Token 的平均預測不確定性。\n例子：模型越能預測接下來的文字，困惑度通常越低。\n在本文：被提出作為跨研究機構追蹤智慧發展的共同指標。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796630314934,
+              "end": {
+                "css": "div#chart-wrapper-7pDZo9D6WJjYURQYv0vsKy",
+                "textOffset": 25
+              },
+              "quote": {
+                "exact": "perplexity",
+                "prefix": "nAI 首席科學家Listen to article  收聽文章8:05Share  分享Base model log-",
+                "suffix": "基礎模型對數困惑度20222023202420252026Release or evaluation date0.70."
+              },
+              "start": {
+                "css": "div#chart-wrapper-7pDZo9D6WJjYURQYv0vsKy",
+                "textOffset": 15
+              },
+              "version": 1
+            },
+            "endOffset": 25,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/figure[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/text()[1]",
+            "startOffset": 15,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/figure[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/text()[1]",
+            "text": "perplexity"
+          },
+          "text": "perplexity",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        }
+      ],
+      "note": {
+        "context": "核心觀點：作者主張將 Perplexity 作為衡量 AI 智慧發展的共同指標，並據此建立跨研究機構的安全標準。\n\n1. AI 的智慧來自預訓練\n現代 AI 並非針對每項能力分別設計演算法，而是透過大量資料訓練預測模型。\nPretraining 形成潛在能力，Prompting、Fine-tuning 與 RL 則引導模型展現這些能力。\n\n2. 預測能力提升伴隨新能力湧現\nOpenAI 使用固定的內部程式碼資料集追蹤 Cross-entropy Loss。\n作者觀察到以下能力變化：\n- 0.99：流暢對話。\n- 0.91：有效運用思維鏈推理。\n- 低於 0.8：數學與網路安全能力突破。\n- 0.76：開始產出突破性的數學研究成果。\n相較容易飽和的 Benchmark，預訓練指標可能更適合長期追蹤，但無法事先預知具體能力。\n\n3. AI 可能加速自身的預訓練研究\n作者認為，不必等到 AI 完全接管研發流程，只要它能改善預訓練演算法，就可能大幅加速能力發展。\n根據數學研究的突破經驗，作者推測 2027 年可能出現大量預訓練技術突破。\n但 Alignment 與監控技術的進步可能跟不上。\n\n4. 建立共同的安全門檻\n作者推測 Log-perplexity 降至 0.68～0.70 時，可能出現未知的新能力。\n因此建議各研究機構共同設定發展上限，達成具體安全里程碑後才能繼續推進。\n目前仍有資料集差異、任務能力脫鉤、推理能力未納入，以及理論下限未知等問題。\n\n延伸解讀：Perplexity 更適合作為能力發展的先行指標，而非直接衡量通用智慧的完整分數。",
+        "formatVersion": 2,
+        "generatedAt": 1796630314971,
+        "guideHighlights": [
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "透過下一個 Token 的預測能力衡量模型進展。\n=> 建立追蹤預訓練進展的基礎指標。",
+            "source": "",
+            "text": "Perplexity measures how well a model predicts the next token on average; lower perplexity means better predictions.",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "特定困惑度門檻會出現什麼能力，事前並不知道。\n=> 能追蹤能力發展，不代表能預測具體能力。",
+            "source": "",
+            "text": "I want to reemphasize that it was not at all clear a priori that these capabilities would appear once those precise perplexity thresholds are met",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "預訓練指標可能比容易飽和的 Benchmark 更持久。\n=> 支持建立跨世代模型的長期衡量標準。",
+            "source": "",
+            "text": "In contrast, I believe looking at progress on pretraining is likely to stay informative.",
+            "unavailable": false
+          },
+          {
+            "color": "#fff5b8",
+            "extra": "",
+            "kind": "passage",
+            "reason": "AI 參與預訓練演算法研究可能帶來發展速度突變。\n=> 不必完全自動化研發，也可能產生智慧加速。",
+            "source": "",
+            "text": "There is a potential step change that may come from AI participation in one key part of the development process: algorithmic research on pretraining.",
+            "unavailable": false
+          },
+          {
+            "color": "#fff5b8",
+            "extra": "",
+            "kind": "passage",
+            "reason": "作者觀察到模型開始產出突破性的數學研究成果。\n=> 作為推測預訓練研究也可能突然突破的依據。",
+            "source": "",
+            "text": "Once we upgraded to a model of log-perplexity ~0.76, it started producing groundbreaking results.",
+            "unavailable": false
+          },
+          {
+            "color": "#fff5b8",
+            "extra": "",
+            "kind": "passage",
+            "reason": "作者推測下一個區間可能出現變革性能力。\n=> 提醒研究機構提前準備未知能力的安全措施。",
+            "source": "",
+            "text": "Extrapolating from recent progress, we should expect further transformative capabilities as we enter the ~0.68-0.7 log-perplexity window.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "達成具體安全里程碑前，不得跨越共同研發上限。\n=> 將能力衡量指標轉化為實際的安全治理機制。",
+            "source": "",
+            "text": "I further propose common limits, based on perplexity and other measurements, that developers are committed to not crossing until our ability to understand and monitor AI behavior achieves a certain concrete milestone",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "不同訓練資料與評估資料使數值難以直接比較。\n=> 跨研究機構採用共同指標前必須解決可比較性。",
+            "source": "",
+            "text": "Different developers use different evaluation datasets and train on different data mixtures.",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "困惑度無法直接反映特定任務的實際表現。\n=> 不能直接取代下游任務與安全能力評估。",
+            "source": "",
+            "text": "Perplexity does not directly correspond to a task we care about.",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "思維鏈可大幅提升能力，卻不會降低原有困惑度。\n=> 單靠預訓練指標會漏掉其他能力提升來源。",
+            "source": "",
+            "text": "Most notably, chain-of-thought reasoning does not reduce perplexity achieved by the model, even though it leads to a drastic increase in capabilities.",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "資料本身的不可預測程度未知，損失下限難以確定。\n=> 困惑度下降幅度與智慧提升幅度未必成正比。",
+            "source": "",
+            "text": "But we do not know what the inherent entropy of the data is.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "公開數值源於固定的內部程式碼評估資料。\n=> 本文的能力門檻不能直接套用至其他資料集。",
+            "source": "",
+            "text": "The primary held-out datasets we’ve been using since GPT-3.5 are sourced from our internal codebase",
+            "unavailable": false
+          }
+        ],
+        "guideTerms": [
+          {
+            "color": "#dfeefc",
+            "explanation": "困惑度，衡量模型對下一個 Token 的平均預測不確定性。\n例子：模型越能預測接下來的文字，困惑度通常越低。\n在本文：被提出作為跨研究機構追蹤智慧發展的共同指標。",
+            "kind": "term",
+            "reason": "困惑度，衡量模型對下一個 Token 的平均預測不確定性。\n例子：模型越能預測接下來的文字，困惑度通常越低。\n在本文：被提出作為跨研究機構追蹤智慧發展的共同指標。",
+            "text": "perplexity",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "covered": true,
+            "explanation": "交叉熵損失，衡量模型對正確 Token 的預測誤差。\n例子：模型給正確 Token 的機率越高，損失越低。\n在本文：OpenAI 實際追蹤的 Log-perplexity 指標。",
+            "kind": "term",
+            "reason": "交叉熵損失，衡量模型對正確 Token 的預測誤差。\n例子：模型給正確 Token 的機率越高，損失越低。\n在本文：OpenAI 實際追蹤的 Log-perplexity 指標。",
+            "text": "cross-entropy loss",
+            "unavailable": true
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "預留給模型評估、不用於訓練的資料集。\n例子：保留一批程式碼，專門測試模型的預測能力。\n在本文：使用固定的內部程式碼資料集追蹤預訓練進展。",
+            "kind": "term",
+            "reason": "預留給模型評估、不用於訓練的資料集。\n例子：保留一批程式碼，專門測試模型的預測能力。\n在本文：使用固定的內部程式碼資料集追蹤預訓練進展。",
+            "text": "held-out dataset",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "covered": true,
+            "explanation": "模型已具備、但尚未充分展現的潛在能力。\n例子：透過適當提示，引導模型展現原有的推理能力。\n在本文：解釋預訓練改善與後續能力展現之間的關係。",
+            "kind": "term",
+            "reason": "模型已具備、但尚未充分展現的潛在能力。\n例子：透過適當提示，引導模型展現原有的推理能力。\n在本文：解釋預訓練改善與後續能力展現之間的關係。",
+            "text": "latent capabilities",
+            "unavailable": true
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "AI 自主完成研發循環，持續改進自身能力。\n例子：AI 自行設計、訓練及評估下一代模型。\n在本文：作者反對無人監督的完全自動化研發狀態。",
+            "kind": "term",
+            "reason": "AI 自主完成研發循環，持續改進自身能力。\n例子：AI 自行設計、訓練及評估下一代模型。\n在本文：作者反對無人監督的完全自動化研發狀態。",
+            "text": "full recursive self-improvement",
+            "unavailable": false
+          }
+        ],
+        "model": "chatgpt-web",
+        "provider": "chatgpt",
+        "unlocatedHighlights": [],
+        "unlocatedTerms": [
+          {
+            "explanation": "模型已具備、但尚未充分展現的潛在能力。\n例子：透過適當提示，引導模型展現原有的推理能力。\n在本文：解釋預訓練改善與後續能力展現之間的關係。",
+            "text": "latent capabilities",
+            "unavailable": true
+          },
+          {
+            "explanation": "交叉熵損失，衡量模型對正確 Token 的預測誤差。\n例子：模型給正確 Token 的機率越高，損失越低。\n在本文：OpenAI 實際追蹤的 Log-perplexity 指標。",
+            "text": "cross-entropy loss",
+            "unavailable": true
+          }
+        ],
+        "url": "https://openai.com/index/perplexity-and-intelligence/"
+      },
+      "mindmap": {
+        "generatedAt": 1796630315027,
+        "outline": "# 困惑度與智慧\n- 智慧的形成\n  - 大規模資料預訓練\n    - 訓練預測器\n    - 形成潛在能力\n  - 能力激發\n    - Prompting\n    - Fine-tuning\n    - 強化學習\n- 預訓練進展衡量\n  - Perplexity\n    - 預測下一個Token\n    - 固定預留資料集\n    - 交叉熵損失\n  - 歷代模型能力湧現\n    - GPT-2：連貫文字\n    - GPT-3：上下文學習\n    - GPT-3.5：流暢對話\n    - GPT-4：思維鏈推理\n    - 數學與資安突破\n  - Benchmark 的侷限\n    - 測試快速飽和\n    - 評估範圍改變\n- AI 自身研發加速\n  - 遞迴式自我改進\n    - 維持人類控制\n  - 預訓練演算法研究\n    - 數學突破經驗\n    - 2027 年加速推測\n    - 對齊技術可能落後\n- 共同安全標準\n  - 未知能力湧現\n    - 0.68～0.70 區間\n  - 共同評估規範\n    - 紅隊安全測試\n    - 透明度標準\n  - 共同研發上限\n    - 安全里程碑\n    - 逐階段解除限制\n- 共同指標的挑戰\n  - 跨機構比較困難\n    - 評估資料集差異\n    - 訓練資料組成差異\n  - 特定任務能力脫鉤\n  - 預訓練以外的進展\n    - 思維鏈推理\n  - 理論下限未知\n    - 資料固有熵\n    - 智慧與損失非線性",
+        "title": "困惑度與智慧"
+      },
+      "readingDesk": {
+        "cards": [],
+        "updatedAt": 1796617508112,
+        "version": 1
+      }
+    }
+  ]
+}

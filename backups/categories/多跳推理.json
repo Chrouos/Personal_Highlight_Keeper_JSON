@@ -743,6 +743,11 @@
         "generatedAt": 1795077836635,
         "outline": "# IndexRAG\n- 背景與問題\n  - 傳統 RAG\n    - 文件獨立檢索\n    - 推理證據分散\n  - 既有解決方法\n    - GraphRAG\n      - 知識圖譜\n      - 線上圖遍歷\n    - IRCoT\n      - 多輪檢索\n      - 多輪推理\n- 核心方法\n  - Index-time Reasoning\n    - 推理移至索引階段\n  - Offline Indexing\n    - Stage 1：知識抽取\n      - 抽取問答與實體\n      - 合併答案形成 AKU\n    - Stage 2：跨文件推理\n      - 尋找共同實體\n        - 文件頻率介於 2～10\n      - 收集相關事實\n        - 最多五份文件\n        - 每份最多八筆事實\n      - LLM 生成推理事實\n    - 統一向量索引\n      - AKU\n      - Bridging facts\n  - Online Inference\n    - Cosine Similarity\n    - Balanced Selection\n      - 選取十筆資料\n      - 最多三筆推理事實\n    - 單次 LLM 生成\n- 實驗設計\n  - 評估資料集\n    - HotpotQA\n    - 2WikiMultiHopQA\n    - MuSiQue\n  - 評估指標\n    - Exact Match\n    - Accuracy\n    - F1 Score\n    - Retrieval Latency\n- 實驗結果\n  - 單次呼叫方法\n    - 平均 F1 提升 4.6\n  - 結合 IRCoT\n    - 平均 F1 達到 55.0\n  - 品質與效率\n    - 檢索延遲接近傳統 RAG\n    - 索引小於 HippoRAG2\n- 消融實驗\n  - 基礎知識表示\n    - Chunking\n    - Summary\n    - QA Extraction\n  - 跨文件事實\n    - 相容不同基礎索引\n    - 原始文件召回率下降\n    - 答案正確率提升\n  - 問題類型\n    - 組合型改善明顯\n    - 推論型改善明顯\n    - 平行比較改善有限\n- 結論與限制\n  - 離線推理降低線上負擔\n  - 單跳問答收益有限\n  - 四跳推理收益有限\n  - LLM 可能生成錯誤事實\n  - 跨語言泛化尚未驗證\n  - 動態語料尚未驗證\n  - 未來研究\n    - 高階跨文件推理\n    - 依問題調整事實比例\n    - 預測實體擴展價值",
         "title": "IndexRAG"
+      },
+      "readingDesk": {
+        "cards": [],
+        "updatedAt": 1796894751376,
+        "version": 1
       }
     }
   ]

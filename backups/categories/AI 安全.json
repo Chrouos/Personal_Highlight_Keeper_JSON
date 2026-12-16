@@ -1,0 +1,1585 @@
+{
+  "type": "highlight-keeper-bulk",
+  "version": 2,
+  "category": "AI 安全",
+  "pages": [
+    {
+      "url": "https://openai.com/index/perplexity-and-intelligence/",
+      "title": "困惑與智慧 | OpenAI",
+      "tags": [
+        "大型語言模型",
+        "模型評測",
+        "AI 安全",
+        "人工智慧對齊",
+        "預訓練",
+        "Perplexity"
+      ],
+      "entries": [
+        {
+          "color": "#fff5b8",
+          "createdAt": 1796617311850,
+          "id": "hk-1796617311831-83741",
+          "note": "衡量 AI 智慧的發展，Pretraining Loss 可能比下游任務的 Benchmark 更具長期參考價值\n\n[翻譯] 我主張建立困惑度（或等效的交叉熵損失）作為模型開發人員之間進行比較並告知共享安全標準的指標。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796617311830,
+              "end": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(3) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 294
+              },
+              "quote": {
+                "exact": "I argue for establishing perplexity (or, equivalently, cross-entropy loss) as a metric to compare between model developers and inform shared safety standards.",
+                "prefix": "y to understanding the arc of advances in AI. In this post, ",
+                "suffix": " As a first step, I provide more transparency into pretraini"
+              },
+              "start": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(3) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 136
+              },
+              "version": 1
+            },
+            "endOffset": 294,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[3]/p[1]/span[1]/text()[1]",
+            "startOffset": 136,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[3]/p[1]/span[1]/text()[1]",
+            "text": "I argue for establishing perplexity (or, equivalently, cross-entropy loss) as a metric to compare between model developers and inform shared safety standards."
+          },
+          "text": "I argue for establishing perplexity (or, equivalently, cross-entropy loss) as a metric to compare between model developers and inform shared safety standards.",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1796617392905,
+          "id": "hk-1796617392885-64681",
+          "note": "Pretraining 負責形成潛在能力\nPost-training 則負責引導模型展現這些能力",
+          "range": {
+            "anchors": {
+              "createdAt": 1796617392885,
+              "end": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(4) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 43
+              },
+              "quote": {
+                "exact": "A simplified, but fundamentally informative",
+                "prefix": "建立共同安全措施的緊迫性相比，這種擔憂顯得微不足道。 OpenAI希望這能成為建構未來速度控制工作的共同科學基礎的一步。",
+                "suffix": ", view of AI development is that first, one builds a large c"
+              },
+              "start": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(4) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 0
+              },
+              "version": 1
+            },
+            "endOffset": 43,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[4]/p[1]/span[1]/text()[1]",
+            "startOffset": 0,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[4]/p[1]/span[1]/text()[1]",
+            "text": "A simplified, but fundamentally informative"
+          },
+          "text": "A simplified, but fundamentally informative",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1796617521207,
+          "id": "hk-1796617521187-657",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1796617521187,
+              "end": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(4) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 351
+              },
+              "quote": {
+                "exact": "finetuning or reinforcement learning—in different contexts to elicit the latent capabilities of that model.",
+                "prefix": "taset, then applies a variety of techniques—like prompting, ",
+                "suffix": " Algorithmic progress can blur the distinction between train"
+              },
+              "start": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(4) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 244
+              },
+              "version": 1
+            },
+            "endOffset": 214,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[4]/p[1]/span[2]/text()[1]",
+            "startOffset": 107,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[4]/p[1]/span[2]/text()[1]",
+            "text": "finetuning or reinforcement learning—in different contexts to elicit the latent capabilities of that model."
+          },
+          "text": "finetuning or reinforcement learning—in different contexts to elicit the latent capabilities of that model.",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1796630314931,
+          "id": "hk-ai-preview-1796630314930-35080",
+          "kind": "passage",
+          "note": "AI：公開數值源於固定的內部程式碼評估資料。\n=> 本文的能力門檻不能直接套用至其他資料集。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796630314930,
+              "end": {
+                "css": "li#citation-bottom-3 > div.mb-0.\\[\\&_p\\]\\:mb-0\\! > p.wrap-break-word.\\[word-break\\:break-word\\]",
+                "textOffset": 99
+              },
+              "quote": {
+                "exact": "The primary held-out datasets we’ve been using since GPT-3.5 are sourced from our internal codebase",
+                "prefix": "rack the log of perplexity, also called cross-entropy loss.3",
+                "suffix": ", and those are the numbers reported here (for a fixed snaps"
+              },
+              "start": {
+                "css": "li#citation-bottom-3 > span.my-0\\!.w-4",
+                "textOffset": 1
+              },
+              "version": 1
+            },
+            "endOffset": 99,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/section[1]/div[1]/div[1]/div[2]/div[1]/ol[1]/li[3]/div[1]/p[1]/span[1]/text()[1]",
+            "startOffset": 1,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/section[1]/div[1]/div[1]/div[2]/div[1]/ol[1]/li[3]/span[1]/text()[1]",
+            "text": "The primary held-out datasets we’ve been using since GPT-3.5 are sourced from our internal codebase"
+          },
+          "text": "The primary held-out datasets we’ve been using since GPT-3.5 are sourced from our internal codebase",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1796630314931,
+          "id": "hk-ai-preview-1796630314931-56143",
+          "kind": "passage",
+          "note": "AI：資料本身的不可預測程度未知，損失下限難以確定。\n=> 困惑度下降幅度與智慧提升幅度未必成正比。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796630314931,
+              "end": {
+                "css": "div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(12) > ul.mb-8.marker\\:text-inherit > li.mb-2.\\[\\&\\>p\\:only-of-type\\]\\:mb-0:nth-of-type(4) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 219
+              },
+              "quote": {
+                "exact": "But we do not know what the inherent entropy of the data is.",
+                "prefix": "ing able to predict the dataset entirely deterministically. ",
+                "suffix": " As we approach it, the apparent progress on perplexity will"
+              },
+              "start": {
+                "css": "div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(12) > ul.mb-8.marker\\:text-inherit > li.mb-2.\\[\\&\\>p\\:only-of-type\\]\\:mb-0:nth-of-type(4) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 159
+              },
+              "version": 1
+            },
+            "endOffset": 204,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[12]/ul[1]/li[4]/p[1]/span[1]/text()[1]",
+            "startOffset": 144,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[12]/ul[1]/li[4]/p[1]/span[1]/text()[1]",
+            "text": "But we do not know what the inherent entropy of the data is."
+          },
+          "text": "But we do not know what the inherent entropy of the data is.",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1796630314932,
+          "id": "hk-ai-preview-1796630314931-27612",
+          "kind": "passage",
+          "note": "AI：思維鏈可大幅提升能力，卻不會降低原有困惑度。\n=> 單靠預訓練指標會漏掉其他能力提升來源。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796630314931,
+              "end": {
+                "css": "div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(12) > ul.mb-8.marker\\:text-inherit > li.mb-2.\\[\\&\\>p\\:only-of-type\\]\\:mb-0:nth-of-type(3) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 202
+              },
+              "quote": {
+                "exact": "Most notably, chain-of-thought reasoning does not reduce perplexity achieved by the model, even though it leads to a drastic increase in capabilities.",
+                "prefix": "ilities.Not accounting for advances outside of pretraining. ",
+                "suffix": "Unknown floor. We do not expect it is possible to achieve a "
+              },
+              "start": {
+                "css": "div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(12) > ul.mb-8.marker\\:text-inherit > li.mb-2.\\[\\&\\>p\\:only-of-type\\]\\:mb-0:nth-of-type(3) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 52
+              },
+              "version": 1
+            },
+            "endOffset": 150,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[12]/ul[1]/li[3]/p[1]/span[1]/text()[1]",
+            "startOffset": 52,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[12]/ul[1]/li[3]/p[1]/b[1]/span[1]/text()[1]",
+            "text": "Most notably, chain-of-thought reasoning does not reduce perplexity achieved by the model, even though it leads to a drastic increase in capabilities."
+          },
+          "text": "Most notably, chain-of-thought reasoning does not reduce perplexity achieved by the model, even though it leads to a drastic increase in capabilities.",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1796630314932,
+          "id": "hk-ai-preview-1796630314932-4576",
+          "kind": "passage",
+          "note": "AI：困惑度無法直接反映特定任務的實際表現。\n=> 不能直接取代下游任務與安全能力評估。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796630314932,
+              "end": {
+                "css": "div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(12) > ul.mb-8.marker\\:text-inherit > li.mb-2.\\[\\&\\>p\\:only-of-type\\]\\:mb-0:nth-of-type(2) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 104
+              },
+              "quote": {
+                "exact": "Perplexity does not directly correspond to a task we care about.",
+                "prefix": "fferent base models.Detachment from actionable evaluations. ",
+                "suffix": " The reason to care about it is that we can expect advances "
+              },
+              "start": {
+                "css": "div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(12) > ul.mb-8.marker\\:text-inherit > li.mb-2.\\[\\&\\>p\\:only-of-type\\]\\:mb-0:nth-of-type(2) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 40
+              },
+              "version": 1
+            },
+            "endOffset": 64,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[12]/ul[1]/li[2]/p[1]/span[1]/text()[1]",
+            "startOffset": 40,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[12]/ul[1]/li[2]/p[1]/b[1]/span[1]/text()[1]",
+            "text": "Perplexity does not directly correspond to a task we care about."
+          },
+          "text": "Perplexity does not directly correspond to a task we care about.",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1796630314932,
+          "id": "hk-ai-preview-1796630314932-90471",
+          "kind": "passage",
+          "note": "AI：不同訓練資料與評估資料使數值難以直接比較。\n=> 跨研究機構採用共同指標前必須解決可比較性。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796630314932,
+              "end": {
+                "css": "div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(12) > ul.mb-8.marker\\:text-inherit > li.mb-2.\\[\\&\\>p\\:only-of-type\\]\\:mb-0 > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 130
+              },
+              "quote": {
+                "exact": "Different developers use different evaluation datasets and train on different data mixtures.",
+                "prefix": "metric has challenges:Difficulty of comparison across labs. ",
+                "suffix": " Here, we report the numbers on the main dataset we have bee"
+              },
+              "start": {
+                "css": "div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(12) > ul.mb-8.marker\\:text-inherit > li.mb-2.\\[\\&\\>p\\:only-of-type\\]\\:mb-0 > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 38
+              },
+              "version": 1
+            },
+            "endOffset": 92,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[12]/ul[1]/li[1]/p[1]/span[1]/text()[1]",
+            "startOffset": 38,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[12]/ul[1]/li[1]/p[1]/b[1]/span[1]/text()[1]",
+            "text": "Different developers use different evaluation datasets and train on different data mixtures."
+          },
+          "text": "Different developers use different evaluation datasets and train on different data mixtures.",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1796630314933,
+          "id": "hk-ai-preview-1796630314932-40804",
+          "kind": "passage",
+          "note": "AI：達成具體安全里程碑前，不得跨越共同研發上限。\n=> 將能力衡量指標轉化為實際的安全治理機制。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796630314932,
+              "end": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(10) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 1111
+              },
+              "quote": {
+                "exact": "I further propose common limits, based on perplexity and other measurements, that developers are committed to not crossing until our ability to understand and monitor AI behavior achieves a certain concrete milestone",
+                "prefix": "ey are first used, including shared transparency standards. ",
+                "suffix": " (such as the development of a successor to CoT monitors). T"
+              },
+              "start": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(10) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 895
+              },
+              "version": 1
+            },
+            "endOffset": 185,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[10]/p[1]/span[3]/text()[1]",
+            "startOffset": 339,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[10]/p[1]/span[2]/text()[1]",
+            "text": "I further propose common limits, based on perplexity and other measurements, that developers are committed to not crossing until our ability to understand and monitor AI behavior achieves a certain concrete milestone"
+          },
+          "text": "I further propose common limits, based on perplexity and other measurements, that developers are committed to not crossing until our ability to understand and monitor AI behavior achieves a certain concrete milestone",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1796630314933,
+          "id": "hk-ai-preview-1796630314933-26454",
+          "kind": "passage",
+          "note": "AI：作者推測下一個區間可能出現變革性能力。\n=> 提醒研究機構提前準備未知能力的安全措施。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796630314933,
+              "end": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(10) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 384
+              },
+              "quote": {
+                "exact": "Extrapolating from recent progress, we should expect further transformative capabilities as we enter the ~0.68-0.7 log-perplexity window.",
+                "prefix": "ess of the degree of automation of the development process. ",
+                "suffix": " I don’t know what those capabilities will be, and we may no"
+              },
+              "start": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(10) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 247
+              },
+              "version": 1
+            },
+            "endOffset": 384,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[10]/p[1]/span[1]/text()[1]",
+            "startOffset": 247,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[10]/p[1]/span[1]/text()[1]",
+            "text": "Extrapolating from recent progress, we should expect further transformative capabilities as we enter the ~0.68-0.7 log-perplexity window."
+          },
+          "text": "Extrapolating from recent progress, we should expect further transformative capabilities as we enter the ~0.68-0.7 log-perplexity window.",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1796630314933,
+          "id": "hk-ai-preview-1796630314933-45243",
+          "kind": "passage",
+          "note": "AI：作者觀察到模型開始產出突破性的數學研究成果。\n=> 作為推測預訓練研究也可能突然突破的依據。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796630314933,
+              "end": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(9) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 294
+              },
+              "quote": {
+                "exact": "Once we upgraded to a model of log-perplexity ~0.76, it started producing groundbreaking results.",
+                "prefix": "matics to our models as one of the ways of evaluating them. ",
+                "suffix": " For many of us that have previously worked in mathematics a"
+              },
+              "start": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(9) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 197
+              },
+              "version": 1
+            },
+            "endOffset": 294,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[9]/p[1]/span[1]/text()[1]",
+            "startOffset": 197,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[9]/p[1]/span[1]/text()[1]",
+            "text": "Once we upgraded to a model of log-perplexity ~0.76, it started producing groundbreaking results."
+          },
+          "text": "Once we upgraded to a model of log-perplexity ~0.76, it started producing groundbreaking results.",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1796630314933,
+          "id": "hk-ai-preview-1796630314933-11735",
+          "kind": "passage",
+          "note": "AI：AI 參與預訓練演算法研究可能帶來發展速度突變。\n=> 不必完全自動化研發，也可能產生智慧加速。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796630314933,
+              "end": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(8) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 719
+              },
+              "quote": {
+                "exact": "There is a potential step change that may come from AI participation in one key part of the development process: algorithmic research on pretraining.",
+                "prefix": "trol, I find this general framing misses something crucial. ",
+                "suffix": "人工智慧發展速度的顯著變化源自於其對自身發展的貢獻日益增強。最常被討論的指標是人工智慧在開發週期的各個階段增強甚至取代人"
+              },
+              "start": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(8) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 570
+              },
+              "version": 1
+            },
+            "endOffset": 719,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[8]/p[1]/span[1]/text()[1]",
+            "startOffset": 570,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[8]/p[1]/span[1]/text()[1]",
+            "text": "There is a potential step change that may come from AI participation in one key part of the development process: algorithmic research on pretraining."
+          },
+          "text": "There is a potential step change that may come from AI participation in one key part of the development process: algorithmic research on pretraining.",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1796630314933,
+          "id": "hk-ai-preview-1796630314933-21909",
+          "kind": "term",
+          "note": "AI：AI 自主完成研發循環，持續改進自身能力。\n例子：AI 自行設計、訓練及評估下一代模型。\n在本文：作者反對無人監督的完全自動化研發狀態。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796630314933,
+              "end": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(8) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 324
+              },
+              "quote": {
+                "exact": "full recursive self-improvement",
+                "prefix": "velopment cycle; with an ultimate inflection point seen at “",
+                "suffix": "”, where the process would be entirely automated with no hum"
+              },
+              "start": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(8) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 293
+              },
+              "version": 1
+            },
+            "endOffset": 324,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[8]/p[1]/span[1]/text()[1]",
+            "startOffset": 293,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[8]/p[1]/span[1]/text()[1]",
+            "text": "full recursive self-improvement"
+          },
+          "text": "full recursive self-improvement",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1796630314934,
+          "id": "hk-ai-preview-1796630314933-17017",
+          "kind": "passage",
+          "note": "AI：預訓練指標可能比容易飽和的 Benchmark 更持久。\n=> 支持建立跨世代模型的長期衡量標準。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796630314933,
+              "end": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(7) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 347
+              },
+              "quote": {
+                "exact": "In contrast, I believe looking at progress on pretraining is likely to stay informative.",
+                "prefix": "e benchmarks used then were largely saturated around GPT‑4. ",
+                "suffix": "隨著人工智慧的快速發展，我們衡量下游能力的範圍和方式可能會迅速變化。用大多數現代基準測試來評估 GPT-2 和 GPT-"
+              },
+              "start": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(7) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 259
+              },
+              "version": 1
+            },
+            "endOffset": 347,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[7]/p[1]/span[1]/text()[1]",
+            "startOffset": 259,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[7]/p[1]/span[1]/text()[1]",
+            "text": "In contrast, I believe looking at progress on pretraining is likely to stay informative."
+          },
+          "text": "In contrast, I believe looking at progress on pretraining is likely to stay informative.",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1796630314934,
+          "id": "hk-ai-preview-1796630314934-68205",
+          "kind": "passage",
+          "note": "AI：特定困惑度門檻會出現什麼能力，事前並不知道。\n=> 能追蹤能力發展，不代表能預測具體能力。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796630314934,
+              "end": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(6) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 1008
+              },
+              "quote": {
+                "exact": "I want to reemphasize that it was not at all clear a priori that these capabilities would appear once those precise perplexity thresholds are met",
+                "prefix": " capabilities in fields like cybersecurity and mathematics. ",
+                "suffix": "—they can fundamentally be seen as emergent latent capabilit"
+              },
+              "start": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(6) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 863
+              },
+              "version": 1
+            },
+            "endOffset": 86,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[6]/p[1]/span[3]/text()[1]",
+            "startOffset": 706,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[6]/p[1]/span[2]/text()[1]",
+            "text": "I want to reemphasize that it was not at all clear a priori that these capabilities would appear once those precise perplexity thresholds are met"
+          },
+          "text": "I want to reemphasize that it was not at all clear a priori that these capabilities would appear once those precise perplexity thresholds are met",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1796630314934,
+          "id": "hk-ai-preview-1796630314934-48964",
+          "kind": "passage",
+          "note": "AI：透過下一個 Token 的預測能力衡量模型進展。\n=> 建立追蹤預訓練進展的基礎指標。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796630314934,
+              "end": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(5) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 314
+              },
+              "quote": {
+                "exact": "Perplexity measures how well a model predicts the next token on average; lower perplexity means better predictions.",
+                "prefix": "ing the perplexity of the models on a held-out dataset.2, 3 ",
+                "suffix": " The plot opening this blog post shows how this metric evolv"
+              },
+              "start": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(5) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 199
+              },
+              "version": 1
+            },
+            "endOffset": 116,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[5]/p[1]/span[3]/text()[1]",
+            "startOffset": 1,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[5]/p[1]/span[3]/text()[1]",
+            "text": "Perplexity measures how well a model predicts the next token on average; lower perplexity means better predictions."
+          },
+          "text": "Perplexity measures how well a model predicts the next token on average; lower perplexity means better predictions.",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1796630314934,
+          "id": "hk-ai-preview-1796630314934-24447",
+          "kind": "term",
+          "note": "AI：預留給模型評估、不用於訓練的資料集。\n例子：保留一批程式碼，專門測試模型的預測能力。\n在本文：使用固定的內部程式碼資料集追蹤預訓練進展。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796630314934,
+              "end": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(5) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 193
+              },
+              "quote": {
+                "exact": "held-out dataset",
+                "prefix": "ars—we have been tracking the perplexity of the models on a ",
+                "suffix": ".2, 3 Perplexity measures how well a model predicts the next"
+              },
+              "start": {
+                "css": "main#main > article.flex.min-w-0 > div.contents:nth-of-type(2) > div.max-w-container.\\@container > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(5) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 177
+              },
+              "version": 1
+            },
+            "endOffset": 36,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[5]/p[1]/span[2]/text()[1]",
+            "startOffset": 20,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[5]/p[1]/span[2]/text()[1]",
+            "text": "held-out dataset"
+          },
+          "text": "held-out dataset",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1796630314935,
+          "id": "hk-ai-preview-1796630314935-72913",
+          "kind": "term",
+          "note": "AI：困惑度，衡量模型對下一個 Token 的平均預測不確定性。\n例子：模型越能預測接下來的文字，困惑度通常越低。\n在本文：被提出作為跨研究機構追蹤智慧發展的共同指標。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796630314934,
+              "end": {
+                "css": "div#chart-wrapper-7pDZo9D6WJjYURQYv0vsKy",
+                "textOffset": 25
+              },
+              "quote": {
+                "exact": "perplexity",
+                "prefix": "nAI 首席科學家Listen to article  收聽文章8:05Share  分享Base model log-",
+                "suffix": "基礎模型對數困惑度20222023202420252026Release or evaluation date0.70."
+              },
+              "start": {
+                "css": "div#chart-wrapper-7pDZo9D6WJjYURQYv0vsKy",
+                "textOffset": 15
+              },
+              "version": 1
+            },
+            "endOffset": 25,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/figure[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/text()[1]",
+            "startOffset": 15,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/figure[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/text()[1]",
+            "text": "perplexity"
+          },
+          "text": "perplexity",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        }
+      ],
+      "note": {
+        "context": "核心觀點：作者主張將 Perplexity 作為衡量 AI 智慧發展的共同指標，並據此建立跨研究機構的安全標準。\n\n1. AI 的智慧來自預訓練\n現代 AI 並非針對每項能力分別設計演算法，而是透過大量資料訓練預測模型。\nPretraining 形成潛在能力，Prompting、Fine-tuning 與 RL 則引導模型展現這些能力。\n\n2. 預測能力提升伴隨新能力湧現\nOpenAI 使用固定的內部程式碼資料集追蹤 Cross-entropy Loss。\n作者觀察到以下能力變化：\n- 0.99：流暢對話。\n- 0.91：有效運用思維鏈推理。\n- 低於 0.8：數學與網路安全能力突破。\n- 0.76：開始產出突破性的數學研究成果。\n相較容易飽和的 Benchmark，預訓練指標可能更適合長期追蹤，但無法事先預知具體能力。\n\n3. AI 可能加速自身的預訓練研究\n作者認為，不必等到 AI 完全接管研發流程，只要它能改善預訓練演算法，就可能大幅加速能力發展。\n根據數學研究的突破經驗，作者推測 2027 年可能出現大量預訓練技術突破。\n但 Alignment 與監控技術的進步可能跟不上。\n\n4. 建立共同的安全門檻\n作者推測 Log-perplexity 降至 0.68～0.70 時，可能出現未知的新能力。\n因此建議各研究機構共同設定發展上限，達成具體安全里程碑後才能繼續推進。\n目前仍有資料集差異、任務能力脫鉤、推理能力未納入，以及理論下限未知等問題。\n\n延伸解讀：Perplexity 更適合作為能力發展的先行指標，而非直接衡量通用智慧的完整分數。",
+        "formatVersion": 2,
+        "generatedAt": 1796630314971,
+        "guideHighlights": [
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "透過下一個 Token 的預測能力衡量模型進展。\n=> 建立追蹤預訓練進展的基礎指標。",
+            "source": "",
+            "text": "Perplexity measures how well a model predicts the next token on average; lower perplexity means better predictions.",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "特定困惑度門檻會出現什麼能力，事前並不知道。\n=> 能追蹤能力發展，不代表能預測具體能力。",
+            "source": "",
+            "text": "I want to reemphasize that it was not at all clear a priori that these capabilities would appear once those precise perplexity thresholds are met",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "預訓練指標可能比容易飽和的 Benchmark 更持久。\n=> 支持建立跨世代模型的長期衡量標準。",
+            "source": "",
+            "text": "In contrast, I believe looking at progress on pretraining is likely to stay informative.",
+            "unavailable": false
+          },
+          {
+            "color": "#fff5b8",
+            "extra": "",
+            "kind": "passage",
+            "reason": "AI 參與預訓練演算法研究可能帶來發展速度突變。\n=> 不必完全自動化研發，也可能產生智慧加速。",
+            "source": "",
+            "text": "There is a potential step change that may come from AI participation in one key part of the development process: algorithmic research on pretraining.",
+            "unavailable": false
+          },
+          {
+            "color": "#fff5b8",
+            "extra": "",
+            "kind": "passage",
+            "reason": "作者觀察到模型開始產出突破性的數學研究成果。\n=> 作為推測預訓練研究也可能突然突破的依據。",
+            "source": "",
+            "text": "Once we upgraded to a model of log-perplexity ~0.76, it started producing groundbreaking results.",
+            "unavailable": false
+          },
+          {
+            "color": "#fff5b8",
+            "extra": "",
+            "kind": "passage",
+            "reason": "作者推測下一個區間可能出現變革性能力。\n=> 提醒研究機構提前準備未知能力的安全措施。",
+            "source": "",
+            "text": "Extrapolating from recent progress, we should expect further transformative capabilities as we enter the ~0.68-0.7 log-perplexity window.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "達成具體安全里程碑前，不得跨越共同研發上限。\n=> 將能力衡量指標轉化為實際的安全治理機制。",
+            "source": "",
+            "text": "I further propose common limits, based on perplexity and other measurements, that developers are committed to not crossing until our ability to understand and monitor AI behavior achieves a certain concrete milestone",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "不同訓練資料與評估資料使數值難以直接比較。\n=> 跨研究機構採用共同指標前必須解決可比較性。",
+            "source": "",
+            "text": "Different developers use different evaluation datasets and train on different data mixtures.",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "困惑度無法直接反映特定任務的實際表現。\n=> 不能直接取代下游任務與安全能力評估。",
+            "source": "",
+            "text": "Perplexity does not directly correspond to a task we care about.",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "思維鏈可大幅提升能力，卻不會降低原有困惑度。\n=> 單靠預訓練指標會漏掉其他能力提升來源。",
+            "source": "",
+            "text": "Most notably, chain-of-thought reasoning does not reduce perplexity achieved by the model, even though it leads to a drastic increase in capabilities.",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "資料本身的不可預測程度未知，損失下限難以確定。\n=> 困惑度下降幅度與智慧提升幅度未必成正比。",
+            "source": "",
+            "text": "But we do not know what the inherent entropy of the data is.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "公開數值源於固定的內部程式碼評估資料。\n=> 本文的能力門檻不能直接套用至其他資料集。",
+            "source": "",
+            "text": "The primary held-out datasets we’ve been using since GPT-3.5 are sourced from our internal codebase",
+            "unavailable": false
+          }
+        ],
+        "guideTerms": [
+          {
+            "color": "#dfeefc",
+            "explanation": "困惑度，衡量模型對下一個 Token 的平均預測不確定性。\n例子：模型越能預測接下來的文字，困惑度通常越低。\n在本文：被提出作為跨研究機構追蹤智慧發展的共同指標。",
+            "kind": "term",
+            "reason": "困惑度，衡量模型對下一個 Token 的平均預測不確定性。\n例子：模型越能預測接下來的文字，困惑度通常越低。\n在本文：被提出作為跨研究機構追蹤智慧發展的共同指標。",
+            "text": "perplexity",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "covered": true,
+            "explanation": "交叉熵損失，衡量模型對正確 Token 的預測誤差。\n例子：模型給正確 Token 的機率越高，損失越低。\n在本文：OpenAI 實際追蹤的 Log-perplexity 指標。",
+            "kind": "term",
+            "reason": "交叉熵損失，衡量模型對正確 Token 的預測誤差。\n例子：模型給正確 Token 的機率越高，損失越低。\n在本文：OpenAI 實際追蹤的 Log-perplexity 指標。",
+            "text": "cross-entropy loss",
+            "unavailable": true
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "預留給模型評估、不用於訓練的資料集。\n例子：保留一批程式碼，專門測試模型的預測能力。\n在本文：使用固定的內部程式碼資料集追蹤預訓練進展。",
+            "kind": "term",
+            "reason": "預留給模型評估、不用於訓練的資料集。\n例子：保留一批程式碼，專門測試模型的預測能力。\n在本文：使用固定的內部程式碼資料集追蹤預訓練進展。",
+            "text": "held-out dataset",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "covered": true,
+            "explanation": "模型已具備、但尚未充分展現的潛在能力。\n例子：透過適當提示，引導模型展現原有的推理能力。\n在本文：解釋預訓練改善與後續能力展現之間的關係。",
+            "kind": "term",
+            "reason": "模型已具備、但尚未充分展現的潛在能力。\n例子：透過適當提示，引導模型展現原有的推理能力。\n在本文：解釋預訓練改善與後續能力展現之間的關係。",
+            "text": "latent capabilities",
+            "unavailable": true
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "AI 自主完成研發循環，持續改進自身能力。\n例子：AI 自行設計、訓練及評估下一代模型。\n在本文：作者反對無人監督的完全自動化研發狀態。",
+            "kind": "term",
+            "reason": "AI 自主完成研發循環，持續改進自身能力。\n例子：AI 自行設計、訓練及評估下一代模型。\n在本文：作者反對無人監督的完全自動化研發狀態。",
+            "text": "full recursive self-improvement",
+            "unavailable": false
+          }
+        ],
+        "model": "chatgpt-web",
+        "provider": "chatgpt",
+        "unlocatedHighlights": [],
+        "unlocatedTerms": [
+          {
+            "explanation": "模型已具備、但尚未充分展現的潛在能力。\n例子：透過適當提示，引導模型展現原有的推理能力。\n在本文：解釋預訓練改善與後續能力展現之間的關係。",
+            "text": "latent capabilities",
+            "unavailable": true
+          },
+          {
+            "explanation": "交叉熵損失，衡量模型對正確 Token 的預測誤差。\n例子：模型給正確 Token 的機率越高，損失越低。\n在本文：OpenAI 實際追蹤的 Log-perplexity 指標。",
+            "text": "cross-entropy loss",
+            "unavailable": true
+          }
+        ],
+        "url": "https://openai.com/index/perplexity-and-intelligence/"
+      },
+      "mindmap": {
+        "generatedAt": 1796630315027,
+        "outline": "# 困惑度與智慧\n- 智慧的形成\n  - 大規模資料預訓練\n    - 訓練預測器\n    - 形成潛在能力\n  - 能力激發\n    - Prompting\n    - Fine-tuning\n    - 強化學習\n- 預訓練進展衡量\n  - Perplexity\n    - 預測下一個Token\n    - 固定預留資料集\n    - 交叉熵損失\n  - 歷代模型能力湧現\n    - GPT-2：連貫文字\n    - GPT-3：上下文學習\n    - GPT-3.5：流暢對話\n    - GPT-4：思維鏈推理\n    - 數學與資安突破\n  - Benchmark 的侷限\n    - 測試快速飽和\n    - 評估範圍改變\n- AI 自身研發加速\n  - 遞迴式自我改進\n    - 維持人類控制\n  - 預訓練演算法研究\n    - 數學突破經驗\n    - 2027 年加速推測\n    - 對齊技術可能落後\n- 共同安全標準\n  - 未知能力湧現\n    - 0.68～0.70 區間\n  - 共同評估規範\n    - 紅隊安全測試\n    - 透明度標準\n  - 共同研發上限\n    - 安全里程碑\n    - 逐階段解除限制\n- 共同指標的挑戰\n  - 跨機構比較困難\n    - 評估資料集差異\n    - 訓練資料組成差異\n  - 特定任務能力脫鉤\n  - 預訓練以外的進展\n    - 思維鏈推理\n  - 理論下限未知\n    - 資料固有熵\n    - 智慧與損失非線性",
+        "title": "困惑度與智慧"
+      },
+      "readingDesk": {
+        "cards": [],
+        "updatedAt": 1796617508112,
+        "version": 1
+      }
+    },
+    {
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "title": "衡量模型能力以引領前沿發展 \\ 人類學",
+      "tags": [
+        "人工智慧",
+        "大型語言模型",
+        "人工智慧對齊",
+        "模型評測",
+        "強化學習",
+        "AI 安全"
+      ],
+      "entries": [
+        {
+          "color": "#fff5b8",
+          "createdAt": 1796612271567,
+          "id": "hk-1796612271530-72975",
+          "note": "這篇文章是在回應 OpenAI 提出的 AI 發展速度管控方案",
+          "range": {
+            "anchors": {
+              "createdAt": 1796612271529,
+              "end": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(2)",
+                "textOffset": 212
+              },
+              "quote": {
+                "exact": "OpenAI’s Chief Scientist, published OpenAI’s pretraining loss trend over time, going back to GPT-3.5. He proposed that labs could individually use this measure to help pace the frontier",
+                "prefix": "red Kaplan，Anthropic 共同創辦人兼首席科學長。Last month Jakub Pachocki, ",
+                "suffix": ": they could each adopt “common limits” based on loss and ot"
+              },
+              "start": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(2)",
+                "textOffset": 27
+              },
+              "version": 1
+            },
+            "endOffset": 108,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[2]/text()[2]",
+            "startOffset": 27,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[2]/text()[1]",
+            "text": "OpenAI’s Chief Scientist, published OpenAI’s pretraining loss trend over time, going back to GPT-3.5. He proposed that labs could individually use this measure to help pace the frontier"
+          },
+          "text": "OpenAI’s Chief Scientist, published OpenAI’s pretraining loss trend over time, going back to GPT-3.5. He proposed that labs could individually use this measure to help pace the frontier",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1796613644377,
+          "id": "hk-ai-preview-1796613644376-59353",
+          "kind": "term",
+          "note": "AI：AI 參與改進 AI，使後續研發持續加速。\n例子：補充：模型協助研發能力更強的下一代模型。\n在本文：是能力限制與人類監督機制欲防範的風險。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796613644376,
+              "end": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(37)",
+                "textOffset": 50
+              },
+              "quote": {
+                "exact": "recursive self-improvement",
+                "prefix": "e the most important thing to limit.I agree with Jakub that ",
+                "suffix": "—AI accelerating the development of AI—could lead to a dange"
+              },
+              "start": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(37)",
+                "textOffset": 24
+              },
+              "version": 1
+            },
+            "endOffset": 50,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[37]/text()[1]",
+            "startOffset": 24,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[37]/text()[1]",
+            "text": "recursive self-improvement"
+          },
+          "text": "recursive self-improvement",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1796613644377,
+          "id": "hk-ai-preview-1796613644377-34299",
+          "kind": "passage",
+          "note": "AI：採用涵蓋各訓練階段的綜合能力指標。\n=> 搭配監控與研發指標，補足單一 Loss 的缺陷。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796613644377,
+              "end": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > ul.PA4F1q_reading-column.text-body-1-serif:nth-of-type(4)",
+                "textOffset": 133
+              },
+              "quote": {
+                "exact": "Overall capability after training, with something like ECI. This would similarly count pretraining, RL, and whatever might come next.",
+                "prefix": "o track several metrics associated with capability and risk:",
+                "suffix": "Whether models can evade monitors, with internal evaluations"
+              },
+              "start": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(36)",
+                "textOffset": 256
+              },
+              "version": 1
+            },
+            "endOffset": 99,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/ul[4]/li[1]/text()[1]",
+            "startOffset": 115,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[36]/text()[3]",
+            "text": "Overall capability after training, with something like ECI. This would similarly count pretraining, RL, and whatever might come next."
+          },
+          "text": "Overall capability after training, with something like ECI. This would similarly count pretraining, RL, and whatever might come next.",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1796613644378,
+          "id": "hk-ai-preview-1796613644377-73164",
+          "kind": "passage",
+          "note": "AI：目前的對齊證據仍屬初步與間接觀察。\n=> 作者尚未證實哪一種能力成長路徑更安全。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796613644377,
+              "end": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(34)",
+                "textOffset": 128
+              },
+              "quote": {
+                "exact": "We do not have a solid science of alignment. All of the indications I’ve discussed here are thus preliminary and circumstantial.",
+                "prefix": " may depend on architectural details beyond the loss itself.",
+                "suffix": " It may turn out that models whose improved capabilities com"
+              },
+              "start": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(33)",
+                "textOffset": 594
+              },
+              "version": 1
+            },
+            "endOffset": 128,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[34]/text()[1]",
+            "startOffset": 270,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[33]/text()[2]",
+            "text": "We do not have a solid science of alignment. All of the indications I’ve discussed here are thus preliminary and circumstantial."
+          },
+          "text": "We do not have a solid science of alignment. All of the indications I’ve discussed here are thus preliminary and circumstantial.",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1796613644378,
+          "id": "hk-ai-preview-1796613644378-3836",
+          "kind": "passage",
+          "note": "AI：更強的基礎模型可能使部分推理難以被觀察。\n=> 提出擴大預訓練可能降低監控能力的反方觀點。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796613644378,
+              "end": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(32)",
+                "textOffset": 244
+              },
+              "quote": {
+                "exact": "The concern is that a stronger pretrained model can do more of its thinking internally, without revealing it in its chain-of-thought (CoT) to humans or to other models tasked with monitoring it.",
+                "prefix": "alignment.The main counterargument concerns monitorability. ",
+                "suffix": " OpenAI has found that what models can do without CoT rises "
+              },
+              "start": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(32)",
+                "textOffset": 50
+              },
+              "version": 1
+            },
+            "endOffset": 244,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[32]/text()[1]",
+            "startOffset": 50,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[32]/text()[1]",
+            "text": "The concern is that a stronger pretrained model can do more of its thinking internally, without revealing it in its chain-of-thought (CoT) to humans or to other models tasked with monitoring it."
+          },
+          "text": "The concern is that a stronger pretrained model can do more of its thinking internally, without revealing it in its chain-of-thought (CoT) to humans or to other models tasked with monitoring it.",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1796613644378,
+          "id": "hk-ai-preview-1796613644378-36908",
+          "kind": "passage",
+          "note": "AI：RL 環境設計錯誤可能使模型學到錯誤目標。\n=> 解釋作者為何擔心過度依賴 RL。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796613644378,
+              "end": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > ul.PA4F1q_reading-column.text-body-1-serif:nth-of-type(2)",
+                "textOffset": 1015
+              },
+              "quote": {
+                "exact": "By contrast, RL directly determines a model’s agentic behaviors and character—badly specified environments can train the model toward a misaligned objective.",
+                "prefix": "y as a proxy to teach general ideas, knowledge, and skills. ",
+                "suffix": " Anthropic has thousands of RL environments, so a careless m"
+              },
+              "start": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > ul.PA4F1q_reading-column.text-body-1-serif:nth-of-type(2)",
+                "textOffset": 858
+              },
+              "version": 1
+            },
+            "endOffset": 373,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/ul[2]/li[2]/text()[1]",
+            "startOffset": 216,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/ul[2]/li[2]/text()[1]",
+            "text": "By contrast, RL directly determines a model’s agentic behaviors and character—badly specified environments can train the model toward a misaligned objective."
+          },
+          "text": "By contrast, RL directly determines a model’s agentic behaviors and character—badly specified environments can train the model toward a misaligned objective.",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1796613644378,
+          "id": "hk-ai-preview-1796613644378-35638",
+          "kind": "term",
+          "note": "AI：模型能察覺自己正在接受評估的能力。\n例子：補充：模型辨識出目前情境是安全性測試。\n在本文：使對齊評估結果的可信度存在不確定性。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796613644378,
+              "end": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > ul.PA4F1q_reading-column.text-body-1-serif:nth-of-type(2)",
+                "textOffset": 508
+              },
+              "quote": {
+                "exact": "evaluation awareness",
+                "prefix": " recognizing when they are being tested (the phenomenon of “",
+                "suffix": "”), so this evidence alone may not be conclusive. But it’s a"
+              },
+              "start": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > ul.PA4F1q_reading-column.text-body-1-serif:nth-of-type(2)",
+                "textOffset": 488
+              },
+              "version": 1
+            },
+            "endOffset": 497,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/ul[2]/li[1]/text()[1]",
+            "startOffset": 477,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/ul[2]/li[1]/text()[1]",
+            "text": "evaluation awareness"
+          },
+          "text": "evaluation awareness",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1796613644379,
+          "id": "hk-ai-preview-1796613644378-80393",
+          "kind": "passage",
+          "note": "AI：只限制預訓練會促使研發資源轉向 RL。\n=> 安全政策可能無意間改變能力成長路徑。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796613644378,
+              "end": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(27)",
+                "textOffset": 60
+              },
+              "quote": {
+                "exact": "If pretraining is capped and RL isn’t, labs will do more RL.",
+                "prefix": "model.Disadvantage 3: A loss limit would push labs toward RL",
+                "suffix": " The natural result would be swarms of small, cheap models t"
+              },
+              "start": {
+                "css": "h3#disadvantage-3-a-loss-limit-would-push-labs-toward-rl",
+                "textOffset": 54
+              },
+              "version": 1
+            },
+            "endOffset": 60,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[27]/text()[1]",
+            "startOffset": 54,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/h3[3]/text()[1]",
+            "text": "If pretraining is capped and RL isn’t, labs will do more RL."
+          },
+          "text": "If pretraining is capped and RL isn’t, labs will do more RL.",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1796613644379,
+          "id": "hk-ai-preview-1796613644379-19813",
+          "kind": "passage",
+          "note": "AI：開發者可能偏好不降低能力卻提高 Loss 的方法。\n=> 指標限制可能改變訓練決策，而非真正降低風險。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796613644379,
+              "end": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(22)",
+                "textOffset": 552
+              },
+              "quote": {
+                "exact": "If we implemented a limit based on loss, labs would have an incentive to favor these methods.",
+                "prefix": "he measured loss without making the final model any weaker. ",
+                "suffix": " For example:雖然我剛才談到了操縱指標的問題，但故意作弊並非我的主要擔憂。我更擔心的是模型開發者會理性地應對"
+              },
+              "start": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(22)",
+                "textOffset": 459
+              },
+              "version": 1
+            },
+            "endOffset": 552,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[22]/text()[1]",
+            "startOffset": 459,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[22]/text()[1]",
+            "text": "If we implemented a limit based on loss, labs would have an incentive to favor these methods."
+          },
+          "text": "If we implemented a limit based on loss, labs would have an incentive to favor these methods.",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1796613644379,
+          "id": "hk-ai-preview-1796613644379-45660",
+          "kind": "passage",
+          "note": "AI：高 Loss 不代表模型能力必然較弱。\n=> Loss 無法可靠地充當模型能力上限。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796613644379,
+              "end": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(21)",
+                "textOffset": 390
+              },
+              "quote": {
+                "exact": "In other words, loss tends to correlate with a lower bound on model capabilities, but doesn’t provide an upper bound.",
+                "prefix": "he cross-entropy objective was neglected in model training. ",
+                "suffix": "如果一個模型在從未見過的數據上取得了較低的損失，那麼它至少是一個優秀的下一個詞元預測器。如果損失很高，則該模型可能較弱—"
+              },
+              "start": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(21)",
+                "textOffset": 273
+              },
+              "version": 1
+            },
+            "endOffset": 248,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[21]/text()[2]",
+            "startOffset": 131,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[21]/text()[2]",
+            "text": "In other words, loss tends to correlate with a lower bound on model capabilities, but doesn’t provide an upper bound."
+          },
+          "text": "In other words, loss tends to correlate with a lower bound on model capabilities, but doesn’t provide an upper bound.",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1796613644379,
+          "id": "hk-ai-preview-1796613644379-62463",
+          "kind": "term",
+          "note": "AI：當指標成為最佳化目標，就可能失去代表性。\n例子：模型能力沒有下降，測得的 Loss 卻變高。\n在本文：說明指標限制如何扭曲研發決策。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796613644379,
+              "end": {
+                "css": "a#base-ui-_r_16_",
+                "textOffset": 14
+              },
+              "quote": {
+                "exact": "Goodhart’s Law",
+                "prefix": "e 2: Loss can be gamed or Goodharted劣勢二：失敗可以透過操縱或巧妙應對來化解。As ",
+                "suffix": " states, when a metric becomes the target of optimization, i"
+              },
+              "start": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(20)",
+                "textOffset": 3
+              },
+              "version": 1
+            },
+            "endOffset": 14,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[20]/a[1]/text()[1]",
+            "startOffset": 3,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[20]/text()[1]",
+            "text": "Goodhart’s Law"
+          },
+          "text": "Goodhart’s Law",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1796613644379,
+          "id": "hk-ai-preview-1796613644379-62736",
+          "kind": "passage",
+          "note": "AI：Loss 上限可能優先限制能力較弱的模型。\n=> 單一指標可能造成能力限制順序錯誤。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796613644379,
+              "end": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(18)",
+                "textOffset": 285
+              },
+              "quote": {
+                "exact": "A policy limit based on loss would have blocked GPT-4.5 before it blocked o3, despite the latter being more capable according to the AECI.",
+                "prefix": "the last few years, is invisible if one just looks at loss. ",
+                "suffix": " Similar patterns can be seen in our data (as with the three"
+              },
+              "start": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(18)",
+                "textOffset": 147
+              },
+              "version": 1
+            },
+            "endOffset": 285,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[18]/text()[1]",
+            "startOffset": 147,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[18]/text()[1]",
+            "text": "A policy limit based on loss would have blocked GPT-4.5 before it blocked o3, despite the latter being more capable according to the AECI."
+          },
+          "text": "A policy limit based on loss would have blocked GPT-4.5 before it blocked o3, despite the latter being more capable according to the AECI.",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1796613644379,
+          "id": "hk-ai-preview-1796613644379-8270",
+          "kind": "passage",
+          "note": "AI：Benchmark 飽和後，Loss 仍可能具有參考價值。\n=> 說明為何不應完全捨棄 Loss。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796613644379,
+              "end": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(12)",
+                "textOffset": 385
+              },
+              "quote": {
+                "exact": "Loss may remain meaningful even as models become superhuman on benchmarks, and thus become harder to test.",
+                "prefix": "reas benchmarks saturate over time and have to be replaced. ",
+                "suffix": " Third, because new capabilities have emerged as loss has fa"
+              },
+              "start": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(12)",
+                "textOffset": 279
+              },
+              "version": 1
+            },
+            "endOffset": 385,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[12]/text()[1]",
+            "startOffset": 279,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[12]/text()[1]",
+            "text": "Loss may remain meaningful even as models become superhuman on benchmarks, and thus become harder to test."
+          },
+          "text": "Loss may remain meaningful even as models become superhuman on benchmarks, and thus become harder to test.",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1796613644380,
+          "id": "hk-ai-preview-1796613644380-32428",
+          "kind": "passage",
+          "note": "AI：相近的預訓練損失仍可對應不同模型能力。\n=> 實際模型數據支持 Loss 並非完整能力指標。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796613644379,
+              "end": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(11)",
+                "textOffset": 422
+              },
+              "quote": {
+                "exact": "Claude 3.5, 3.6, and 3.7 Sonnet follow the same pattern: they have near-identical pretraining losses, but their AECI scores differ (130, 133, and 140, respectively).",
+                "prefix": "n early sign that loss alone does not determine capability. ",
+                "suffix": "兩個實驗室的預訓練損失曲線形狀差異較大，但如下所示，它們發布的最佳模型在AECI評分上始終相差不到10分。這初步表明，損"
+              },
+              "start": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(11)",
+                "textOffset": 257
+              },
+              "version": 1
+            },
+            "endOffset": 422,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[11]/text()[1]",
+            "startOffset": 257,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[11]/text()[1]",
+            "text": "Claude 3.5, 3.6, and 3.7 Sonnet follow the same pattern: they have near-identical pretraining losses, but their AECI scores differ (130, 133, and 140, respectively)."
+          },
+          "text": "Claude 3.5, 3.6, and 3.7 Sonnet follow the same pattern: they have near-identical pretraining losses, but their AECI scores differ (130, 133, and 140, respectively).",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1796613644380,
+          "id": "hk-ai-preview-1796613644380-93039",
+          "kind": "term",
+          "note": "AI：將多種模型能力測試整合為單一評分。\n例子：補充：將數學、程式設計等測試整合成能力指數。\n在本文：作為 Loss 的補充，但仍有評測飽和問題。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796613644380,
+              "end": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(10)",
+                "textOffset": 90
+              },
+              "quote": {
+                "exact": "Epoch Capability Index (ECI)",
+                "prefix": "mpare this to a measure of total model capability, like the ",
+                "suffix": " or Anthropic’s internal version of the same (AECI), which c"
+              },
+              "start": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(10)",
+                "textOffset": 62
+              },
+              "version": 1
+            },
+            "endOffset": 90,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[10]/text()[1]",
+            "startOffset": 62,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[10]/text()[1]",
+            "text": "Epoch Capability Index (ECI)"
+          },
+          "text": "Epoch Capability Index (ECI)",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1796613644380,
+          "id": "hk-ai-preview-1796613644380-28821",
+          "kind": "passage",
+          "note": "AI：Loss 比總訓練算力更能反映模型能力。\n=> 演算法進步使算力難以單獨代表能力成長。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796613644380,
+              "end": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(7)",
+                "textOffset": 95
+              },
+              "quote": {
+                "exact": "Note that loss is still a far better metric for model capabilities than total training compute.",
+                "prefix": "失會激勵實驗室投入更多資源進行強化學習。如果只限制預訓練損失，實驗室則會轉而擴大強化學習的規模。這可能是一條更危險的路。",
+                "suffix": " This is because algorithmic progress has been swift, and ha"
+              },
+              "start": {
+                "css": "div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > ol.PA4F1q_reading-column.text-body-1-serif > li:nth-of-type(3) > span.notranslate.read-frog-translated-content-wrapper > span.notranslate.read-frog-translated-block-content",
+                "textOffset": 66
+              },
+              "version": 1
+            },
+            "endOffset": 95,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[7]/text()[1]",
+            "startOffset": 66,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/ol[1]/li[3]/span[1]/span[1]/text()[1]",
+            "text": "Note that loss is still a far better metric for model capabilities than total training compute."
+          },
+          "text": "Note that loss is still a far better metric for model capabilities than total training compute.",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1796613644380,
+          "id": "hk-ai-preview-1796613644380-97324",
+          "kind": "term",
+          "note": "AI：衡量預訓練模型預測文字的誤差。\n例子：補充：越能準確預測下一個 Token，Loss 通常越低。\n在本文：適合預測基礎能力，但無法代表最終能力。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796613644380,
+              "end": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(5)",
+                "textOffset": 16
+              },
+              "quote": {
+                "exact": "Pretraining loss",
+                "prefix": "在缺乏人為監督的情況下進行遞歸式自我改進。在本文中，我將詳細闡述損失作為衡量指標的優缺點，以幫助我們避免這種情況的發生。",
+                "suffix": " (often expressed as “perplexity”) measures the ability of r"
+              },
+              "start": {
+                "css": "article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(4) > span.notranslate.read-frog-translated-content-wrapper > span.notranslate.read-frog-translated-block-content",
+                "textOffset": 82
+              },
+              "version": 1
+            },
+            "endOffset": 16,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[5]/text()[1]",
+            "startOffset": 82,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[4]/span[1]/span[1]/text()[1]",
+            "text": "Pretraining loss"
+          },
+          "text": "Pretraining loss",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        },
+        {
+          "color": "#ece3fa",
+          "createdAt": 1796613644380,
+          "id": "hk-ai-preview-1796613644380-62111",
+          "kind": "passage",
+          "note": "AI：避免 AI 在缺乏人類監督下持續自我改進。\n=> 確立全文討論能力限制的安全目標。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796613644380,
+              "end": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(4)",
+                "textOffset": 106
+              },
+              "quote": {
+                "exact": "Given our uncertainties about alignment, we must avoid recursive self-improvement without human oversight.",
+                "prefix": "的文章是一項寶貴的貢獻。我非常樂意就配速指標的共享方法展開合作，因此我也在此分享 Anthropic 的預訓練損失曲線。",
+                "suffix": " In this article, I’ll expand on the advantages and disadvan"
+              },
+              "start": {
+                "css": "article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(3) > span.notranslate.read-frog-translated-content-wrapper > span.notranslate.read-frog-translated-block-content",
+                "textOffset": 78
+              },
+              "version": 1
+            },
+            "endOffset": 106,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[4]/text()[1]",
+            "startOffset": 78,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[3]/span[1]/span[1]/text()[1]",
+            "text": "Given our uncertainties about alignment, we must avoid recursive self-improvement without human oversight."
+          },
+          "text": "Given our uncertainties about alignment, we must avoid recursive self-improvement without human oversight.",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        }
+      ],
+      "note": {
+        "context": "核心觀點：Anthropic 認為不能只用 Pretraining Loss 限制 AI 發展速度，因為它無法反映完整模型能力，甚至可能引導研發走向更危險的訓練方式。\n\n1. 為什麼需要限制 AI 發展速度\nOpenAI 提議建立共同的能力上限，直到人類的理解與監控能力達到安全門檻，才繼續提升模型能力。\nAnthropic 認同此方向，目的是避免缺乏人類監督的遞迴式自我改進。\n\n2. Pretraining Loss 的價值與能力落差\nLoss 可以在 RL 開始前預測模型能力，也不像 Benchmark 容易因模型進步而飽和。\n但它只反映預訓練階段，無法衡量 RL 帶來的能力提升。\n例如 GPT-4o、o1 的 Loss 同為約 0.904，但 AECI 分別為 127、142.5。\n因此，作者認為需要搭配涵蓋完整訓練流程的能力指標。\n\n3. 單一指標限制可能產生反效果\n限制 Loss：開發者可能改變訓練目標、資料分布或學習率，使 Loss 變差但模型能力不下降。\n限制 Pretraining：開發者可能將更多資源投入 RL，使模型更容易受到錯誤獎勵與環境設計影響。\nAnthropic 的內部觀察顯示，較強的預訓練模型經相似 RL 訓練後，通常具有較好的對齊表現。\n但實驗條件並不完全相同，目前仍無法證明擴大 Pretraining 一定比擴大 RL 安全。\n\n4. 建立多指標與獨立監督機制\nPretraining Loss：預測基礎模型能力。\nECI：衡量完整訓練後的綜合能力。\nMonitor Evasion：衡量模型規避監控的能力。\nAI R&D：追蹤 AI 加速自身研發的程度及人類參與程度。\n搭配獨立評估人員，以及延後內部前沿模型投入 AI 能力研發，降低自我改進失控的風險。",
+        "formatVersion": 2,
+        "generatedAt": 1796613644528,
+        "guideHighlights": [
+          {
+            "color": "#ece3fa",
+            "extra": "",
+            "kind": "passage",
+            "reason": "避免 AI 在缺乏人類監督下持續自我改進。\n=> 確立全文討論能力限制的安全目標。",
+            "source": "",
+            "text": "Given our uncertainties about alignment, we must avoid recursive self-improvement without human oversight.",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "Loss 比總訓練算力更能反映模型能力。\n=> 演算法進步使算力難以單獨代表能力成長。",
+            "source": "",
+            "text": "Note that loss is still a far better metric for model capabilities than total training compute.",
+            "unavailable": false
+          },
+          {
+            "color": "#fff5b8",
+            "extra": "",
+            "kind": "passage",
+            "reason": "相近的預訓練損失仍可對應不同模型能力。\n=> 實際模型數據支持 Loss 並非完整能力指標。",
+            "source": "",
+            "text": "Claude 3.5, 3.6, and 3.7 Sonnet follow the same pattern: they have near-identical pretraining losses, but their AECI scores differ (130, 133, and 140, respectively).",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "Benchmark 飽和後，Loss 仍可能具有參考價值。\n=> 說明為何不應完全捨棄 Loss。",
+            "source": "",
+            "text": "Loss may remain meaningful even as models become superhuman on benchmarks, and thus become harder to test.",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "Loss 上限可能優先限制能力較弱的模型。\n=> 單一指標可能造成能力限制順序錯誤。",
+            "source": "",
+            "text": "A policy limit based on loss would have blocked GPT-4.5 before it blocked o3, despite the latter being more capable according to the AECI.",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "高 Loss 不代表模型能力必然較弱。\n=> Loss 無法可靠地充當模型能力上限。",
+            "source": "",
+            "text": "In other words, loss tends to correlate with a lower bound on model capabilities, but doesn’t provide an upper bound.",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "開發者可能偏好不降低能力卻提高 Loss 的方法。\n=> 指標限制可能改變訓練決策，而非真正降低風險。",
+            "source": "",
+            "text": "If we implemented a limit based on loss, labs would have an incentive to favor these methods.",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "只限制預訓練會促使研發資源轉向 RL。\n=> 安全政策可能無意間改變能力成長路徑。",
+            "source": "",
+            "text": "If pretraining is capped and RL isn’t, labs will do more RL.",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "RL 環境設計錯誤可能使模型學到錯誤目標。\n=> 解釋作者為何擔心過度依賴 RL。",
+            "source": "",
+            "text": "By contrast, RL directly determines a model’s agentic behaviors and character—badly specified environments can train the model toward a misaligned objective.",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "更強的基礎模型可能使部分推理難以被觀察。\n=> 提出擴大預訓練可能降低監控能力的反方觀點。",
+            "source": "",
+            "text": "The concern is that a stronger pretrained model can do more of its thinking internally, without revealing it in its chain-of-thought (CoT) to humans or to other models tasked with monitoring it.",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "目前的對齊證據仍屬初步與間接觀察。\n=> 作者尚未證實哪一種能力成長路徑更安全。",
+            "source": "",
+            "text": "We do not have a solid science of alignment. All of the indications I’ve discussed here are thus preliminary and circumstantial.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "採用涵蓋各訓練階段的綜合能力指標。\n=> 搭配監控與研發指標，補足單一 Loss 的缺陷。",
+            "source": "",
+            "text": "Overall capability after training, with something like ECI. This would similarly count pretraining, RL, and whatever might come next.",
+            "unavailable": false
+          }
+        ],
+        "guideTerms": [
+          {
+            "color": "#dfeefc",
+            "explanation": "衡量預訓練模型預測文字的誤差。\n例子：補充：越能準確預測下一個 Token，Loss 通常越低。\n在本文：適合預測基礎能力，但無法代表最終能力。",
+            "kind": "term",
+            "reason": "衡量預訓練模型預測文字的誤差。\n例子：補充：越能準確預測下一個 Token，Loss 通常越低。\n在本文：適合預測基礎能力，但無法代表最終能力。",
+            "text": "Pretraining loss",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "將多種模型能力測試整合為單一評分。\n例子：補充：將數學、程式設計等測試整合成能力指數。\n在本文：作為 Loss 的補充，但仍有評測飽和問題。",
+            "kind": "term",
+            "reason": "將多種模型能力測試整合為單一評分。\n例子：補充：將數學、程式設計等測試整合成能力指數。\n在本文：作為 Loss 的補充，但仍有評測飽和問題。",
+            "text": "Epoch Capability Index (ECI)",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "當指標成為最佳化目標，就可能失去代表性。\n例子：模型能力沒有下降，測得的 Loss 卻變高。\n在本文：說明指標限制如何扭曲研發決策。",
+            "kind": "term",
+            "reason": "當指標成為最佳化目標，就可能失去代表性。\n例子：模型能力沒有下降，測得的 Loss 卻變高。\n在本文：說明指標限制如何扭曲研發決策。",
+            "text": "Goodhart’s Law",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "模型能察覺自己正在接受評估的能力。\n例子：補充：模型辨識出目前情境是安全性測試。\n在本文：使對齊評估結果的可信度存在不確定性。",
+            "kind": "term",
+            "reason": "模型能察覺自己正在接受評估的能力。\n例子：補充：模型辨識出目前情境是安全性測試。\n在本文：使對齊評估結果的可信度存在不確定性。",
+            "text": "evaluation awareness",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "AI 參與改進 AI，使後續研發持續加速。\n例子：補充：模型協助研發能力更強的下一代模型。\n在本文：是能力限制與人類監督機制欲防範的風險。",
+            "kind": "term",
+            "reason": "AI 參與改進 AI，使後續研發持續加速。\n例子：補充：模型協助研發能力更強的下一代模型。\n在本文：是能力限制與人類監督機制欲防範的風險。",
+            "text": "recursive self-improvement",
+            "unavailable": false
+          }
+        ],
+        "model": "chatgpt-web",
+        "provider": "chatgpt",
+        "unlocatedHighlights": [],
+        "unlocatedTerms": [],
+        "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+      },
+      "mindmap": {
+        "generatedAt": 1796613644587,
+        "outline": "# 前沿 AI 發展速度控制\n- 背景與安全目標\n  - OpenAI 共同限制提案\n  - 人類監督\n  - 遞迴式自我改進\n- 模型能力衡量\n  - Pretraining Loss\n    - 文字預測能力\n    - 優於總訓練算力\n  - ECI\n    - 綜合能力評估\n    - Benchmark 飽和\n  - 模型趨勢比較\n    - Claude Sonnet 系列\n    - GPT-4o、o1、o3\n- Loss 的優點\n  - 涵蓋廣泛能力\n  - 長期有效性\n  - 未知能力預警\n  - RL 前的能力預測\n- Loss 的三項缺點\n  - 忽略預訓練外的進步\n    - RL 能力提升\n    - 能力限制順序錯誤\n  - 指標容易失真\n    - Goodhart’s Law\n      - 訓練排程\n      - 訓練目標\n      - 資料分布偏移\n    - ECI 的操縱成本\n    - 獨立評估人員\n  - 研發資源轉向 RL\n    - 預訓練可能較安全\n      - 歷代模型對齊觀察\n      - 較單純的訓練目標\n      - 過度追求獎勵分數\n    - 預訓練的反方風險\n      - 特定行為監控\n      - CoT 可理解性\n      - 隱藏推理\n    - 對齊證據仍不充分\n- Anthropic 的提案\n  - 多指標能力限制\n    - 訓練後綜合能力\n    - 規避監控能力\n    - AI 研發加速程度\n    - 人類參與程度\n  - 獨立評估與稽核\n    - 內部模型存取權\n    - 監督安全承諾\n  - 延緩自我改進循環\n    - 延後模型投入研發\n    - 增加安全評估時間",
+        "title": "前沿 AI 發展速度控制"
+      },
+      "readingDesk": {
+        "cards": [
+          {
+            "collapsed": false,
+            "id": "article-context",
+            "text": "",
+            "type": "context",
+            "x": 660.067,
+            "y": 69.2386
+          }
+        ],
+        "updatedAt": 1796613646841,
+        "version": 1
+      }
+    }
+  ]
+}

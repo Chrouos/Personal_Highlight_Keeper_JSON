@@ -4,6 +4,1230 @@
   "category": "具身智能",
   "pages": [
     {
+      "url": "https://bfl.ai/blog/flux-3",
+      "title": "FLUX 3 - Real World Models: Towards Multimodal Flow Models as the Backbone of Visual Intelligence. | Black Forest Labs",
+      "tags": [
+        "多模態模型",
+        "具身智能",
+        "影片生成",
+        "AI 機器人",
+        "Black Forest Labs",
+        "FLUX 3"
+      ],
+      "entries": [
+        {
+          "color": "#fff5b8",
+          "createdAt": 1785298270432,
+          "id": "hk-ai-preview-1785298270432-91325",
+          "note": "AI：官方將透過 API 與私有權重存取方式，陸續提供 FLUX 3 Video 的影音生成與編輯功能。",
+          "range": {
+            "anchors": {
+              "createdAt": 1785298270431,
+              "end": {
+                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\]:nth-of-type(2) > li.pl-1\\.5 > span.block.text-\\[1\\.125rem\\]",
+                "textOffset": 95
+              },
+              "quote": {
+                "exact": "Video and audio generation and editing through APIs and private weight access. (“FLUX 3 Video”)",
+                "prefix": " flow matching model. These capabilities and models include:",
+                "suffix": "Action prediction through selected research and commercial p"
+              },
+              "start": {
+                "css": "body.__variable_3d9088.__variable_46fe82 > main > article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > p.mx-auto.max-w-\\[720px\\]:nth-of-type(20)",
+                "textOffset": 320
+              },
+              "version": 1
+            },
+            "endOffset": 10,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[2]/li[1]/span[1]/text()[3]",
+            "startOffset": 320,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/p[20]/text()[1]",
+            "text": "Video and audio generation and editing through APIs and private weight access. (“FLUX 3 Video”)"
+          },
+          "text": "Video and audio generation and editing through APIs and private weight access. (“FLUX 3 Video”)",
+          "url": "https://bfl.ai/blog/flux-3"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1785298270432,
+          "id": "hk-ai-preview-1785298270432-34684",
+          "note": "AI：相較於舊版 FLUX，FLUX 3 在處理複雜 Prompt 指令與渲染高精準度多語言文字上有顯著提升。",
+          "range": {
+            "anchors": {
+              "createdAt": 1785298270432,
+              "end": {
+                "css": "body.__variable_3d9088.__variable_46fe82 > main > article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > p.mx-auto.max-w-\\[720px\\]:nth-of-type(16)",
+                "textOffset": 319
+              },
+              "quote": {
+                "exact": "In preliminary evaluations conducted during midtraining, FLUX 3 already shows a significant improvement over earlier versions of FLUX: its ability to handle complex prompts and text generation has improved significantly.",
+                "prefix": "n a wide variety of styles, aspect ratios, and resolutions. ",
+                "suffix": " The model produces a wide range of output styles (see the f"
+              },
+              "start": {
+                "css": "body.__variable_3d9088.__variable_46fe82 > main > article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > p.mx-auto.max-w-\\[720px\\]:nth-of-type(16)",
+                "textOffset": 99
+              },
+              "version": 1
+            },
+            "endOffset": 87,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/p[16]/text()[4]",
+            "startOffset": 95,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/p[16]/text()[2]",
+            "text": "In preliminary evaluations conducted during midtraining, FLUX 3 already shows a significant improvement over earlier versions of FLUX: its ability to handle complex prompts and text generation has improved significantly."
+          },
+          "text": "In preliminary evaluations conducted during midtraining, FLUX 3 already shows a significant improvement over earlier versions of FLUX: its ability to handle complex prompts and text generation has improved significantly.",
+          "url": "https://bfl.ai/blog/flux-3"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1785298270432,
+          "id": "hk-ai-preview-1785298270432-59586",
+          "note": "AI：早期測試評估僅採用 720p 解析度與 10 秒長度的影音片段進行分析。",
+          "range": {
+            "anchors": {
+              "createdAt": 1785298270432,
+              "end": {
+                "css": "body.__variable_3d9088.__variable_46fe82 > main > article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > p.mx-auto.max-w-\\[720px\\]:nth-of-type(11)",
+                "textOffset": 98
+              },
+              "quote": {
+                "exact": "For the preliminary analysis below, we generated 10-second text-to-video clips in 720p with audio.",
+                "prefix": "inematics.Strong typography generation and animated designs.",
+                "suffix": "Evaluations are early and we expect further improvementsAs t"
+              },
+              "start": {
+                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(10) > span.block.text-\\[1\\.125rem\\]",
+                "textOffset": 50
+              },
+              "version": 1
+            },
+            "endOffset": 98,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/p[11]/text()[1]",
+            "startOffset": 50,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[10]/span[1]/text()[1]",
+            "text": "For the preliminary analysis below, we generated 10-second text-to-video clips in 720p with audio."
+          },
+          "text": "For the preliminary analysis below, we generated 10-second text-to-video clips in 720p with audio.",
+          "url": "https://bfl.ai/blog/flux-3"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1785298270433,
+          "id": "hk-ai-preview-1785298270433-96237",
+          "note": "AI：模型在文字字形生成與動態視覺設計上展現出優異的精準度與表現力。",
+          "range": {
+            "anchors": {
+              "createdAt": 1785298270432,
+              "end": {
+                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(10) > span.block.text-\\[1\\.125rem\\]",
+                "textOffset": 50
+              },
+              "quote": {
+                "exact": "Strong typography generation and animated designs.",
+                "prefix": "s from candid camcorder footage to animation and cinematics.",
+                "suffix": "For the preliminary analysis below, we generated 10-second t"
+              },
+              "start": {
+                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(9) > span.block.text-\\[1\\.125rem\\]",
+                "textOffset": 127
+              },
+              "version": 1
+            },
+            "endOffset": 50,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[10]/span[1]/text()[1]",
+            "startOffset": 99,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[9]/span[1]/text()[3]",
+            "text": "Strong typography generation and animated designs."
+          },
+          "text": "Strong typography generation and animated designs.",
+          "url": "https://bfl.ai/blog/flux-3"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1785298270433,
+          "id": "hk-ai-preview-1785298270433-59509",
+          "note": "AI：具有極高風格多樣性，能輕鬆涵蓋手持攝影機紀錄片、動畫到電影質感等不同風格。",
+          "range": {
+            "anchors": {
+              "createdAt": 1785298270433,
+              "end": {
+                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(9) > span.block.text-\\[1\\.125rem\\]",
+                "textOffset": 127
+              },
+              "quote": {
+                "exact": "High style diversity -- FLUX 3 Video easily handles ranges of styles from candid camcorder footage to animation and cinematics.",
+                "prefix": "ining of individual clips into longer, multi-shot sequences.",
+                "suffix": "Strong typography generation and animated designs.For the pr"
+              },
+              "start": {
+                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(8) > span.block.text-\\[1\\.125rem\\]",
+                "textOffset": 71
+              },
+              "version": 1
+            },
+            "endOffset": 99,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[9]/span[1]/text()[3]",
+            "startOffset": 71,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[8]/span[1]/text()[1]",
+            "text": "High style diversity -- FLUX 3 Video easily handles ranges of styles from candid camcorder footage to animation and cinematics."
+          },
+          "text": "High style diversity -- FLUX 3 Video easily handles ranges of styles from candid camcorder footage to animation and cinematics.",
+          "url": "https://bfl.ai/blog/flux-3"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1785298270433,
+          "id": "hk-ai-preview-1785298270433-22601",
+          "note": "AI：支援極廣泛的視覺風格與畫面比例選擇，打破傳統電影輸出的限制。",
+          "range": {
+            "anchors": {
+              "createdAt": 1785298270433,
+              "end": {
+                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(7) > span.block.text-\\[1\\.125rem\\]",
+                "textOffset": 101
+              },
+              "quote": {
+                "exact": "A broad range of visual styles and aspect ratios, extending far beyond conventional cinematic output.",
+                "prefix": "d transitions between defined moments.Multilingual dialogue.",
+                "suffix": "Agentic chaining of individual clips into longer, multi-shot"
+              },
+              "start": {
+                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(6) > span.block.text-\\[1\\.125rem\\]",
+                "textOffset": 22
+              },
+              "version": 1
+            },
+            "endOffset": 94,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[7]/span[1]/text()[3]",
+            "startOffset": 22,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[6]/span[1]/text()[1]",
+            "text": "A broad range of visual styles and aspect ratios, extending far beyond conventional cinematic output."
+          },
+          "text": "A broad range of visual styles and aspect ratios, extending far beyond conventional cinematic output.",
+          "url": "https://bfl.ai/blog/flux-3"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1785298270433,
+          "id": "hk-ai-preview-1785298270433-80337",
+          "note": "AI：可透過關鍵影格控制不同時間點之間的過渡畫面生成。",
+          "range": {
+            "anchors": {
+              "createdAt": 1785298270433,
+              "end": {
+                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(5) > span.block.text-\\[1\\.125rem\\]",
+                "textOffset": 80
+              },
+              "quote": {
+                "exact": "Keyframe-to-video generation for controlled transitions between defined moments.",
+                "prefix": "erative video-audio continuation from input video and audio.",
+                "suffix": "Multilingual dialogue.A broad range of visual styles and asp"
+              },
+              "start": {
+                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(4) > span.block.text-\\[1\\.125rem\\]",
+                "textOffset": 63
+              },
+              "version": 1
+            },
+            "endOffset": 80,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[5]/span[1]/text()[1]",
+            "startOffset": 63,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[4]/span[1]/text()[1]",
+            "text": "Keyframe-to-video generation for controlled transitions between defined moments."
+          },
+          "text": "Keyframe-to-video generation for controlled transitions between defined moments.",
+          "url": "https://bfl.ai/blog/flux-3"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1785298270433,
+          "id": "hk-ai-preview-1785298270433-16616",
+          "note": "AI：具備根據輸入的影音片段進行生成式影音接續延伸的能力。",
+          "range": {
+            "anchors": {
+              "createdAt": 1785298270433,
+              "end": {
+                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(4) > span.block.text-\\[1\\.125rem\\]",
+                "textOffset": 63
+              },
+              "quote": {
+                "exact": "Generative video-audio continuation from input video and audio.",
+                "prefix": "r instance the same character - into a new scene or context.",
+                "suffix": "Keyframe-to-video generation for controlled transitions betw"
+              },
+              "start": {
+                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(3) > span.block.text-\\[1\\.125rem\\]",
+                "textOffset": 157
+              },
+              "version": 1
+            },
+            "endOffset": 63,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[4]/span[1]/text()[1]",
+            "startOffset": 157,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[3]/span[1]/text()[1]",
+            "text": "Generative video-audio continuation from input video and audio."
+          },
+          "text": "Generative video-audio continuation from input video and audio.",
+          "url": "https://bfl.ai/blog/flux-3"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1785298270434,
+          "id": "hk-ai-preview-1785298270433-47468",
+          "note": "AI：支援片轉影片生成，能將參考影片中的關鍵角色或元素遷移至新場景。",
+          "range": {
+            "anchors": {
+              "createdAt": 1785298270433,
+              "end": {
+                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(3) > span.block.text-\\[1\\.125rem\\]",
+                "textOffset": 157
+              },
+              "quote": {
+                "exact": "Video-to-video generation from a reference clip, carrying central elements of a source video - for instance the same character - into a new scene or context.",
+                "prefix": "ng frame (“animation”) or using images as visual references.",
+                "suffix": "Generative video-audio continuation from input video and aud"
+              },
+              "start": {
+                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(2) > span.block.text-\\[1\\.125rem\\]",
+                "textOffset": 118
+              },
+              "version": 1
+            },
+            "endOffset": 157,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[3]/span[1]/text()[1]",
+            "startOffset": 118,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[2]/span[1]/text()[1]",
+            "text": "Video-to-video generation from a reference clip, carrying central elements of a source video - for instance the same character - into a new scene or context."
+          },
+          "text": "Video-to-video generation from a reference clip, carrying central elements of a source video - for instance the same character - into a new scene or context.",
+          "url": "https://bfl.ai/blog/flux-3"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1785298270434,
+          "id": "hk-ai-preview-1785298270434-3709",
+          "note": "AI：提供圖轉影片生成功能，支援從起始單張影格延伸動畫或將圖像作為視覺參考。",
+          "range": {
+            "anchors": {
+              "createdAt": 1785298270434,
+              "end": {
+                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(2) > span.block.text-\\[1\\.125rem\\]",
+                "textOffset": 118
+              },
+              "quote": {
+                "exact": "Image-to-video generation, either continuing from a starting frame (“animation”) or using images as visual references.",
+                "prefix": "come with native audio generation):Text-to-video generation.",
+                "suffix": "Video-to-video generation from a reference clip, carrying ce"
+              },
+              "start": {
+                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5 > span.block.text-\\[1\\.125rem\\]",
+                "textOffset": 25
+              },
+              "version": 1
+            },
+            "endOffset": 118,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[2]/span[1]/text()[1]",
+            "startOffset": 25,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[1]/span[1]/text()[1]",
+            "text": "Image-to-video generation, either continuing from a starting frame (“animation”) or using images as visual references."
+          },
+          "text": "Image-to-video generation, either continuing from a starting frame (“animation”) or using images as visual references.",
+          "url": "https://bfl.ai/blog/flux-3"
+        },
+        {
+          "color": "#ece3fa",
+          "createdAt": 1785298270434,
+          "id": "hk-ai-preview-1785298270434-84133",
+          "note": "AI：FLUX 3 的最終開發目標是實現能跨越物理與數位環境進行感知、預測與行動的真實世界視覺智能。\n延伸：開發能理解物理規律並執行行動的模型，通常被視為邁向通用人工智慧（AGI）與具身智能關鍵的一步。\n來源：Embodied AI",
+          "range": {
+            "anchors": {
+              "createdAt": 1785298270434,
+              "end": {
+                "css": "body.__variable_3d9088.__variable_46fe82 > main > article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > p.mx-auto.max-w-\\[720px\\]:nth-of-type(5)",
+                "textOffset": 215
+              },
+              "quote": {
+                "exact": "FLUX 3 is our first model built entirely on that principle, and a checkpoint on our mission to develop real-world visual intelligence: models that perceive, predict, and act across physical and digital environments.",
+                "prefix": "arate and start being evidence about one underlying reality.",
+                "suffix": " Early results in content creation and physical AI suggest i"
+              },
+              "start": {
+                "css": "body.__variable_3d9088.__variable_46fe82 > main > article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > p.mx-auto.max-w-\\[720px\\]:nth-of-type(4)",
+                "textOffset": 332
+              },
+              "version": 1
+            },
+            "endOffset": 211,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/p[5]/text()[2]",
+            "startOffset": 332,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/p[4]/text()[1]",
+            "text": "FLUX 3 is our first model built entirely on that principle, and a checkpoint on our mission to develop real-world visual intelligence: models that perceive, predict, and act across physical and digital environments."
+          },
+          "text": "FLUX 3 is our first model built entirely on that principle, and a checkpoint on our mission to develop real-world visual intelligence: models that perceive, predict, and act across physical and digital environments.",
+          "url": "https://bfl.ai/blog/flux-3"
+        },
+        {
+          "color": "#ece3fa",
+          "createdAt": 1785298270434,
+          "id": "hk-ai-preview-1785298270434-34587",
+          "note": "AI：單一模態無法完整描述現實，多模態聯合學習才能補足視覺或聽覺各自遺失的資訊。\n延伸：多模態對齊與融合理論常用於解決感測器訊息缺失問題，是物理 AI 的重要核心基礎。\n來源：Multimodal Machine Learning: A Survey and Taxonomy",
+          "range": {
+            "anchors": {
+              "createdAt": 1785298270434,
+              "end": {
+                "css": "body.__variable_3d9088.__variable_46fe82 > main > article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > p.mx-auto.max-w-\\[720px\\]:nth-of-type(3)",
+                "textOffset": 188
+              },
+              "quote": {
+                "exact": "No single modality provides a complete description. Each is a projection of the same underlying reality, captured by different sensors, each of which loses some information in the process.",
+                "prefix": "bjects hold together, how things move, and how events sound.",
+                "suffix": " Images capture spatial structures and relationships at a sp"
+              },
+              "start": {
+                "css": "body.__variable_3d9088.__variable_46fe82 > main > article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > p.mx-auto.max-w-\\[720px\\]:nth-of-type(2)",
+                "textOffset": 329
+              },
+              "version": 1
+            },
+            "endOffset": 188,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/p[3]/text()[2]",
+            "startOffset": 126,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/p[2]/text()[3]",
+            "text": "No single modality provides a complete description. Each is a projection of the same underlying reality, captured by different sensors, each of which loses some information in the process."
+          },
+          "text": "No single modality provides a complete description. Each is a projection of the same underlying reality, captured by different sensors, each of which loses some information in the process.",
+          "url": "https://bfl.ai/blog/flux-3"
+        },
+        {
+          "color": "#ece3fa",
+          "createdAt": 1785298270434,
+          "id": "hk-ai-preview-1785298270434-20975",
+          "note": "AI：FLUX 3 是 Black Forest Labs 推出的全新多模態基底模型。",
+          "range": {
+            "anchors": {
+              "createdAt": 1785298270434,
+              "end": {
+                "css": "body.__variable_3d9088.__variable_46fe82 > main > article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > p.mx-auto.max-w-\\[720px\\]:nth-of-type(2)",
+                "textOffset": 46
+              },
+              "quote": {
+                "exact": "FLUX 3 is our new multimodal foundation model.",
+                "prefix": "y 23, 20265 min readFLUX 3 is now available in Early Access.",
+                "suffix": " It jointly learns from images, videos, and audio within a u"
+              },
+              "start": {
+                "css": "main > article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > p.mx-auto.max-w-\\[720px\\] > em.text-green.font-medium",
+                "textOffset": 40
+              },
+              "version": 1
+            },
+            "endOffset": 42,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/p[2]/text()[2]",
+            "startOffset": 36,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/p[1]/em[1]/text()[2]",
+            "text": "FLUX 3 is our new multimodal foundation model."
+          },
+          "text": "FLUX 3 is our new multimodal foundation model.",
+          "url": "https://bfl.ai/blog/flux-3"
+        }
+      ],
+      "note": {
+        "generatedAt": 1785298270438,
+        "model": "chatgpt-web",
+        "note": "Black Forest Labs 推出全新多模態基底模型 FLUX 3，旨在作為真實世界視覺智能的核心。傳統模型多半將圖像、影片與音訊分開處理，而 FLUX 3 基於 Self-Flow 架構，將多種模態整合於統一架構中同步訓練，透過跨模態的物理與因果約束（如聲音符合撞擊、運動符合質量），建立對真實世界的通用認知。\n\n在功能上，FLUX 3 Video 單次可生成最長 20 秒且具原生配音的高品質影片，並支援文字／圖像／影片轉影片、關鍵影格控制、Agent 化多鏡頭串聯及多語言對話等；此外，模型在複雜 Prompt 解析與文字渲染上也較前代 FLUX 大幅進步。\n\n除了內容創作，FLUX 3 的世界理解能力更延伸至動作預測領域。官方與 mimic robotics 合作開發 FLUX-mimic 影片動作模型，成功將基底模型應用於機器人精細操作，並已在 Audi 生產線進行實測。未來，Black Forest Labs 將透過 API、私有權重與開放權重（FLUX 3 Dev）陸續釋出相關能力，朝向結合感知、動作與語言預測的下一代全方位模型邁進。",
+        "provider": "chatgpt",
+        "url": "https://bfl.ai/blog/flux-3"
+      },
+      "mindmap": null
+    },
+    {
+      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "title": "NVIDIA Open Models Advance Frontier for Enterprises and Industries | NVIDIA Newsroom",
+      "tags": [
+        "開源模型",
+        "AI 代理人",
+        "多模態模型",
+        "成本控制",
+        "模型評測",
+        "具身智能",
+        "大型語言模型"
+      ],
+      "entries": [
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1796269412961,
+          "id": "hk-ai-preview-1796269412960-84848",
+          "kind": "passage",
+          "note": "AI：部分模型與功能仍處於開發階段。\n=> 官方公布的功能與時程不代表已正式交付。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796269412960,
+              "end": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article-bottom.mobile:nth-of-type(2) > div.container",
+                "textOffset": 2776
+              },
+              "quote": {
+                "exact": "Many of the products and features described herein remain in various stages and will be offered on a when-and-if-available basis.",
+                "prefix": "king statements to reflect future events or circumstances.\n\n",
+                "suffix": " The statements above are not intended to be, and should not"
+              },
+              "start": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article-bottom.mobile:nth-of-type(2) > div.container",
+                "textOffset": 2647
+              },
+              "version": 1
+            },
+            "endOffset": 129,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/p[3]/text()[1]",
+            "startOffset": 2,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/text()[3]",
+            "text": "Many of the products and features described herein remain in various stages and will be offered on a when-and-if-available basis."
+          },
+          "text": "Many of the products and features described herein remain in various stages and will be offered on a when-and-if-available basis.",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1796269412961,
+          "id": "hk-ai-preview-1796269412961-16142",
+          "kind": "passage",
+          "note": "AI：透過學習式路由選擇或組合導航專家。\n=> 不同場景可使用專門能力，同時共享環境知識。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796872154870,
+              "end": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 11182
+              },
+              "quote": {
+                "exact": "A new mixture-of-experts training recipe with a learned router extends Alpamayo 2 Edge for use cases such as off-road driving and parking. Developers can train specialized navigation experts and use the router to select or combine the specialists for the right task, sharing what the model learns about its surroundings and how to move across domains.",
+                "prefix": "e, mining and construction by using post-training recipes.\n\n",
+                "suffix": "\n\nCaterpillar is leveraging Alpamayo 2 Edge with its deep kn"
+              },
+              "start": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 10831
+              },
+              "version": 1
+            },
+            "endOffset": 311,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/p[31]/text()[2]",
+            "startOffset": 2,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/text()[32]",
+            "text": "A new mixture-of-experts training recipe with a learned router extends Alpamayo 2 Edge for use cases such as off-road driving and parking. Developers can train specialized navigation experts and use the router to select or combine the specialists for the right task, sharing what the model learns about its surroundings and how to move across domains."
+          },
+          "text": "A new mixture-of-experts training recipe with a learned router extends Alpamayo 2 Edge for use cases such as off-road driving and parking. Developers can train specialized navigation experts and use the router to select or combine the specialists for the right task, sharing what the model learns about its surroundings and how to move across domains.",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1796269412961,
+          "id": "hk-ai-preview-1796269412961-75048",
+          "kind": "passage",
+          "note": "AI：2B 模型整合環境感知、指令理解及導航推理。\n=> 自主移動能力可延伸至不同工業設備。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796872154871,
+              "end": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 10703
+              },
+              "quote": {
+                "exact": "The new 2-billion-parameter robotics model lets robots perceive their surroundings, understand instructions and reason about what to do next so they can navigate indoor and outdoor environments.",
+                "prefix": "obile robots and quadrupeds across industries and domains.\n\n",
+                "suffix": " Developers can customize the model for use in logistics, ag"
+              },
+              "start": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 10509
+              },
+              "version": 1
+            },
+            "endOffset": 152,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/p[30]/text()[2]",
+            "startOffset": 2,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/text()[31]",
+            "text": "The new 2-billion-parameter robotics model lets robots perceive their surroundings, understand instructions and reason about what to do next so they can navigate indoor and outdoor environments."
+          },
+          "text": "The new 2-billion-parameter robotics model lets robots perceive their surroundings, understand instructions and reason about what to do next so they can navigate indoor and outdoor environments.",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1796269412962,
+          "id": "hk-ai-preview-1796269412962-19788",
+          "kind": "passage",
+          "note": "AI：推理 Agent 能拆解任務、監控進度及處理失敗。\n=> 官方組裝實驗支持推理與實體操作結合的價值。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796269412961,
+              "end": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 10071
+              },
+              "quote": {
+                "exact": "GR00T 2 also connects robotic manipulation with AI reasoning. A reasoning agent can break a task into steps, direct the robot through an application programming interface, check its progress and call on recovery skills when an object drops or work stalls. In evaluations, this approach enabled a robot to successfully assemble each of three different toys in at least 97% of trials, up from 71-84% without the reasoning agent.",
+                "prefix": "ve its success rate with just a handful of demonstrations.\n\n",
+                "suffix": "\n\nNexuni is testing GR00T 2 for robotic laundry handling, Fo"
+              },
+              "start": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 9645
+              },
+              "version": 1
+            },
+            "endOffset": 426,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/p[27]/text()[1]",
+            "startOffset": 2,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/text()[28]",
+            "text": "GR00T 2 also connects robotic manipulation with AI reasoning. A reasoning agent can break a task into steps, direct the robot through an application programming interface, check its progress and call on recovery skills when an object drops or work stalls. In evaluations, this approach enabled a robot to successfully assemble each of three different toys in at least 97% of trials, up from 71-84% without the reasoning agent."
+          },
+          "text": "GR00T 2 also connects robotic manipulation with AI reasoning. A reasoning agent can break a task into steps, direct the robot through an application programming interface, check its progress and call on recovery skills when an object drops or work stalls. In evaluations, this approach enabled a robot to successfully assemble each of three different toys in at least 97% of trials, up from 71-84% without the reasoning agent.",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1796269412962,
+          "id": "hk-ai-preview-1796269412962-70575",
+          "kind": "passage",
+          "note": "AI：從人類示範學習技能，再轉移至機器人。\n=> 減少每種機器人重新收集操作資料的需求。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796269412962,
+              "end": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 9643
+              },
+              "quote": {
+                "exact": "The model learns from human video and demonstrations collected with handheld devices, then transfers those skills to robots that have never practiced those tasks. This enables GR00T 2 to perform many tasks without task-specific demonstrations on the robot, then further improve its success rate with just a handful of demonstrations.",
+                "prefix": "lex, multistep manipulation tasks lasting several minutes.\n\n",
+                "suffix": "\n\nGR00T 2 also connects robotic manipulation with AI reasoni"
+              },
+              "start": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 9310
+              },
+              "version": 1
+            },
+            "endOffset": 333,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/p[26]/text()[1]",
+            "startOffset": 2,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/text()[27]",
+            "text": "The model learns from human video and demonstrations collected with handheld devices, then transfers those skills to robots that have never practiced those tasks. This enables GR00T 2 to perform many tasks without task-specific demonstrations on the robot, then further improve its success rate with just a handful of demonstrations."
+          },
+          "text": "The model learns from human video and demonstrations collected with handheld devices, then transfers those skills to robots that have never practiced those tasks. This enables GR00T 2 to perform many tasks without task-specific demonstrations on the robot, then further improve its success rate with just a handful of demonstrations.",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1796269412963,
+          "id": "hk-ai-preview-1796269412962-64850",
+          "kind": "passage",
+          "note": "AI：Kumo 將結構化商業資料轉化為預測能力。\n=> AI 的價值不只在文字生成，也包含商業決策。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796269412962,
+              "end": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 8858
+              },
+              "quote": {
+                "exact": "Companies can use the new Kumo updates to train custom models with their own data to identify suspicious transaction patterns and reduce fraud losses, provide personalized recommendations, predict credit risk, forecast demand and improve performance for core business applications — where even small improvements in accuracy can translate into significant cost reductions or more revenue.",
+                "prefix": "ir structured business data into proprietary intelligence.\n\n",
+                "suffix": "\n\nDoorDash, Expedia Group and PayPal are working with Kumo o"
+              },
+              "start": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 8470
+              },
+              "version": 1
+            },
+            "endOffset": 358,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/p[23]/text()[2]",
+            "startOffset": 2,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/text()[24]",
+            "text": "Companies can use the new Kumo updates to train custom models with their own data to identify suspicious transaction patterns and reduce fraud losses, provide personalized recommendations, predict credit risk, forecast demand and improve performance for core business applications — where even small improvements in accuracy can translate into significant cost reductions or more revenue."
+          },
+          "text": "Companies can use the new Kumo updates to train custom models with their own data to identify suspicious transaction patterns and reduce fraud losses, provide personalized recommendations, predict credit risk, forecast demand and improve performance for core business applications — where even small improvements in accuracy can translate into significant cost reductions or more revenue.",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1796269412963,
+          "id": "hk-ai-preview-1796269412963-84797",
+          "kind": "passage",
+          "note": "AI：生物模型擴大規模，以捕捉更細微的遺傳資訊。\n=> 領域模型可針對特定科學問題強化辨識能力。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796269412963,
+              "end": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 7815
+              },
+              "quote": {
+                "exact": "This 5x scale-up from the previous 1-billion-parameter release captures subtle genetic information that smaller models miss, unlocking new, otherwise hidden drivers of cancer.",
+                "prefix": "entists and physicians tools to advance precision medicine. ",
+                "suffix": "\n\nCodonFM 5B supports fundamental scientific research, diagn"
+              },
+              "start": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 7640
+              },
+              "version": 1
+            },
+            "endOffset": 390,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/p[20]/text()[1]",
+            "startOffset": 215,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/p[20]/text()[1]",
+            "text": "This 5x scale-up from the previous 1-billion-parameter release captures subtle genetic information that smaller models miss, unlocking new, otherwise hidden drivers of cancer."
+          },
+          "text": "This 5x scale-up from the previous 1-billion-parameter release captures subtle genetic information that smaller models miss, unlocking new, otherwise hidden drivers of cancer.",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1796269412963,
+          "id": "hk-ai-preview-1796269412963-44387",
+          "kind": "passage",
+          "note": "AI：小型決策模型負責分類、路由與任務升級。\n=> 將簡單決策與複雜推理分離，降低運行成本。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796269412963,
+              "end": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 6537
+              },
+              "quote": {
+                "exact": "Nemotron 3.5 Decision is a compact 8-billion-parameter model, which enables developers to build responsive, accurate applications and agents that keep operating costs in check when making judgments such as how to classify a document or ticket, which model or tool to select, or whether a proposed action meets defined criteria. It also evaluates when to escalate to a larger model or person for deeper reasoning on complex decisions.",
+                "prefix": "make fast, accurate choices from a defined set of options.\n\n",
+                "suffix": "\n\nDevelopers can post-train Nemotron 3.5 Decision on example"
+              },
+              "start": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 6104
+              },
+              "version": 1
+            },
+            "endOffset": 433,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/p[16]/text()[1]",
+            "startOffset": 2,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/text()[17]",
+            "text": "Nemotron 3.5 Decision is a compact 8-billion-parameter model, which enables developers to build responsive, accurate applications and agents that keep operating costs in check when making judgments such as how to classify a document or ticket, which model or tool to select, or whether a proposed action meets defined criteria. It also evaluates when to escalate to a larger model or person for deeper reasoning on complex decisions."
+          },
+          "text": "Nemotron 3.5 Decision is a compact 8-billion-parameter model, which enables developers to build responsive, accurate applications and agents that keep operating costs in check when making judgments such as how to classify a document or ticket, which model or tool to select, or whether a proposed action meets defined criteria. It also evaluates when to escalate to a larger model or person for deeper reasoning on complex decisions.",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1796269412963,
+          "id": "hk-ai-preview-1796269412963-70487",
+          "kind": "passage",
+          "note": "AI：合作夥伴回報後訓練能改善準確率及推理速度。\n=> 通用模型可透過企業資料強化領域能力。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796269412963,
+              "end": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 4859
+              },
+              "quote": {
+                "exact": "NVIDIA partners including CrowdStrike, Microsoft, Rockwell Automation and Salesforce have reported accuracy gains of up to 60% and up to 3x faster inference by post-training Nemotron models with their data.",
+                "prefix": "hroughput across coding, math and multilingual benchmarks.\n\n",
+                "suffix": "\n\nThe Nemotron 4 family is being developed with datasets, ag"
+              },
+              "start": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 4653
+              },
+              "version": 1
+            },
+            "endOffset": 206,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/p[10]/text()[1]",
+            "startOffset": 2,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/text()[11]",
+            "text": "NVIDIA partners including CrowdStrike, Microsoft, Rockwell Automation and Salesforce have reported accuracy gains of up to 60% and up to 3x faster inference by post-training Nemotron models with their data."
+          },
+          "text": "NVIDIA partners including CrowdStrike, Microsoft, Rockwell Automation and Salesforce have reported accuracy gains of up to 60% and up to 3x faster inference by post-training Nemotron models with their data.",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1796269412964,
+          "id": "hk-ai-preview-1796269412963-3396",
+          "kind": "passage",
+          "note": "AI：新架構改善長上下文運行效率與 GPU 吞吐量。\n=> 解決長時間 Agent 任務的推理資源消耗問題。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796269412963,
+              "end": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 4651
+              },
+              "quote": {
+                "exact": "The Nemotron 4 open model family features a new architecture that keeps agents running fast as context grows and serves more users per GPU. Nemotron 4 Super will be the first model to debut, followed by Ultra and Lightning models — each right-sized for optimal accuracy, performance and compute flexibility. Nemotron 4 Super achieves up to 5x higher throughput across coding, math and multilingual benchmarks.",
+                "prefix": "ata private and running on their preferred infrastructure.\n\n",
+                "suffix": "\n\nNVIDIA partners including CrowdStrike, Microsoft, Rockwell"
+              },
+              "start": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 4242
+              },
+              "version": 1
+            },
+            "endOffset": 409,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/p[9]/text()[1]",
+            "startOffset": 2,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/text()[10]",
+            "text": "The Nemotron 4 open model family features a new architecture that keeps agents running fast as context grows and serves more users per GPU. Nemotron 4 Super will be the first model to debut, followed by Ultra and Lightning models — each right-sized for optimal accuracy, performance and compute flexibility. Nemotron 4 Super achieves up to 5x higher throughput across coding, math and multilingual benchmarks."
+          },
+          "text": "The Nemotron 4 open model family features a new architecture that keeps agents running fast as context grows and serves more users per GPU. Nemotron 4 Super will be the first model to debut, followed by Ultra and Lightning models — each right-sized for optimal accuracy, performance and compute flexibility. Nemotron 4 Super achieves up to 5x higher throughput across coding, math and multilingual benchmarks.",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1796269412964,
+          "id": "hk-ai-preview-1796269412964-64992",
+          "kind": "term",
+          "note": "AI：補充：模型完成預訓練後，進一步調整其能力與行為。\n例子：使用企業客服資料微調模型，使其熟悉業務流程。\n在本文：合作夥伴回報此方法能改善準確率與推理速度。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796269412964,
+              "end": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 3194
+              },
+              "quote": {
+                "exact": "post-training",
+                "prefix": " the industry. Enterprises can apply mitigations, including ",
+                "suffix": " where appropriate, and reevaluate resulting model behavior."
+              },
+              "start": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 3181
+              },
+              "version": 1
+            },
+            "endOffset": 102,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/p[6]/text()[2]",
+            "startOffset": 89,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/p[6]/text()[2]",
+            "text": "post-training"
+          },
+          "text": "post-training",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1796269412964,
+          "id": "hk-ai-preview-1796269412964-56939",
+          "kind": "passage",
+          "note": "AI：建立涵蓋多種企業安全風險的評估框架。\n=> 模型導入除了效能，也需要管理安全風險。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796269412964,
+              "end": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 2860
+              },
+              "quote": {
+                "exact": "NVIDIA also introduced the Model Risk Bench to help U.S. industries and organizations evaluate and address select model safety and inform risk-mitigation decisions, covering areas such as cybersecurity, data protection, content, human-AI interaction and bias.",
+                "prefix": "upport privacy and security for their most sensitive data.\n\n",
+                "suffix": "\n\nThe Model Risk Bench draws on contributions from Microsoft"
+              },
+              "start": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 2601
+              },
+              "version": 1
+            },
+            "endOffset": 216,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/p[5]/text()[2]",
+            "startOffset": 2,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/text()[6]",
+            "text": "NVIDIA also introduced the Model Risk Bench to help U.S. industries and organizations evaluate and address select model safety and inform risk-mitigation decisions, covering areas such as cybersecurity, data protection, content, human-AI interaction and bias."
+          },
+          "text": "NVIDIA also introduced the Model Risk Bench to help U.S. industries and organizations evaluate and address select model safety and inform risk-mitigation decisions, covering areas such as cybersecurity, data protection, content, human-AI interaction and bias.",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1796269412964,
+          "id": "hk-ai-preview-1796269412964-76191",
+          "kind": "passage",
+          "note": "AI：本地部署有助於保護企業敏感資料。\n=> 開放模型讓企業保有資料與部署環境的控制權。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796269412964,
+              "end": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 2599
+              },
+              "quote": {
+                "exact": "Running these models locally, enterprises and industries can support privacy and security for their most sensitive data.",
+                "prefix": "g and logistics, and NVIDIA CodonFM 5B for digital biology. ",
+                "suffix": "\n\nNVIDIA also introduced the Model Risk Bench to help U.S. i"
+              },
+              "start": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 2479
+              },
+              "version": 1
+            },
+            "endOffset": 510,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/p[4]/text()[1]",
+            "startOffset": 390,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/p[4]/text()[1]",
+            "text": "Running these models locally, enterprises and industries can support privacy and security for their most sensitive data."
+          },
+          "text": "Running these models locally, enterprises and industries can support privacy and security for their most sensitive data.",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1796269412964,
+          "id": "hk-ai-preview-1796269412964-67276",
+          "kind": "term",
+          "note": "AI：補充：結合環境理解與實體操作能力的模型。\n例子：機器人辨識桌面物體並執行抓取操作。\n在本文：GR00T 2 透過玩具組裝實驗展示操作能力。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796269412964,
+              "end": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 1108
+              },
+              "quote": {
+                "exact": "world action model",
+                "prefix": "ndation services.\n\tFor robotics, GR00T 2 — an open frontier ",
+                "suffix": " built on NVIDIA Cosmos — helps robots learn dexterous skill"
+              },
+              "start": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 1090
+              },
+              "version": 1
+            },
+            "endOffset": 59,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/ul[1]/li[6]/text()[1]",
+            "startOffset": 41,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/ul[1]/li[6]/text()[1]",
+            "text": "world action model"
+          },
+          "text": "world action model",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1796269412964,
+          "id": "hk-ai-preview-1796269412964-85608",
+          "kind": "term",
+          "note": "AI：從預先定義的選項中做出判斷的模型。\n例子：判斷使用者問題應交由哪個工具處理。\n在本文：用於降低 Agent 決策成本，未公布詳細評測。",
+          "range": {
+            "anchors": {
+              "createdAt": 1796269412964,
+              "end": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 420
+              },
+              "quote": {
+                "exact": "decision model",
+                "prefix": ".\n\tNVIDIA Nemotron 3.5 Decision, a new open, post-trainable ",
+                "suffix": ", makes fast, accurate choices to speed up agents while lowe"
+              },
+              "start": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 406
+              },
+              "version": 1
+            },
+            "endOffset": 71,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/ul[1]/li[2]/text()[1]",
+            "startOffset": 57,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/ul[1]/li[2]/text()[1]",
+            "text": "decision model"
+          },
+          "text": "decision model",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1796269474683,
+          "id": "hk-1796269474682-31405",
+          "note": "五倍快",
+          "range": {
+            "anchors": {
+              "createdAt": 1796269474682,
+              "end": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 131
+              },
+              "quote": {
+                "exact": "NVIDIA Nemotron 4 Super delivers the highest efficiency in its class to generate tokens 5x faster",
+                "prefix": "        \n        \n        \n         News Summary:  新聞摘要：\n\n\n\t",
+                "suffix": " with frontier accuracy for agentic tasks, including coding "
+              },
+              "start": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 34
+              },
+              "version": 1
+            },
+            "endOffset": 97,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/ul[1]/li[1]/text()[1]",
+            "startOffset": 0,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/ul[1]/li[1]/text()[1]",
+            "text": "NVIDIA Nemotron 4 Super delivers the highest efficiency in its class to generate tokens 5x faster"
+          },
+          "text": "NVIDIA Nemotron 4 Super delivers the highest efficiency in its class to generate tokens 5x faster",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1796269496653,
+          "id": "hk-1796269496652-62774",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1796269496651,
+              "end": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 992
+              },
+              "quote": {
+                "exact": "For healthcare, the NVIDIA CodonFM 5B",
+                "prefix": "isk.新的模型風險基準測試，匯集了微軟和更廣泛的生態系統合作夥伴的貢獻，為企業提供了一個評估和應對模型風險的框架。\n\t",
+                "suffix": " open model, available through NVIDIA BioNeMo, unlocks new t"
+              },
+              "start": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 955
+              },
+              "version": 1
+            },
+            "endOffset": 37,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/ul[1]/li[4]/text()[1]",
+            "startOffset": 0,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/ul[1]/li[4]/text()[1]",
+            "text": "For healthcare, the NVIDIA CodonFM 5B"
+          },
+          "text": "For healthcare, the NVIDIA CodonFM 5B",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1796269503175,
+          "id": "hk-1796269503173-98413",
+          "note": "給機器人用",
+          "range": {
+            "anchors": {
+              "createdAt": 1796269503173,
+              "end": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 1535
+              },
+              "quote": {
+                "exact": "For robotics, GR00T 2",
+                "prefix": "xpedia Group 和 PayPal 等行業領導者在各種應用情境下進行模型訓練，從加強詐欺偵測到加速推薦服務。\n\t",
+                "suffix": " — an open frontier world action model built on NVIDIA Cosmo"
+              },
+              "start": {
+                "css": "div.main_wrap.white_wrap > div.container > div.main.row > div.main-content.col-lg-8 > div.article > div.article-body:nth-of-type(3)",
+                "textOffset": 1514
+              },
+              "version": 1
+            },
+            "endOffset": 21,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/ul[1]/li[6]/text()[1]",
+            "startOffset": 0,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/ul[1]/li[6]/text()[1]",
+            "text": "For robotics, GR00T 2"
+          },
+          "text": "For robotics, GR00T 2",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+        }
+      ],
+      "note": {
+        "context": "核心觀點：NVIDIA 正透過通用模型、專業決策模型與產業專用模型，建立兼顧推理效率、領域能力及企業安全的開放模型生態系。\n\n1. 通用模型：提升 Agent 運行效率\nNemotron 4 採用新架構，目標是在 Context 持續增長時維持推理速度，並提高單張 GPU 的服務容量。\n官方公布 Nemotron 4 Super 在程式、數學及多語言基準測試中，吞吐量最高提升至 5 倍。\n企業也能利用自己的資料進行 Post-training，強化特定領域能力。\n\n2. 決策模型：降低 Agent 的推理成本\nNemotron 3.5 Decision 是一個 8B 參數的決策模型，專門從預先定義的選項中做出選擇。\n適合文件分類、工具選擇、模型路由及操作審核。\n遇到複雜問題時，可以判斷是否交由大型模型或人工處理。\n\n3. 模型風險：建立企業安全評估機制\nModel Risk Bench 提供資安、資料保護、內容安全、人機互動及偏見等評估方向。\n企業可以透過評估、Post-training 修正及重新評估，改善模型行為。\n\n4. 產業專用模型：將 AI 延伸至不同領域\n- CodonFM 5B：分析遺傳資訊，支援精準醫療與藥物設計。\n- Kumo：利用結構化商業資料進行詐欺偵測、推薦及需求預測。\n- GR00T 2：從人類示範學習機器人操作技能，結合推理完成多步驟任務。\n- Alpamayo 2 Edge：支援工業車輛及機器人的自主導航，透過專家路由適應不同環境。\n\n延伸解讀：\n企業 AI 系統不一定需要單一大型模型處理所有任務。\n可以由決策模型負責路由，再由通用模型或領域模型處理不同問題。\n本文為 NVIDIA 官方新聞稿，效能數據主要來自官方測試及合作夥伴回報，尚缺乏完整的獨立比較。",
+        "formatVersion": 2,
+        "generatedAt": 1796269412981,
+        "guideHighlights": [
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "本地部署有助於保護企業敏感資料。\n=> 開放模型讓企業保有資料與部署環境的控制權。",
+            "source": "",
+            "text": "Running these models locally, enterprises and industries can support privacy and security for their most sensitive data.",
+            "unavailable": false
+          },
+          {
+            "color": "#fff5b8",
+            "extra": "",
+            "kind": "passage",
+            "reason": "新架構改善長上下文運行效率與 GPU 吞吐量。\n=> 解決長時間 Agent 任務的推理資源消耗問題。",
+            "source": "",
+            "text": "The Nemotron 4 open model family features a new architecture that keeps agents running fast as context grows and serves more users per GPU. Nemotron 4 Super will be the first model to debut, followed by Ultra and Lightning models — each right-sized for optimal accuracy, performance and compute flexibility. Nemotron 4 Super achieves up to 5x higher throughput across coding, math and multilingual benchmarks.",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "合作夥伴回報後訓練能改善準確率及推理速度。\n=> 通用模型可透過企業資料強化領域能力。",
+            "source": "",
+            "text": "NVIDIA partners including CrowdStrike, Microsoft, Rockwell Automation and Salesforce have reported accuracy gains of up to 60% and up to 3x faster inference by post-training Nemotron models with their data.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "小型決策模型負責分類、路由與任務升級。\n=> 將簡單決策與複雜推理分離，降低運行成本。",
+            "source": "",
+            "text": "Nemotron 3.5 Decision is a compact 8-billion-parameter model, which enables developers to build responsive, accurate applications and agents that keep operating costs in check when making judgments such as how to classify a document or ticket, which model or tool to select, or whether a proposed action meets defined criteria. It also evaluates when to escalate to a larger model or person for deeper reasoning on complex decisions.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "建立涵蓋多種企業安全風險的評估框架。\n=> 模型導入除了效能，也需要管理安全風險。",
+            "source": "",
+            "text": "NVIDIA also introduced the Model Risk Bench to help U.S. industries and organizations evaluate and address select model safety and inform risk-mitigation decisions, covering areas such as cybersecurity, data protection, content, human-AI interaction and bias.",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "生物模型擴大規模，以捕捉更細微的遺傳資訊。\n=> 領域模型可針對特定科學問題強化辨識能力。",
+            "source": "",
+            "text": "This 5x scale-up from the previous 1-billion-parameter release captures subtle genetic information that smaller models miss, unlocking new, otherwise hidden drivers of cancer.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "Kumo 將結構化商業資料轉化為預測能力。\n=> AI 的價值不只在文字生成，也包含商業決策。",
+            "source": "",
+            "text": "Companies can use the new Kumo updates to train custom models with their own data to identify suspicious transaction patterns and reduce fraud losses, provide personalized recommendations, predict credit risk, forecast demand and improve performance for core business applications — where even small improvements in accuracy can translate into significant cost reductions or more revenue.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "從人類示範學習技能，再轉移至機器人。\n=> 減少每種機器人重新收集操作資料的需求。",
+            "source": "",
+            "text": "The model learns from human video and demonstrations collected with handheld devices, then transfers those skills to robots that have never practiced those tasks. This enables GR00T 2 to perform many tasks without task-specific demonstrations on the robot, then further improve its success rate with just a handful of demonstrations.",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "推理 Agent 能拆解任務、監控進度及處理失敗。\n=> 官方組裝實驗支持推理與實體操作結合的價值。",
+            "source": "",
+            "text": "GR00T 2 also connects robotic manipulation with AI reasoning. A reasoning agent can break a task into steps, direct the robot through an application programming interface, check its progress and call on recovery skills when an object drops or work stalls. In evaluations, this approach enabled a robot to successfully assemble each of three different toys in at least 97% of trials, up from 71-84% without the reasoning agent.",
+            "unavailable": false
+          },
+          {
+            "color": "#fff5b8",
+            "extra": "",
+            "kind": "passage",
+            "reason": "2B 模型整合環境感知、指令理解及導航推理。\n=> 自主移動能力可延伸至不同工業設備。",
+            "source": "",
+            "text": "The new 2-billion-parameter robotics model lets robots perceive their surroundings, understand instructions and reason about what to do next so they can navigate indoor and outdoor environments.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "透過學習式路由選擇或組合導航專家。\n=> 不同場景可使用專門能力，同時共享環境知識。",
+            "source": "",
+            "text": "A new mixture-of-experts training recipe with a learned router extends Alpamayo 2 Edge for use cases such as off-road driving and parking. Developers can train specialized navigation experts and use the router to select or combine the specialists for the right task, sharing what the model learns about its surroundings and how to move across domains.",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "部分模型與功能仍處於開發階段。\n=> 官方公布的功能與時程不代表已正式交付。",
+            "source": "",
+            "text": "Many of the products and features described herein remain in various stages and will be offered on a when-and-if-available basis.",
+            "unavailable": false
+          }
+        ],
+        "guideTerms": [
+          {
+            "color": "#dfeefc",
+            "explanation": "補充：模型完成預訓練後，進一步調整其能力與行為。\n例子：使用企業客服資料微調模型，使其熟悉業務流程。\n在本文：合作夥伴回報此方法能改善準確率與推理速度。",
+            "kind": "term",
+            "reason": "補充：模型完成預訓練後，進一步調整其能力與行為。\n例子：使用企業客服資料微調模型，使其熟悉業務流程。\n在本文：合作夥伴回報此方法能改善準確率與推理速度。",
+            "text": "post-training",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "covered": true,
+            "explanation": "補充：系統在單位時間內能完成的處理量。\n例子：每秒生成的 Token 數量。\n在本文：用於衡量 Nemotron 4 Super 的推理效率。",
+            "kind": "term",
+            "reason": "補充：系統在單位時間內能完成的處理量。\n例子：每秒生成的 Token 數量。\n在本文：用於衡量 Nemotron 4 Super 的推理效率。",
+            "text": "throughput",
+            "unavailable": true
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "從預先定義的選項中做出判斷的模型。\n例子：判斷使用者問題應交由哪個工具處理。\n在本文：用於降低 Agent 決策成本，未公布詳細評測。",
+            "kind": "term",
+            "reason": "從預先定義的選項中做出判斷的模型。\n例子：判斷使用者問題應交由哪個工具處理。\n在本文：用於降低 Agent 決策成本，未公布詳細評測。",
+            "text": "decision model",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "補充：結合環境理解與實體操作能力的模型。\n例子：機器人辨識桌面物體並執行抓取操作。\n在本文：GR00T 2 透過玩具組裝實驗展示操作能力。",
+            "kind": "term",
+            "reason": "補充：結合環境理解與實體操作能力的模型。\n例子：機器人辨識桌面物體並執行抓取操作。\n在本文：GR00T 2 透過玩具組裝實驗展示操作能力。",
+            "text": "world action model",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "covered": true,
+            "explanation": "補充：透過路由機制選擇適合任務的專家模型或模組。\n例子：根據環境選擇越野導航或停車專家。\n在本文：用於擴展自主導航能力，未公布量化比較結果。",
+            "kind": "term",
+            "reason": "補充：透過路由機制選擇適合任務的專家模型或模組。\n例子：根據環境選擇越野導航或停車專家。\n在本文：用於擴展自主導航能力，未公布量化比較結果。",
+            "text": "mixture-of-experts",
+            "unavailable": true
+          }
+        ],
+        "model": "chatgpt-web",
+        "provider": "chatgpt",
+        "unlocatedHighlights": [],
+        "unlocatedTerms": [
+          {
+            "explanation": "補充：透過路由機制選擇適合任務的專家模型或模組。\n例子：根據環境選擇越野導航或停車專家。\n在本文：用於擴展自主導航能力，未公布量化比較結果。",
+            "text": "mixture-of-experts",
+            "unavailable": true
+          },
+          {
+            "explanation": "補充：系統在單位時間內能完成的處理量。\n例子：每秒生成的 Token 數量。\n在本文：用於衡量 Nemotron 4 Super 的推理效率。",
+            "text": "throughput",
+            "unavailable": true
+          }
+        ],
+        "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+      },
+      "mindmap": {
+        "generatedAt": 1796269413013,
+        "outline": "# NVIDIA 開放模型生態系\n- 企業通用模型\n  - Nemotron 4\n    - 模型架構\n      - 長上下文效率\n      - GPU 服務容量\n    - 模型系列\n      - Super\n      - Ultra\n      - Lightning\n    - 後訓練\n      - 企業專有資料\n      - 領域知識\n      - 合作夥伴\n- Agent 決策模型\n  - Nemotron 3.5 Decision\n    - 8B 參數\n    - 決策任務\n      - 文件分類\n      - 工具選擇\n      - 模型路由\n      - 操作審核\n    - 複雜任務升級\n      - 大型模型\n      - 人工處理\n- 企業模型安全\n  - Model Risk Bench\n    - 風險評估\n      - 資訊安全\n      - 資料保護\n      - 內容安全\n      - 人機互動\n      - 偏見\n    - 風險緩解\n      - 後訓練\n      - 重新評估\n- 產業專用模型\n  - CodonFM 5B\n    - 遺傳資訊\n      - 隱性突變辨識\n      - 癌症研究\n    - 精準醫療\n      - 抗體設計\n      - 疫苗開發\n  - Kumo\n    - 結構化資料預測\n      - 詐欺偵測\n      - 個人化推薦\n      - 信用風險\n      - 需求預測\n  - GR00T 2\n    - 機器人技能學習\n      - 人類示範\n      - 跨機體技能轉移\n    - 推理 Agent\n      - 任務拆解\n      - 操作監控\n      - 失敗恢復\n  - Alpamayo 2 Edge\n    - 自主導航\n      - 環境感知\n      - 指令理解\n      - 行動推理\n    - 專家混合架構\n      - 專家訓練\n      - 學習式路由\n- 官方發布時程\n  - 已發布\n    - CodonFM 5B\n    - Alpamayo 2 Edge\n  - 2026 年 12 月\n    - Kumo Transaction\n    - Alpamayo 機器人版本\n    - Nemotron 3.5 Decision\n  - 即將開放早期存取\n    - GR00T 2\n  - 預計 2027 年初\n    - Nemotron 4 Super\n  - 發布限制\n    - 開發進度\n    - 時程可能變動",
+        "title": "NVIDIA 開放模型生態系"
+      }
+    },
+    {
       "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
       "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2 \\ Anthropic",
       "tags": [
@@ -718,444 +1942,6 @@
         "outline": "# Claude Fable 5.2 與 Mythos 5.2\n- 推出背景與定位\n  - 挑戰高難度技術任務\n  - 同底層模型\n    - Fable 加強安全防護\n    - Mythos 採資格審核\n  - 模型選用建議\n- 效能與成本\n  - Benchmark 比較\n    - 程式與搜尋\n    - 資安與知識工作\n    - 視覺與機器人\n  - 推理強度與成本\n  - 標準及快速模式\n- 程式工程\n  - Python 遷移 Rust\n  - 多 Agent 作業系統\n  - 企業測試回饋\n- 資安能力\n  - 漏洞發現與修復\n  - CVE Rediscovery\n  - Claude Security\n- 科學與工程\n  - 黑洞理論問題\n  - 蛋白質結構預測\n    - 利用蛋白殼對稱性\n  - 數學證明形式化\n    - 千名 Agent 協作\n  - 電子設備設計\n  - 機器人控制\n  - 研究與分析\n- 安全與對齊\n  - 行為審查\n    - 誤導與虛構資訊\n    - Sandbox 逃逸\n    - 評估情境辨識\n  - 資安與生物防護\n  - AI 研發能力限制\n  - 反蒸餾\n  - 企業資料隱私\n- 上線與使用\n  - Fable 全平台開放\n  - Mythos 資格審核\n  - API 與 Fast mode",
         "title": "Claude Fable 5.2 與 Mythos 5.2"
       }
-    },
-    {
-      "url": "https://bfl.ai/blog/flux-3",
-      "title": "FLUX 3 - Real World Models: Towards Multimodal Flow Models as the Backbone of Visual Intelligence. | Black Forest Labs",
-      "tags": [
-        "多模態模型",
-        "具身智能",
-        "影片生成",
-        "AI 機器人",
-        "Black Forest Labs",
-        "FLUX 3"
-      ],
-      "entries": [
-        {
-          "color": "#fff5b8",
-          "createdAt": 1785298270432,
-          "id": "hk-ai-preview-1785298270432-91325",
-          "note": "AI：官方將透過 API 與私有權重存取方式，陸續提供 FLUX 3 Video 的影音生成與編輯功能。",
-          "range": {
-            "anchors": {
-              "createdAt": 1785298270431,
-              "end": {
-                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\]:nth-of-type(2) > li.pl-1\\.5 > span.block.text-\\[1\\.125rem\\]",
-                "textOffset": 95
-              },
-              "quote": {
-                "exact": "Video and audio generation and editing through APIs and private weight access. (“FLUX 3 Video”)",
-                "prefix": " flow matching model. These capabilities and models include:",
-                "suffix": "Action prediction through selected research and commercial p"
-              },
-              "start": {
-                "css": "body.__variable_3d9088.__variable_46fe82 > main > article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > p.mx-auto.max-w-\\[720px\\]:nth-of-type(20)",
-                "textOffset": 320
-              },
-              "version": 1
-            },
-            "endOffset": 10,
-            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[2]/li[1]/span[1]/text()[3]",
-            "startOffset": 320,
-            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/p[20]/text()[1]",
-            "text": "Video and audio generation and editing through APIs and private weight access. (“FLUX 3 Video”)"
-          },
-          "text": "Video and audio generation and editing through APIs and private weight access. (“FLUX 3 Video”)",
-          "url": "https://bfl.ai/blog/flux-3"
-        },
-        {
-          "color": "#dff2e0",
-          "createdAt": 1785298270432,
-          "id": "hk-ai-preview-1785298270432-34684",
-          "note": "AI：相較於舊版 FLUX，FLUX 3 在處理複雜 Prompt 指令與渲染高精準度多語言文字上有顯著提升。",
-          "range": {
-            "anchors": {
-              "createdAt": 1785298270432,
-              "end": {
-                "css": "body.__variable_3d9088.__variable_46fe82 > main > article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > p.mx-auto.max-w-\\[720px\\]:nth-of-type(16)",
-                "textOffset": 319
-              },
-              "quote": {
-                "exact": "In preliminary evaluations conducted during midtraining, FLUX 3 already shows a significant improvement over earlier versions of FLUX: its ability to handle complex prompts and text generation has improved significantly.",
-                "prefix": "n a wide variety of styles, aspect ratios, and resolutions. ",
-                "suffix": " The model produces a wide range of output styles (see the f"
-              },
-              "start": {
-                "css": "body.__variable_3d9088.__variable_46fe82 > main > article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > p.mx-auto.max-w-\\[720px\\]:nth-of-type(16)",
-                "textOffset": 99
-              },
-              "version": 1
-            },
-            "endOffset": 87,
-            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/p[16]/text()[4]",
-            "startOffset": 95,
-            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/p[16]/text()[2]",
-            "text": "In preliminary evaluations conducted during midtraining, FLUX 3 already shows a significant improvement over earlier versions of FLUX: its ability to handle complex prompts and text generation has improved significantly."
-          },
-          "text": "In preliminary evaluations conducted during midtraining, FLUX 3 already shows a significant improvement over earlier versions of FLUX: its ability to handle complex prompts and text generation has improved significantly.",
-          "url": "https://bfl.ai/blog/flux-3"
-        },
-        {
-          "color": "#ffe6cc",
-          "createdAt": 1785298270432,
-          "id": "hk-ai-preview-1785298270432-59586",
-          "note": "AI：早期測試評估僅採用 720p 解析度與 10 秒長度的影音片段進行分析。",
-          "range": {
-            "anchors": {
-              "createdAt": 1785298270432,
-              "end": {
-                "css": "body.__variable_3d9088.__variable_46fe82 > main > article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > p.mx-auto.max-w-\\[720px\\]:nth-of-type(11)",
-                "textOffset": 98
-              },
-              "quote": {
-                "exact": "For the preliminary analysis below, we generated 10-second text-to-video clips in 720p with audio.",
-                "prefix": "inematics.Strong typography generation and animated designs.",
-                "suffix": "Evaluations are early and we expect further improvementsAs t"
-              },
-              "start": {
-                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(10) > span.block.text-\\[1\\.125rem\\]",
-                "textOffset": 50
-              },
-              "version": 1
-            },
-            "endOffset": 98,
-            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/p[11]/text()[1]",
-            "startOffset": 50,
-            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[10]/span[1]/text()[1]",
-            "text": "For the preliminary analysis below, we generated 10-second text-to-video clips in 720p with audio."
-          },
-          "text": "For the preliminary analysis below, we generated 10-second text-to-video clips in 720p with audio.",
-          "url": "https://bfl.ai/blog/flux-3"
-        },
-        {
-          "color": "#dff2e0",
-          "createdAt": 1785298270433,
-          "id": "hk-ai-preview-1785298270433-96237",
-          "note": "AI：模型在文字字形生成與動態視覺設計上展現出優異的精準度與表現力。",
-          "range": {
-            "anchors": {
-              "createdAt": 1785298270432,
-              "end": {
-                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(10) > span.block.text-\\[1\\.125rem\\]",
-                "textOffset": 50
-              },
-              "quote": {
-                "exact": "Strong typography generation and animated designs.",
-                "prefix": "s from candid camcorder footage to animation and cinematics.",
-                "suffix": "For the preliminary analysis below, we generated 10-second t"
-              },
-              "start": {
-                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(9) > span.block.text-\\[1\\.125rem\\]",
-                "textOffset": 127
-              },
-              "version": 1
-            },
-            "endOffset": 50,
-            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[10]/span[1]/text()[1]",
-            "startOffset": 99,
-            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[9]/span[1]/text()[3]",
-            "text": "Strong typography generation and animated designs."
-          },
-          "text": "Strong typography generation and animated designs.",
-          "url": "https://bfl.ai/blog/flux-3"
-        },
-        {
-          "color": "#dff2e0",
-          "createdAt": 1785298270433,
-          "id": "hk-ai-preview-1785298270433-59509",
-          "note": "AI：具有極高風格多樣性，能輕鬆涵蓋手持攝影機紀錄片、動畫到電影質感等不同風格。",
-          "range": {
-            "anchors": {
-              "createdAt": 1785298270433,
-              "end": {
-                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(9) > span.block.text-\\[1\\.125rem\\]",
-                "textOffset": 127
-              },
-              "quote": {
-                "exact": "High style diversity -- FLUX 3 Video easily handles ranges of styles from candid camcorder footage to animation and cinematics.",
-                "prefix": "ining of individual clips into longer, multi-shot sequences.",
-                "suffix": "Strong typography generation and animated designs.For the pr"
-              },
-              "start": {
-                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(8) > span.block.text-\\[1\\.125rem\\]",
-                "textOffset": 71
-              },
-              "version": 1
-            },
-            "endOffset": 99,
-            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[9]/span[1]/text()[3]",
-            "startOffset": 71,
-            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[8]/span[1]/text()[1]",
-            "text": "High style diversity -- FLUX 3 Video easily handles ranges of styles from candid camcorder footage to animation and cinematics."
-          },
-          "text": "High style diversity -- FLUX 3 Video easily handles ranges of styles from candid camcorder footage to animation and cinematics.",
-          "url": "https://bfl.ai/blog/flux-3"
-        },
-        {
-          "color": "#dff2e0",
-          "createdAt": 1785298270433,
-          "id": "hk-ai-preview-1785298270433-22601",
-          "note": "AI：支援極廣泛的視覺風格與畫面比例選擇，打破傳統電影輸出的限制。",
-          "range": {
-            "anchors": {
-              "createdAt": 1785298270433,
-              "end": {
-                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(7) > span.block.text-\\[1\\.125rem\\]",
-                "textOffset": 101
-              },
-              "quote": {
-                "exact": "A broad range of visual styles and aspect ratios, extending far beyond conventional cinematic output.",
-                "prefix": "d transitions between defined moments.Multilingual dialogue.",
-                "suffix": "Agentic chaining of individual clips into longer, multi-shot"
-              },
-              "start": {
-                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(6) > span.block.text-\\[1\\.125rem\\]",
-                "textOffset": 22
-              },
-              "version": 1
-            },
-            "endOffset": 94,
-            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[7]/span[1]/text()[3]",
-            "startOffset": 22,
-            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[6]/span[1]/text()[1]",
-            "text": "A broad range of visual styles and aspect ratios, extending far beyond conventional cinematic output."
-          },
-          "text": "A broad range of visual styles and aspect ratios, extending far beyond conventional cinematic output.",
-          "url": "https://bfl.ai/blog/flux-3"
-        },
-        {
-          "color": "#dfeefc",
-          "createdAt": 1785298270433,
-          "id": "hk-ai-preview-1785298270433-80337",
-          "note": "AI：可透過關鍵影格控制不同時間點之間的過渡畫面生成。",
-          "range": {
-            "anchors": {
-              "createdAt": 1785298270433,
-              "end": {
-                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(5) > span.block.text-\\[1\\.125rem\\]",
-                "textOffset": 80
-              },
-              "quote": {
-                "exact": "Keyframe-to-video generation for controlled transitions between defined moments.",
-                "prefix": "erative video-audio continuation from input video and audio.",
-                "suffix": "Multilingual dialogue.A broad range of visual styles and asp"
-              },
-              "start": {
-                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(4) > span.block.text-\\[1\\.125rem\\]",
-                "textOffset": 63
-              },
-              "version": 1
-            },
-            "endOffset": 80,
-            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[5]/span[1]/text()[1]",
-            "startOffset": 63,
-            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[4]/span[1]/text()[1]",
-            "text": "Keyframe-to-video generation for controlled transitions between defined moments."
-          },
-          "text": "Keyframe-to-video generation for controlled transitions between defined moments.",
-          "url": "https://bfl.ai/blog/flux-3"
-        },
-        {
-          "color": "#dfeefc",
-          "createdAt": 1785298270433,
-          "id": "hk-ai-preview-1785298270433-16616",
-          "note": "AI：具備根據輸入的影音片段進行生成式影音接續延伸的能力。",
-          "range": {
-            "anchors": {
-              "createdAt": 1785298270433,
-              "end": {
-                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(4) > span.block.text-\\[1\\.125rem\\]",
-                "textOffset": 63
-              },
-              "quote": {
-                "exact": "Generative video-audio continuation from input video and audio.",
-                "prefix": "r instance the same character - into a new scene or context.",
-                "suffix": "Keyframe-to-video generation for controlled transitions betw"
-              },
-              "start": {
-                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(3) > span.block.text-\\[1\\.125rem\\]",
-                "textOffset": 157
-              },
-              "version": 1
-            },
-            "endOffset": 63,
-            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[4]/span[1]/text()[1]",
-            "startOffset": 157,
-            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[3]/span[1]/text()[1]",
-            "text": "Generative video-audio continuation from input video and audio."
-          },
-          "text": "Generative video-audio continuation from input video and audio.",
-          "url": "https://bfl.ai/blog/flux-3"
-        },
-        {
-          "color": "#dfeefc",
-          "createdAt": 1785298270434,
-          "id": "hk-ai-preview-1785298270433-47468",
-          "note": "AI：支援片轉影片生成，能將參考影片中的關鍵角色或元素遷移至新場景。",
-          "range": {
-            "anchors": {
-              "createdAt": 1785298270433,
-              "end": {
-                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(3) > span.block.text-\\[1\\.125rem\\]",
-                "textOffset": 157
-              },
-              "quote": {
-                "exact": "Video-to-video generation from a reference clip, carrying central elements of a source video - for instance the same character - into a new scene or context.",
-                "prefix": "ng frame (“animation”) or using images as visual references.",
-                "suffix": "Generative video-audio continuation from input video and aud"
-              },
-              "start": {
-                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(2) > span.block.text-\\[1\\.125rem\\]",
-                "textOffset": 118
-              },
-              "version": 1
-            },
-            "endOffset": 157,
-            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[3]/span[1]/text()[1]",
-            "startOffset": 118,
-            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[2]/span[1]/text()[1]",
-            "text": "Video-to-video generation from a reference clip, carrying central elements of a source video - for instance the same character - into a new scene or context."
-          },
-          "text": "Video-to-video generation from a reference clip, carrying central elements of a source video - for instance the same character - into a new scene or context.",
-          "url": "https://bfl.ai/blog/flux-3"
-        },
-        {
-          "color": "#dfeefc",
-          "createdAt": 1785298270434,
-          "id": "hk-ai-preview-1785298270434-3709",
-          "note": "AI：提供圖轉影片生成功能，支援從起始單張影格延伸動畫或將圖像作為視覺參考。",
-          "range": {
-            "anchors": {
-              "createdAt": 1785298270434,
-              "end": {
-                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(2) > span.block.text-\\[1\\.125rem\\]",
-                "textOffset": 118
-              },
-              "quote": {
-                "exact": "Image-to-video generation, either continuing from a starting frame (“animation”) or using images as visual references.",
-                "prefix": "come with native audio generation):Text-to-video generation.",
-                "suffix": "Video-to-video generation from a reference clip, carrying ce"
-              },
-              "start": {
-                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5 > span.block.text-\\[1\\.125rem\\]",
-                "textOffset": 25
-              },
-              "version": 1
-            },
-            "endOffset": 118,
-            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[2]/span[1]/text()[1]",
-            "startOffset": 25,
-            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[1]/span[1]/text()[1]",
-            "text": "Image-to-video generation, either continuing from a starting frame (“animation”) or using images as visual references."
-          },
-          "text": "Image-to-video generation, either continuing from a starting frame (“animation”) or using images as visual references.",
-          "url": "https://bfl.ai/blog/flux-3"
-        },
-        {
-          "color": "#ece3fa",
-          "createdAt": 1785298270434,
-          "id": "hk-ai-preview-1785298270434-84133",
-          "note": "AI：FLUX 3 的最終開發目標是實現能跨越物理與數位環境進行感知、預測與行動的真實世界視覺智能。\n延伸：開發能理解物理規律並執行行動的模型，通常被視為邁向通用人工智慧（AGI）與具身智能關鍵的一步。\n來源：Embodied AI",
-          "range": {
-            "anchors": {
-              "createdAt": 1785298270434,
-              "end": {
-                "css": "body.__variable_3d9088.__variable_46fe82 > main > article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > p.mx-auto.max-w-\\[720px\\]:nth-of-type(5)",
-                "textOffset": 215
-              },
-              "quote": {
-                "exact": "FLUX 3 is our first model built entirely on that principle, and a checkpoint on our mission to develop real-world visual intelligence: models that perceive, predict, and act across physical and digital environments.",
-                "prefix": "arate and start being evidence about one underlying reality.",
-                "suffix": " Early results in content creation and physical AI suggest i"
-              },
-              "start": {
-                "css": "body.__variable_3d9088.__variable_46fe82 > main > article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > p.mx-auto.max-w-\\[720px\\]:nth-of-type(4)",
-                "textOffset": 332
-              },
-              "version": 1
-            },
-            "endOffset": 211,
-            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/p[5]/text()[2]",
-            "startOffset": 332,
-            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/p[4]/text()[1]",
-            "text": "FLUX 3 is our first model built entirely on that principle, and a checkpoint on our mission to develop real-world visual intelligence: models that perceive, predict, and act across physical and digital environments."
-          },
-          "text": "FLUX 3 is our first model built entirely on that principle, and a checkpoint on our mission to develop real-world visual intelligence: models that perceive, predict, and act across physical and digital environments.",
-          "url": "https://bfl.ai/blog/flux-3"
-        },
-        {
-          "color": "#ece3fa",
-          "createdAt": 1785298270434,
-          "id": "hk-ai-preview-1785298270434-34587",
-          "note": "AI：單一模態無法完整描述現實，多模態聯合學習才能補足視覺或聽覺各自遺失的資訊。\n延伸：多模態對齊與融合理論常用於解決感測器訊息缺失問題，是物理 AI 的重要核心基礎。\n來源：Multimodal Machine Learning: A Survey and Taxonomy",
-          "range": {
-            "anchors": {
-              "createdAt": 1785298270434,
-              "end": {
-                "css": "body.__variable_3d9088.__variable_46fe82 > main > article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > p.mx-auto.max-w-\\[720px\\]:nth-of-type(3)",
-                "textOffset": 188
-              },
-              "quote": {
-                "exact": "No single modality provides a complete description. Each is a projection of the same underlying reality, captured by different sensors, each of which loses some information in the process.",
-                "prefix": "bjects hold together, how things move, and how events sound.",
-                "suffix": " Images capture spatial structures and relationships at a sp"
-              },
-              "start": {
-                "css": "body.__variable_3d9088.__variable_46fe82 > main > article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > p.mx-auto.max-w-\\[720px\\]:nth-of-type(2)",
-                "textOffset": 329
-              },
-              "version": 1
-            },
-            "endOffset": 188,
-            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/p[3]/text()[2]",
-            "startOffset": 126,
-            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/p[2]/text()[3]",
-            "text": "No single modality provides a complete description. Each is a projection of the same underlying reality, captured by different sensors, each of which loses some information in the process."
-          },
-          "text": "No single modality provides a complete description. Each is a projection of the same underlying reality, captured by different sensors, each of which loses some information in the process.",
-          "url": "https://bfl.ai/blog/flux-3"
-        },
-        {
-          "color": "#ece3fa",
-          "createdAt": 1785298270434,
-          "id": "hk-ai-preview-1785298270434-20975",
-          "note": "AI：FLUX 3 是 Black Forest Labs 推出的全新多模態基底模型。",
-          "range": {
-            "anchors": {
-              "createdAt": 1785298270434,
-              "end": {
-                "css": "body.__variable_3d9088.__variable_46fe82 > main > article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > p.mx-auto.max-w-\\[720px\\]:nth-of-type(2)",
-                "textOffset": 46
-              },
-              "quote": {
-                "exact": "FLUX 3 is our new multimodal foundation model.",
-                "prefix": "y 23, 20265 min readFLUX 3 is now available in Early Access.",
-                "suffix": " It jointly learns from images, videos, and audio within a u"
-              },
-              "start": {
-                "css": "main > article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > p.mx-auto.max-w-\\[720px\\] > em.text-green.font-medium",
-                "textOffset": 40
-              },
-              "version": 1
-            },
-            "endOffset": 42,
-            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/p[2]/text()[2]",
-            "startOffset": 36,
-            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/p[1]/em[1]/text()[2]",
-            "text": "FLUX 3 is our new multimodal foundation model."
-          },
-          "text": "FLUX 3 is our new multimodal foundation model.",
-          "url": "https://bfl.ai/blog/flux-3"
-        }
-      ],
-      "note": {
-        "generatedAt": 1785298270438,
-        "model": "chatgpt-web",
-        "note": "Black Forest Labs 推出全新多模態基底模型 FLUX 3，旨在作為真實世界視覺智能的核心。傳統模型多半將圖像、影片與音訊分開處理，而 FLUX 3 基於 Self-Flow 架構，將多種模態整合於統一架構中同步訓練，透過跨模態的物理與因果約束（如聲音符合撞擊、運動符合質量），建立對真實世界的通用認知。\n\n在功能上，FLUX 3 Video 單次可生成最長 20 秒且具原生配音的高品質影片，並支援文字／圖像／影片轉影片、關鍵影格控制、Agent 化多鏡頭串聯及多語言對話等；此外，模型在複雜 Prompt 解析與文字渲染上也較前代 FLUX 大幅進步。\n\n除了內容創作，FLUX 3 的世界理解能力更延伸至動作預測領域。官方與 mimic robotics 合作開發 FLUX-mimic 影片動作模型，成功將基底模型應用於機器人精細操作，並已在 Audi 生產線進行實測。未來，Black Forest Labs 將透過 API、私有權重與開放權重（FLUX 3 Dev）陸續釋出相關能力，朝向結合感知、動作與語言預測的下一代全方位模型邁進。",
-        "provider": "chatgpt",
-        "url": "https://bfl.ai/blog/flux-3"
-      },
-      "mindmap": null
     }
   ]
 }
