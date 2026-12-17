@@ -19561,6 +19561,47 @@
       "mindmap": null
     },
     {
+      "url": "https://blog.bytebytego.com/p/domain-driven-design-ddd-demystified-182",
+      "title": "領域驅動設計（DDD）揭秘",
+      "tags": [],
+      "entries": [
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797497915398,
+          "id": "hk-1797497915397-87072",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1797497915396,
+              "end": {
+                "css": "div.container > div.single-post > div.pencraft.pc-display-contents > article.typography.newsletter-post > div.post-header > h1.post-title.published",
+                "textOffset": 20
+              },
+              "quote": {
+                "exact": "Domain-Driven Design",
+                "prefix": "letter  ByteByteGo 新聞簡報Subscribe  訂閱Sign in  登入Translate  翻譯",
+                "suffix": " (DDD) Demystified領域驅動設計（DDD）揭秘ByteByteGoDec 12, 20262977Sha"
+              },
+              "start": {
+                "css": "div.container > div.single-post > div.pencraft.pc-display-contents > article.typography.newsletter-post > div.post-header > h1.post-title.published",
+                "textOffset": 0
+              },
+              "version": 1
+            },
+            "endOffset": 20,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/h1[1]/text()[1]",
+            "startOffset": 0,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/h1[1]/text()[1]",
+            "text": "Domain-Driven Design"
+          },
+          "text": "Domain-Driven Design",
+          "url": "https://blog.bytebytego.com/p/domain-driven-design-ddd-demystified-182"
+        }
+      ],
+      "note": null,
+      "mindmap": null
+    },
+    {
       "url": "https://blog.bytebytego.com/p/ep213-mcp-vs-skills-clearly-explained?utm_source=post-email-title&publication_id=817132&post_id=196028704&utm_campaign=email-post-title&isFreemail=true&r=35ja4b&triedRedirect=true&utm_medium=email",
       "title": "EP213: MCP vs Skills, Clearly Explained",
       "tags": [],
