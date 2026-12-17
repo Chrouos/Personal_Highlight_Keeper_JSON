@@ -1,7 +1,7 @@
 {
   "type": "highlight-keeper-bulk",
   "version": 2,
-  "exportedAt": 1797470095028,
+  "exportedAt": 1797473695027,
   "pages": [
     {
       "url": "http://10.166.57.21:47194/workflow",
@@ -147749,6 +147749,47 @@
           },
           "text": "如果 AI 代理人在執行任務時出錯，可能會對企業造成損害。",
           "url": "https://www.perform-global.com/blog/what-is-ai-agent"
+        }
+      ],
+      "note": null,
+      "mindmap": null
+    },
+    {
+      "url": "https://www.pi.website/blog/pi1",
+      "title": "π1: Expanding the Horizon of Physical Autonomy",
+      "tags": [],
+      "entries": [
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797471982088,
+          "id": "hk-1797471982086-93967",
+          "note": "Physical Intelligence \n於 2026/12/16 發表的 Robotics Foundation Model（機器人基礎模型）",
+          "range": {
+            "anchors": {
+              "createdAt": 1797471982086,
+              "end": {
+                "css": "div.p-4.md\\:p-12 > div.w-full.mx-auto > div.max-w-3xl.mx-auto > h1.text-5xl.md\\:text-6xl > div > sub.-ml-0\\.5.text-\\[50\\%\\]",
+                "textOffset": 1
+              },
+              "quote": {
+                "exact": "π1",
+                "prefix": "al Intelligence (π)  體能智能（π）Home  家Research  研究Join Us  加入我們",
+                "suffix": ": Expanding the Horizon of Physical Autonomyπ1：拓展物理自主性的視野Pub"
+              },
+              "start": {
+                "css": "div.p-4.md\\:p-12 > div.w-full.mx-auto > div.max-w-3xl.mx-auto > h1.text-5xl.md\\:text-6xl > div > span.font-serif",
+                "textOffset": 0
+              },
+              "version": 1
+            },
+            "endOffset": 1,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/h1[1]/div[1]/sub[1]/text()[1]",
+            "startOffset": 0,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/h1[1]/div[1]/span[1]/text()[1]",
+            "text": "π1"
+          },
+          "text": "π1",
+          "url": "https://www.pi.website/blog/pi1"
         }
       ],
       "note": null,
