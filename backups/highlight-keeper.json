@@ -1,7 +1,7 @@
 {
   "type": "highlight-keeper-bulk",
   "version": 2,
-  "exportedAt": 1797474595106,
+  "exportedAt": 1797477252162,
   "pages": [
     {
       "url": "http://10.166.57.21:47194/workflow",
@@ -33249,6 +33249,143 @@
           },
           "text": "Transformers process all words simultaneously rather than one at a time",
           "url": "https://blog.bytebytego.com/p/how-transformers-architecture-powers?utm_source=post-email-title&publication_id=817132&post_id=186359705&utm_campaign=email-post-title&isFreemail=true&r=35ja4b&triedRedirect=true&utm_medium=email"
+        }
+      ],
+      "note": null,
+      "mindmap": null
+    },
+    {
+      "url": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
+      "title": "Uber每月如何評估一百萬次代理技能調用",
+      "tags": [],
+      "entries": [
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797476150447,
+          "id": "hk-1797476150435-74292",
+          "note": "當模型發生幻覺\n但大家過於依賴代理卻沒有人糾正的時候\n人類世界會產生混亂的",
+          "range": {
+            "anchors": {
+              "createdAt": 1797476150435,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 829
+              },
+              "quote": {
+                "exact": "You can have an AI agent generate a convincing answer while choosing the wrong tools, following an inefficient process, or overlooking an important error",
+                "prefix": "的計劃和差異。立即開始使用。受速率限制和條款約束。Try Google Antigravity  試試Google反重力",
+                "suffix": ". Once 1000s of people depend on these agents, these problem"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 676
+              },
+              "version": 1
+            },
+            "endOffset": 153,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[3]/text()[1]",
+            "startOffset": 0,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[3]/text()[1]",
+            "text": "You can have an AI agent generate a convincing answer while choosing the wrong tools, following an inefficient process, or overlooking an important error"
+          },
+          "text": "You can have an AI agent generate a convincing answer while choosing the wrong tools, following an inefficient process, or overlooking an important error",
+          "url": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797476199946,
+          "id": "hk-1797476199935-12099",
+          "note": "技能檔案\n安裝這個就可以讓模型透過原本的理解力學會一些東西（就是技能書，讀了就會）\n\n然後大家都可以寫自己的技能書\n給對方的寵物吃",
+          "range": {
+            "anchors": {
+              "createdAt": 1797476199934,
+              "end": {
+                "css": "article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup > h2.header-anchor-post:nth-of-type(2)",
+                "textOffset": 15
+              },
+              "quote": {
+                "exact": "Skills",
+                "prefix": "ies.免責聲明：本文基於多個公開管道的資訊撰寫而成，參考文獻附於文末。如有任何不準確之處，敬請留言。What Are ",
+                "suffix": "什麼是技能？A skill teaches an agent how to perform a particular j"
+              },
+              "start": {
+                "css": "article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup > h2.header-anchor-post:nth-of-type(2)",
+                "textOffset": 9
+              },
+              "version": 1
+            },
+            "endOffset": 15,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/h2[2]/text()[1]",
+            "startOffset": 9,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/h2[2]/text()[1]",
+            "text": "Skills"
+          },
+          "text": "Skills",
+          "url": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797476250056,
+          "id": "hk-1797476250044-43896",
+          "note": "打不同戰鬥要帶不同技能\n同理有些 skills 可以共用有的要按照實際狀況裝備",
+          "range": {
+            "anchors": {
+              "createdAt": 1797476250043,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 2168
+              },
+              "quote": {
+                "exact": "perform a particular job",
+                "prefix": "留言。What Are Skills  技能什麼是技能？A skill teaches an agent how to ",
+                "suffix": ". To understand the system, you first need to separate an ag"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 2144
+              },
+              "version": 1
+            },
+            "endOffset": 56,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[7]/text()[1]",
+            "startOffset": 32,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[7]/text()[1]",
+            "text": "perform a particular job"
+          },
+          "text": "perform a particular job",
+          "url": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797477038597,
+          "id": "hk-1797477038584-22851",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1797477038584,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 4986
+              },
+              "quote": {
+                "exact": "You need to know who maintains each skill, which skills are dependable, and how people get access to them.",
+                "prefix": " you have many teams write skills, the challenge increases. ",
+                "suffix": "一旦有很多團隊編寫技能，挑戰就會增加。你需要知道誰負責維護每項技能，哪些技能可靠，以及人們如何存取這些技能。The Ub"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 4880
+              },
+              "version": 1
+            },
+            "endOffset": 170,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[16]/text()[1]",
+            "startOffset": 64,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[16]/text()[1]",
+            "text": "You need to know who maintains each skill, which skills are dependable, and how people get access to them."
+          },
+          "text": "You need to know who maintains each skill, which skills are dependable, and how people get access to them.",
+          "url": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic"
         }
       ],
       "note": null,
@@ -127661,6 +127798,38 @@
             "text": "we take stock of key indicators of the economic impacts of AI"
           },
           "text": "we take stock of key indicators of the economic impacts of AI",
+          "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797474832233,
+          "id": "hk-1797474832209-91676",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1797474832209,
+              "end": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(5)",
+                "textOffset": 80
+              },
+              "quote": {
+                "exact": "productivity, unemployment, and earnings. ",
+                "prefix": "，評估人工智慧對當今美國勞動市場的影響。 ¹We tracked three headline indicators: ",
+                "suffix": "To understand the effect of AI, we grouped occupations and i"
+              },
+              "start": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(5)",
+                "textOffset": 38
+              },
+              "version": 1
+            },
+            "endOffset": 80,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[5]/text()[1]",
+            "startOffset": 38,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[5]/text()[1]",
+            "text": "productivity, unemployment, and earnings. "
+          },
+          "text": "productivity, unemployment, and earnings. ",
           "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
         }
       ],
