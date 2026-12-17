@@ -106860,6 +106860,47 @@
       "mindmap": null
     },
     {
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "title": "人類經濟指數報告：暗潮湧動\\人類",
+      "tags": [],
+      "entries": [
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797474053837,
+          "id": "hk-1797474053808-42398",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1797474053807,
+              "end": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(2)",
+                "textOffset": 77
+              },
+              "quote": {
+                "exact": "we take stock of key indicators of the economic impacts of AI",
+                "prefix": "m Massenkoff、Peter McCroryKey findings  主要發現In this report, ",
+                "suffix": ". We find the following:本報告對人工智慧經濟影響的關鍵指標進行了評估。我們發現以下幾點：Labo"
+              },
+              "start": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(2)",
+                "textOffset": 16
+              },
+              "version": 1
+            },
+            "endOffset": 77,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[2]/text()[1]",
+            "startOffset": 16,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[2]/text()[1]",
+            "text": "we take stock of key indicators of the economic impacts of AI"
+          },
+          "text": "we take stock of key indicators of the economic impacts of AI",
+          "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+        }
+      ],
+      "note": null,
+      "mindmap": null
+    },
+    {
       "url": "https://www.anthropic.com/research/labor-market-impacts",
       "title": "Labor market impacts of AI: A new measure and early evidence \\ Anthropic",
       "tags": [],

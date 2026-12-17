@@ -1,7 +1,7 @@
 {
   "type": "highlight-keeper-bulk",
   "version": 2,
-  "exportedAt": 1797473695027,
+  "exportedAt": 1797474595106,
   "pages": [
     {
       "url": "http://10.166.57.21:47194/workflow",
@@ -127625,6 +127625,47 @@
         "outline": "# Contextual Retrieval\n- 背景與問題\n  - 知識庫規模\n    - 小型：Long Prompt\n    - 大型：RAG\n  - 傳統 RAG\n    - Chunking\n    - Embedding\n    - BM25\n    - Rank Fusion\n  - 上下文遺失\n    - 缺少實體名稱\n    - 缺少時間資訊\n    - 相關 Chunk 遺漏\n- 核心做法\n  - Chunk 上下文增強\n    - 完整文件\n    - 原始 Chunk\n    - Claude 3 Haiku\n    - 生成 50～100 Tokens\n  - 建立索引\n    - Contextual Embeddings\n    - Contextual BM25\n  - 成本控制\n    - Prompt Caching\n    - 文件重複利用\n- 實驗與評估\n  - 測試領域\n    - 程式碼\n    - 小說\n    - 學術論文\n  - 評估指標\n    - 1 − Recall@20\n  - 檢索失敗率\n    - Baseline：5.7%\n    - 向量增強：3.7%\n    - 混合增強：2.9%\n  - 實作考量\n    - Chunk 邊界\n    - Embedding Model\n    - 領域專屬 Prompt\n    - Top-K 數量\n- 進階優化\n  - Reranking\n    - 初步檢索 150 筆\n    - 評估相關性\n    - 選出前 20 筆\n  - 檢索失敗率\n    - 最終降至 1.9%\n  - 效能取捨\n    - 檢索準確率\n    - 執行延遲\n    - 運算成本\n- 結論\n  - 混合檢索\n  - 上下文增強\n  - 重新排序\n  - 優化效益疊加",
         "title": "Contextual Retrieval"
       }
+    },
+    {
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "title": "人類經濟指數報告：暗潮湧動\\人類",
+      "tags": [],
+      "entries": [
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797474053837,
+          "id": "hk-1797474053808-42398",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1797474053807,
+              "end": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(2)",
+                "textOffset": 77
+              },
+              "quote": {
+                "exact": "we take stock of key indicators of the economic impacts of AI",
+                "prefix": "m Massenkoff、Peter McCroryKey findings  主要發現In this report, ",
+                "suffix": ". We find the following:本報告對人工智慧經濟影響的關鍵指標進行了評估。我們發現以下幾點：Labo"
+              },
+              "start": {
+                "css": "main#main-content > div > article.EaEYjq_Article > div.EaEYjq_ContentWrapper:nth-of-type(2) > div.PA4F1q_body:nth-of-type(2) > p.PA4F1q_reading-column.post-text:nth-of-type(2)",
+                "textOffset": 16
+              },
+              "version": 1
+            },
+            "endOffset": 77,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[2]/text()[1]",
+            "startOffset": 16,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[2]/p[2]/text()[1]",
+            "text": "we take stock of key indicators of the economic impacts of AI"
+          },
+          "text": "we take stock of key indicators of the economic impacts of AI",
+          "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+        }
+      ],
+      "note": null,
+      "mindmap": null
     },
     {
       "url": "https://www.anthropic.com/research/labor-market-impacts",
