@@ -1,7 +1,7 @@
 {
   "type": "highlight-keeper-bulk",
   "version": 2,
-  "exportedAt": 1797477252162,
+  "exportedAt": 1797482392068,
   "pages": [
     {
       "url": "http://10.166.57.21:47194/workflow",
@@ -33386,6 +33386,102 @@
           },
           "text": "You need to know who maintains each skill, which skills are dependable, and how people get access to them.",
           "url": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797477405133,
+          "id": "hk-1797477405132-31226",
+          "note": "Agent Skill Evaluation Framework\n用來衡量 AI Agent 的執行品質，並持續改善 Skills",
+          "range": {
+            "anchors": {
+              "createdAt": 1797477405131,
+              "end": {
+                "css": "div.container > div.single-post > div.pencraft.pc-display-contents > article.typography.newsletter-post > div.post-header > h1.post-title.published",
+                "textOffset": 42
+              },
+              "quote": {
+                "exact": "Evaluates A Million Agentic Skill",
+                "prefix": "yteByteGo 新聞簡報Subscribe  訂閱Sign in  登入Translate  翻譯How Uber ",
+                "suffix": " Calls Every MonthUber每月如何評估一百萬次代理技能調用ByteByteGo11 hours ago"
+              },
+              "start": {
+                "css": "div.container > div.single-post > div.pencraft.pc-display-contents > article.typography.newsletter-post > div.post-header > h1.post-title.published",
+                "textOffset": 9
+              },
+              "version": 1
+            },
+            "endOffset": 42,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/h1[1]/text()[1]",
+            "startOffset": 9,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/h1[1]/text()[1]",
+            "text": "Evaluates A Million Agentic Skill"
+          },
+          "text": "Evaluates A Million Agentic Skill",
+          "url": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797477497083,
+          "id": "hk-1797477497067-77070",
+          "note": "讓 Agent 主動記錄執行過程中遇到的問題，並將問題轉化為回歸測試",
+          "range": {
+            "anchors": {
+              "createdAt": 1797477497066,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 22593
+              },
+              "quote": {
+                "exact": "log-papercut",
+                "prefix": "時，也可能失效。Uber gives agents an always-available skill called “",
+                "suffix": "” to report this friction. You can think of a papercut as a "
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 22581
+              },
+              "version": 1
+            },
+            "endOffset": 64,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[67]/text()[1]",
+            "startOffset": 52,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[67]/text()[1]",
+            "text": "log-papercut"
+          },
+          "text": "log-papercut",
+          "url": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797477544578,
+          "id": "hk-1797477544562-89895",
+          "note": "Outcome Evaluation\t最終結果是否正確\nTrajectory Evaluation\t執行過程是否合理\n\n```\nInput → Skill Selection → Tool Calls → Output\n        └──── Trajectory ────┘           │\n                                      Outcome\n```",
+          "range": {
+            "anchors": {
+              "createdAt": 1797477544562,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 10945
+              },
+              "quote": {
+                "exact": "The outcome and the trajectory. The outcome deals with the result.",
+                "prefix": "運行而異。Therefore, Uber looks at two complementary dimensions. ",
+                "suffix": " For example, did the agent produce a correct and useful ans"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 10879
+              },
+              "version": 1
+            },
+            "endOffset": 121,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[33]/text()[1]",
+            "startOffset": 55,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[33]/text()[1]",
+            "text": "The outcome and the trajectory. The outcome deals with the result."
+          },
+          "text": "The outcome and the trajectory. The outcome deals with the result.",
+          "url": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic"
         }
       ],
       "note": null,
@@ -39549,6 +39645,143 @@
       }
     },
     {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "title": "Gemini Decision 2：前沿決策模型",
+      "tags": [],
+      "entries": [
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797480101249,
+          "id": "hk-1797480101247-3846",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1797480101247,
+              "end": {
+                "css": "section.uni-article-hero.uni-article-hero--blue > div.uni-page--fullbleed.uni-article-hero__container > div.uni-page > div.uni-grid.uni-article-hero__content-grid:nth-of-type(2) > div.uni-grid__col--span-4.uni-grid__col--span-12-tablet > h1.uni-article-hero__title.font-h1",
+                "textOffset": 17
+              },
+              "quote": {
+                "exact": "Gemini Decision 2",
+                "prefix": "          \n        \n      \n      \n      \n        \n          ",
+                "suffix": ": A frontier decision model\n\n          \n            \n       "
+              },
+              "start": {
+                "css": "section.uni-article-hero.uni-article-hero--blue > div.uni-page--fullbleed.uni-article-hero__container > div.uni-page > div.uni-grid.uni-article-hero__content-grid:nth-of-type(2) > div.uni-grid__col--span-4.uni-grid__col--span-12-tablet > h1.uni-article-hero__title.font-h1",
+                "textOffset": 0
+              },
+              "version": 1
+            },
+            "endOffset": 17,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/section[1]/div[1]/div[1]/div[2]/div[1]/h1[1]/text()[1]",
+            "startOffset": 0,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/section[1]/div[1]/div[1]/div[2]/div[1]/h1[1]/text()[1]",
+            "text": "Gemini Decision 2"
+          },
+          "text": "Gemini Decision 2",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797480531990,
+          "id": "hk-1797480531987-22877",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1797480531987,
+              "end": {
+                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
+                "textOffset": 40
+              },
+              "quote": {
+                "exact": "Gemini Decision 2",
+                "prefix": "      \n          \n\n\n  \n    \n\n\n  \n    Today, we're releasing ",
+                "suffix": ", our latest decision model. It is frontier on the Artificia"
+              },
+              "start": {
+                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
+                "textOffset": 23
+              },
+              "version": 1
+            },
+            "endOffset": 40,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[1]/uni-article-paragraph[1]/div[1]/p[1]/text()[1]",
+            "startOffset": 23,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[1]/uni-article-paragraph[1]/div[1]/p[1]/text()[1]",
+            "text": "Gemini Decision 2"
+          },
+          "text": "Gemini Decision 2",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797480534003,
+          "id": "hk-1797480534001-6846",
+          "note": "Decision Model（決策模型）\n專門用於分類、評分、排序及決策判斷，而非生成文字\n\n類似於 Jev, Laya",
+          "range": {
+            "anchors": {
+              "createdAt": 1797480534001,
+              "end": {
+                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
+                "textOffset": 68
+              },
+              "quote": {
+                "exact": "decision model.",
+                "prefix": "  \n    Today, we're releasing Gemini Decision 2, our latest ",
+                "suffix": " It is frontier on the Artificial Analysis Decision Index, i"
+              },
+              "start": {
+                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
+                "textOffset": 53
+              },
+              "version": 1
+            },
+            "endOffset": 28,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[1]/uni-article-paragraph[1]/div[1]/p[1]/text()[2]",
+            "startOffset": 13,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[1]/uni-article-paragraph[1]/div[1]/p[1]/text()[2]",
+            "text": "decision model."
+          },
+          "text": "decision model.",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797481798654,
+          "id": "hk-1797481798652-41998",
+          "note": "AA Decision Index\n綜合決策能力\t\n66 → 79\n\n關注指標：\n- BRIGHT：能否作為 Reranker\n- RewardBench 2：能否取代部分 LLM-as-a-Judge 任務\n- When2Call：能否作為 Agent Router，判斷何時需要檢索或呼叫工具",
+          "range": {
+            "anchors": {
+              "createdAt": 1797481798652,
+              "end": {
+                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
+                "textOffset": 1353
+              },
+              "quote": {
+                "exact": "Faster and more accurate",
+                "prefix": "ecisions API 以來，Google 內部團隊和外部開發者已透過該 API 對超過 300 億個決策進行了評分。",
+                "suffix": "  速度更快，精度更高Gemini Decision 2 ties for the top spot on the Ar"
+              },
+              "start": {
+                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
+                "textOffset": 1329
+              },
+              "version": 1
+            },
+            "endOffset": 24,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[1]/uni-article-paragraph[1]/div[1]/h2[1]/text()[1]",
+            "startOffset": 0,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[1]/uni-article-paragraph[1]/div[1]/h2[1]/text()[1]",
+            "text": "Faster and more accurate"
+          },
+          "text": "Faster and more accurate",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+        }
+      ],
+      "note": null,
+      "mindmap": null
+    },
+    {
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-3-5-translate/",
       "title": "Gemini 3.5 Live Translate is here",
       "tags": [],
@@ -42794,6 +43027,79 @@
         "outline": "# Gemini 4 Neon\n- 模型定位\n  - 高階推理能力\n  - 端到端任務效率\n  - 百萬 Token 上下文\n  - API 定價\n- 企業與科學工作\n  - 多模態資料整合\n    - 試算表與 PDF\n    - 圖表與影音\n  - 企業任務評測\n    - 法律與稅務\n    - 金融與會計\n  - 科學推理評測\n    - 數學推理\n    - 技術研究\n- 正式環境程式設計\n  - 長時間代理人任務\n    - Neon 協調者\n    - Hydrogen 子代理人\n  - 上下文管理\n    - 減少重複讀取\n    - 上下文壓縮\n  - Harness 影響\n    - mini-SWE\n    - Antigravity\n- 執行效率與控制\n  - 四種推理層級\n    - 預設 High\n    - 深度 xHigh\n  - 單次任務成本\n  - Pareto frontier\n- 資安防禦\n  - 安全程式碼生成\n  - 漏洞處理流程\n    - 發現漏洞\n    - 驗證風險\n    - 修補漏洞\n  - Fairwind 限定開放\n- 安全與可靠性\n  - 即時安全防護\n    - 資安濫用\n    - 生物安全\n  - 模型行為對齊\n    - 減少捏造\n    - 減少偷工減料\n    - 避免越權\n  - 間接提示注入防禦\n- Gemini App\n  - 知識工作\n  - 研究與分析\n  - 多步驟任務\n- Gemini 4 家族定位\n  - Carbon：最高難度任務\n  - Neon：能力與效率平衡\n  - Hydrogen：日常快速執行\n- 模型開放方式\n  - 開發者\n  - 企業\n  - 一般使用者\n  - 資安防禦人員",
         "title": "Gemini 4 Neon"
       }
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "title": "Lyria 4: AI music generation and co-production",
+      "tags": [],
+      "entries": [
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797479477422,
+          "id": "hk-1797479477420-32251",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1797479477419,
+              "end": {
+                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
+                "textOffset": 32
+              },
+              "quote": {
+                "exact": "Lyria 4",
+                "prefix": "    \n          \n\n\n  \n    \n\n\n  \n    Today, we're introducing ",
+                "suffix": ", our newest music model, built to work like a collaborator "
+              },
+              "start": {
+                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
+                "textOffset": 25
+              },
+              "version": 1
+            },
+            "endOffset": 32,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[1]/uni-article-paragraph[1]/div[1]/p[1]/text()[1]",
+            "startOffset": 25,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[1]/uni-article-paragraph[1]/div[1]/p[1]/text()[1]",
+            "text": "Lyria 4"
+          },
+          "text": "Lyria 4",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797479480299,
+          "id": "hk-1797479480297-93093",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1797479480297,
+              "end": {
+                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
+                "textOffset": 56
+              },
+              "quote": {
+                "exact": "music model",
+                "prefix": "\n    \n\n\n  \n    Today, we're introducing Lyria 4, our newest ",
+                "suffix": ", built to work like a collaborator in the studio.A song rar"
+              },
+              "start": {
+                "css": "article.uni-article-wrapper > section.uni-container.article-container:nth-of-type(2) > div.uni-content.uni-blog-article-container > section.uni-page.uni-grid > uni-article-paragraph.uni-article-paragraph__container.uni-grid__col--layout-6 > div.rich-text",
+                "textOffset": 45
+              },
+              "version": 1
+            },
+            "endOffset": 24,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[1]/uni-article-paragraph[1]/div[1]/p[1]/text()[2]",
+            "startOffset": 13,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/section[2]/div[1]/section[1]/uni-article-paragraph[1]/div[1]/p[1]/text()[2]",
+            "text": "music model"
+          },
+          "text": "music model",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+        }
+      ],
+      "note": null,
+      "mindmap": null
     },
     {
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie-expands/",
