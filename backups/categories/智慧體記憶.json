@@ -7,12 +7,11 @@
       "url": "https://arxiv.org/html/2606.21649",
       "title": "EvoEmbedding: Evolvable Representations for Long-Context Retrieval and Agentic Memory",
       "tags": [
-        "長文本檢索",
-        "動態嵌入",
+        "資訊檢索",
+        "Embedding",
         "智慧體記憶",
         "機器學習",
-        "EvoEmbedding",
-        "RAG優化"
+        "RAG"
       ],
       "entries": [
         {

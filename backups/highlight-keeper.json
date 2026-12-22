@@ -1,7 +1,7 @@
 {
   "type": "highlight-keeper-bulk",
   "version": 2,
-  "exportedAt": 1797910759884,
+  "exportedAt": 1797913241885,
   "pages": [
     {
       "url": "http://10.166.57.21:47194/workflow",
@@ -1959,8 +1959,7 @@
         "圖像生成",
         "隱形浮水印",
         "AI 代理人",
-        "Meta",
-        "Muse Image"
+        "Meta"
       ],
       "entries": [
         {
@@ -12343,7 +12342,7 @@
         "RAG",
         "資訊檢索",
         "Embedding",
-        "強化學習",
+        "機器學習",
         "成本控制",
         "自然語言處理"
       ],
@@ -15890,7 +15889,7 @@
         "資訊檢索",
         "Embedding",
         "自然語言處理",
-        "多跳推理",
+        "人工智慧",
         "延遲優化"
       ],
       "entries": [
@@ -18274,12 +18273,11 @@
       "url": "https://arxiv.org/html/2606.21649",
       "title": "EvoEmbedding: Evolvable Representations for Long-Context Retrieval and Agentic Memory",
       "tags": [
-        "長文本檢索",
-        "動態嵌入",
+        "資訊檢索",
+        "Embedding",
         "智慧體記憶",
         "機器學習",
-        "EvoEmbedding",
-        "RAG優化"
+        "RAG"
       ],
       "entries": [
         {
@@ -19417,10 +19415,9 @@
       "title": "Gemma 4 Technical Report",
       "tags": [
         "多模態模型",
-        "思考模式",
+        "大型語言模型",
         "開源模型",
         "機器學習",
-        "Gemma 4",
         "Google DeepMind"
       ],
       "entries": [
@@ -21992,10 +21989,9 @@
       "tags": [
         "多模態模型",
         "具身智能",
-        "影片生成",
-        "AI 機器人",
+        "人工智慧",
         "Black Forest Labs",
-        "FLUX 3"
+        "圖像生成"
       ],
       "entries": [
         {
@@ -25434,10 +25430,10 @@
       "tags": [
         "人工智慧",
         "系統設計",
-        "測試金字塔",
-        "API 安全",
+        "軟體工程",
+        "資訊安全",
         "RAG",
-        "Redis"
+        "記憶體快取"
       ],
       "entries": [
         {
@@ -45379,9 +45375,7 @@
       "tags": [
         "索尼互動娛樂",
         "電玩產業趨勢",
-        "實體光碟停產",
-        "數位化轉型",
-        "PlayStation"
+        "數位化轉型"
       ],
       "entries": [
         {
@@ -48021,7 +48015,6 @@
       "title": "CKIP Lab 中文詞知識庫小組 | 指代消解",
       "tags": [
         "自然語言處理",
-        "指代消解",
         "計算語言學",
         "資訊檢索",
         "CKIP Lab"
@@ -50983,10 +50976,9 @@
       "title": "GPT-5.6 Preview System Card - OpenAI Deployment Safety Hub",
       "tags": [
         "人工智慧對齊",
-        "思維鏈監控",
-        "網路安全",
-        "模型安全",
-        "GPT-5.6",
+        "AI 安全",
+        "資訊安全",
+        "大型語言模型",
         "OpenAI"
       ],
       "entries": [
@@ -52488,8 +52480,7 @@
         "延遲優化",
         "記憶體快取",
         "提示詞工程",
-        "OpenAI API",
-        "Prompt Caching"
+        "OpenAI API"
       ],
       "entries": [
         {
@@ -52928,8 +52919,8 @@
       "tags": [
         "即時語音",
         "開發者指南",
-        "語音轉文字",
-        "API 遷移",
+        "自然語言處理",
+        "軟體工程",
         "OpenAI API",
         "WebRTC"
       ],
@@ -59118,9 +59109,7 @@
       "tags": [
         "AI 代理人",
         "軟體工程",
-        "React",
-        "簡報生成",
-        "開發工具"
+        "簡報生成"
       ],
       "entries": [
         {
@@ -59912,8 +59901,6 @@
         "人工智慧",
         "多模態模型",
         "文件解析",
-        "OCR",
-        "Benchmark",
         "模型評測"
       ],
       "entries": [
@@ -60789,7 +60776,6 @@
       "title": "GitHub - tt-a1i/archify: Turn any idea, plan, or codebase into a beautiful interactive diagram. An agent skill for Claude Code, Codex, and more. · GitHub",
       "tags": [
         "系統設計",
-        "軟體架構",
         "開發者指南",
         "圖表自動化",
         "人工智慧"
@@ -100554,7 +100540,7 @@
         "模型評測",
         "AI 安全",
         "人工智慧對齊",
-        "預訓練",
+        "機器學習",
         "Perplexity"
       ],
       "entries": [
@@ -129090,7 +129076,7 @@
         "大型語言模型",
         "人工智慧對齊",
         "模型評測",
-        "強化學習",
+        "機器學習",
         "AI 安全"
       ],
       "entries": [
@@ -135455,7 +135441,6 @@
         "人工智慧對齊",
         "大型語言模型",
         "系統設計",
-        "推論優化",
         "機器學習"
       ],
       "entries": [
@@ -148056,12 +148041,10 @@
       "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
       "title": "The Organizational AI Gap - by Ethan Mollick",
       "tags": [
-        "Organizational AI",
+        "人工智慧",
         "多智能體系統",
-        "Agent Skills",
-        "Human-AI Collaboration",
-        "Organizational Design",
-        "AI Productivity"
+        "AI 代理人",
+        "Organizational Design"
       ],
       "entries": [
         {

@@ -13,12 +13,12 @@
     {
       "tag": "人工智慧",
       "file": "categories/人工智慧.json",
-      "pageCount": 19
+      "pageCount": 22
     },
     {
       "tag": "大型語言模型",
       "file": "categories/大型語言模型.json",
-      "pageCount": 14
+      "pageCount": 16
     },
     {
       "tag": "成本控制",
@@ -31,13 +31,13 @@
       "pageCount": 13
     },
     {
-      "tag": "延遲優化",
-      "file": "categories/延遲優化.json",
-      "pageCount": 10
-    },
-    {
       "tag": "機器學習",
       "file": "categories/機器學習.json",
+      "pageCount": 13
+    },
+    {
+      "tag": "延遲優化",
+      "file": "categories/延遲優化.json",
       "pageCount": 10
     },
     {
@@ -63,11 +63,16 @@
     {
       "tag": "AI 代理人",
       "file": "categories/AI 代理人.json",
-      "pageCount": 7
+      "pageCount": 8
     },
     {
       "tag": "自然語言處理",
       "file": "categories/自然語言處理.json",
+      "pageCount": 8
+    },
+    {
+      "tag": "軟體工程",
+      "file": "categories/軟體工程.json",
       "pageCount": 7
     },
     {
@@ -76,13 +81,23 @@
       "pageCount": 6
     },
     {
+      "tag": "RAG",
+      "file": "categories/RAG.json",
+      "pageCount": 5
+    },
+    {
       "tag": "提示詞工程",
       "file": "categories/提示詞工程.json",
       "pageCount": 5
     },
     {
-      "tag": "軟體工程",
-      "file": "categories/軟體工程.json",
+      "tag": "記憶體快取",
+      "file": "categories/記憶體快取.json",
+      "pageCount": 5
+    },
+    {
+      "tag": "資訊檢索",
+      "file": "categories/資訊檢索.json",
       "pageCount": 5
     },
     {
@@ -91,8 +106,13 @@
       "pageCount": 5
     },
     {
-      "tag": "RAG",
-      "file": "categories/RAG.json",
+      "tag": "AI 安全",
+      "file": "categories/AI 安全.json",
+      "pageCount": 4
+    },
+    {
+      "tag": "Embedding",
+      "file": "categories/Embedding.json",
       "pageCount": 4
     },
     {
@@ -106,28 +126,13 @@
       "pageCount": 4
     },
     {
-      "tag": "記憶體快取",
-      "file": "categories/記憶體快取.json",
-      "pageCount": 4
-    },
-    {
-      "tag": "資訊檢索",
-      "file": "categories/資訊檢索.json",
-      "pageCount": 4
-    },
-    {
-      "tag": "AI 安全",
-      "file": "categories/AI 安全.json",
-      "pageCount": 3
-    },
-    {
-      "tag": "Embedding",
-      "file": "categories/Embedding.json",
-      "pageCount": 3
-    },
-    {
       "tag": "OpenAI API",
       "file": "categories/OpenAI API.json",
+      "pageCount": 3
+    },
+    {
+      "tag": "資訊安全",
+      "file": "categories/資訊安全.json",
       "pageCount": 3
     },
     {
@@ -136,43 +141,13 @@
       "pageCount": 2
     },
     {
-      "tag": "強化學習",
-      "file": "categories/強化學習.json",
+      "tag": "圖像生成",
+      "file": "categories/圖像生成.json",
       "pageCount": 2
     },
     {
       "tag": "64位元運算",
       "file": "categories/64位元運算.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "Agent Skills",
-      "file": "categories/Agent Skills.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "AI Productivity",
-      "file": "categories/AI Productivity.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "AI 機器人",
-      "file": "categories/AI 機器人.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "API 安全",
-      "file": "categories/API 安全.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "API 遷移",
-      "file": "categories/API 遷移.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "Benchmark",
-      "file": "categories/Benchmark.json",
       "pageCount": 1
     },
     {
@@ -186,33 +161,8 @@
       "pageCount": 1
     },
     {
-      "tag": "EvoEmbedding",
-      "file": "categories/EvoEmbedding.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "FLUX 3",
-      "file": "categories/FLUX 3.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "Gemma 4",
-      "file": "categories/Gemma 4.json",
-      "pageCount": 1
-    },
-    {
       "tag": "Google DeepMind",
       "file": "categories/Google DeepMind.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "GPT-5.6",
-      "file": "categories/GPT-5.6.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "Human-AI Collaboration",
-      "file": "categories/Human-AI Collaboration.json",
       "pageCount": 1
     },
     {
@@ -221,23 +171,8 @@
       "pageCount": 1
     },
     {
-      "tag": "Muse Image",
-      "file": "categories/Muse Image.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "OCR",
-      "file": "categories/OCR.json",
-      "pageCount": 1
-    },
-    {
       "tag": "OpenAI",
       "file": "categories/OpenAI.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "Organizational AI",
-      "file": "categories/Organizational AI.json",
       "pageCount": 1
     },
     {
@@ -248,31 +183,6 @@
     {
       "tag": "Perplexity",
       "file": "categories/Perplexity.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "PlayStation",
-      "file": "categories/PlayStation.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "Prompt Caching",
-      "file": "categories/Prompt Caching.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "RAG優化",
-      "file": "categories/RAG優化.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "React",
-      "file": "categories/React.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "Redis",
-      "file": "categories/Redis.json",
       "pageCount": 1
     },
     {
@@ -291,16 +201,6 @@
       "pageCount": 1
     },
     {
-      "tag": "動態嵌入",
-      "file": "categories/動態嵌入.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "圖像生成",
-      "file": "categories/圖像生成.json",
-      "pageCount": 1
-    },
-    {
       "tag": "圖表自動化",
       "file": "categories/圖表自動化.json",
       "pageCount": 1
@@ -311,48 +211,13 @@
       "pageCount": 1
     },
     {
-      "tag": "多跳推理",
-      "file": "categories/多跳推理.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "實體光碟停產",
-      "file": "categories/實體光碟停產.json",
-      "pageCount": 1
-    },
-    {
       "tag": "工作轉型",
       "file": "categories/工作轉型.json",
       "pageCount": 1
     },
     {
-      "tag": "影片生成",
-      "file": "categories/影片生成.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "思維鏈監控",
-      "file": "categories/思維鏈監控.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "思考模式",
-      "file": "categories/思考模式.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "指代消解",
-      "file": "categories/指代消解.json",
-      "pageCount": 1
-    },
-    {
       "tag": "指數型成長",
       "file": "categories/指數型成長.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "推論優化",
-      "file": "categories/推論優化.json",
       "pageCount": 1
     },
     {
@@ -371,16 +236,6 @@
       "pageCount": 1
     },
     {
-      "tag": "模型安全",
-      "file": "categories/模型安全.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "測試金字塔",
-      "file": "categories/測試金字塔.json",
-      "pageCount": 1
-    },
-    {
       "tag": "簡報生成",
       "file": "categories/簡報生成.json",
       "pageCount": 1
@@ -388,11 +243,6 @@
     {
       "tag": "索尼互動娛樂",
       "file": "categories/索尼互動娛樂.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "網路安全",
-      "file": "categories/網路安全.json",
       "pageCount": 1
     },
     {
@@ -406,31 +256,6 @@
       "pageCount": 1
     },
     {
-      "tag": "語音轉文字",
-      "file": "categories/語音轉文字.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "資訊安全",
-      "file": "categories/資訊安全.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "軟體架構",
-      "file": "categories/軟體架構.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "長文本檢索",
-      "file": "categories/長文本檢索.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "開發工具",
-      "file": "categories/開發工具.json",
-      "pageCount": 1
-    },
-    {
       "tag": "隱形浮水印",
       "file": "categories/隱形浮水印.json",
       "pageCount": 1
@@ -438,11 +263,6 @@
     {
       "tag": "電玩產業趨勢",
       "file": "categories/電玩產業趨勢.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "預訓練",
-      "file": "categories/預訓練.json",
       "pageCount": 1
     }
   ]

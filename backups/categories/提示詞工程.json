@@ -1009,8 +1009,7 @@
         "延遲優化",
         "記憶體快取",
         "提示詞工程",
-        "OpenAI API",
-        "Prompt Caching"
+        "OpenAI API"
       ],
       "entries": [
         {

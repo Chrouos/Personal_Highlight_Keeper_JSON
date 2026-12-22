@@ -8,10 +8,9 @@
       "title": "Gemma 4 Technical Report",
       "tags": [
         "多模態模型",
-        "思考模式",
+        "大型語言模型",
         "開源模型",
         "機器學習",
-        "Gemma 4",
         "Google DeepMind"
       ],
       "entries": [
@@ -511,10 +510,9 @@
       "tags": [
         "多模態模型",
         "具身智能",
-        "影片生成",
-        "AI 機器人",
+        "人工智慧",
         "Black Forest Labs",
-        "FLUX 3"
+        "圖像生成"
       ],
       "entries": [
         {
@@ -3374,8 +3372,6 @@
         "人工智慧",
         "多模態模型",
         "文件解析",
-        "OCR",
-        "Benchmark",
         "模型評測"
       ],
       "entries": [

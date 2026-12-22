@@ -1007,10 +1007,10 @@
       "tags": [
         "人工智慧",
         "系統設計",
-        "測試金字塔",
-        "API 安全",
+        "軟體工程",
+        "資訊安全",
         "RAG",
-        "Redis"
+        "記憶體快取"
       ],
       "entries": [
         {
@@ -3178,7 +3178,6 @@
       "title": "GitHub - tt-a1i/archify: Turn any idea, plan, or codebase into a beautiful interactive diagram. An agent skill for Claude Code, Codex, and more. · GitHub",
       "tags": [
         "系統設計",
-        "軟體架構",
         "開發者指南",
         "圖表自動化",
         "人工智慧"
@@ -3638,7 +3637,6 @@
         "人工智慧對齊",
         "大型語言模型",
         "系統設計",
-        "推論優化",
         "機器學習"
       ],
       "entries": [

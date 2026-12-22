@@ -11,7 +11,7 @@
         "資訊檢索",
         "Embedding",
         "自然語言處理",
-        "多跳推理",
+        "人工智慧",
         "延遲優化"
       ],
       "entries": [
@@ -3993,8 +3993,7 @@
         "延遲優化",
         "記憶體快取",
         "提示詞工程",
-        "OpenAI API",
-        "Prompt Caching"
+        "OpenAI API"
       ],
       "entries": [
         {

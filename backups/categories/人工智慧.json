@@ -4,6 +4,753 @@
   "category": "人工智慧",
   "pages": [
     {
+      "url": "https://arxiv.org/html/2603.16415v2",
+      "title": "IndexRAG: Index-Time Reasoning for Multi-HopRetrieval-Augmented Generation",
+      "tags": [
+        "RAG",
+        "資訊檢索",
+        "Embedding",
+        "自然語言處理",
+        "人工智慧",
+        "延遲優化"
+      ],
+      "entries": [
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1795077836562,
+          "id": "hk-ai-preview-1795077836562-22757",
+          "kind": "passage",
+          "note": "AI：實體抽取與事實生成皆可能發生錯誤。\n=> 離線推理仍需要來源追蹤與事實驗證機制。",
+          "range": {
+            "anchors": {
+              "createdAt": 1795077836561,
+              "end": {
+                "css": "p#Sx1\\.p2\\.1",
+                "textOffset": 257
+              },
+              "quote": {
+                "exact": "Missed or noisy\nentities and hallucinated bridging facts may introduce irrelevant retrieval units\nand hurt performance.",
+                "prefix": "ding bridge entity extraction and bridging fact generation. ",
+                "suffix": " Dedicated NER models, source attribution, or verification\nm"
+              },
+              "start": {
+                "css": "p#Sx1\\.p2\\.1",
+                "textOffset": 138
+              },
+              "version": 1
+            },
+            "endOffset": 257,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[7]/div[2]/p[1]/text()[1]",
+            "startOffset": 138,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[7]/div[2]/p[1]/text()[1]",
+            "text": "Missed or noisy\nentities and hallucinated bridging facts may introduce irrelevant retrieval units\nand hurt performance."
+          },
+          "text": "Missed or noisy\nentities and hallucinated bridging facts may introduce irrelevant retrieval units\nand hurt performance.",
+          "url": "https://arxiv.org/html/2603.16415v2"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1795077836563,
+          "id": "hk-ai-preview-1795077836563-79569",
+          "kind": "passage",
+          "note": "AI：序列推理難以同時覆蓋兩條平行推理路徑。\n=> 解釋為何比較型問題的改善幅度較小。",
+          "range": {
+            "anchors": {
+              "createdAt": 1795077836562,
+              "end": {
+                "css": "p#S5\\.SS3\\.SSS3\\.p2\\.1",
+                "textOffset": 692
+              },
+              "quote": {
+                "exact": "Since our bridging facts are generated along sequential reasoning paths, they tend to cover only one of the two parallel paths, providing limited benefit for this question type.",
+                "prefix": "ing the director and birthdate for both X and Y separately. ",
+                "suffix": "\n\n\nThese results suggest that bridging facts are most effect"
+              },
+              "start": {
+                "css": "p#S5\\.SS3\\.SSS3\\.p2\\.1",
+                "textOffset": 515
+              },
+              "version": 1
+            },
+            "endOffset": 692,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/section[3]/section[3]/div[2]/p[1]/text()[1]",
+            "startOffset": 515,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/section[3]/section[3]/div[2]/p[1]/text()[1]",
+            "text": "Since our bridging facts are generated along sequential reasoning paths, they tend to cover only one of the two parallel paths, providing limited benefit for this question type."
+          },
+          "text": "Since our bridging facts are generated along sequential reasoning paths, they tend to cover only one of the two parallel paths, providing limited benefit for this question type.",
+          "url": "https://arxiv.org/html/2603.16415v2"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1795077836563,
+          "id": "hk-ai-preview-1795077836563-68678",
+          "kind": "passage",
+          "note": "AI：原始文件召回率下降，但答案完全匹配率上升。\n=> 找到原始文件與找到有效回答證據並不完全相同。",
+          "range": {
+            "anchors": {
+              "createdAt": 1795077836563,
+              "end": {
+                "css": "p#S5\\.SS3\\.SSS2\\.p1\\.1",
+                "textOffset": 222
+              },
+              "quote": {
+                "exact": "Across all three datasets, adding bridging\nfacts consistently reduces Recall@10 yet improves EM",
+                "prefix": "formance when bridging facts are added\nto the vector store. ",
+                "suffix": ", with the\nlargest EM gain on MuSiQue (+4.3), followed by 2W"
+              },
+              "start": {
+                "css": "p#S5\\.SS3\\.SSS2\\.p1\\.1",
+                "textOffset": 127
+              },
+              "version": 1
+            },
+            "endOffset": 215,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/section[3]/section[2]/div[1]/p[1]/text()[2]",
+            "startOffset": 120,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/section[3]/section[2]/div[1]/p[1]/text()[2]",
+            "text": "Across all three datasets, adding bridging\nfacts consistently reduces Recall@10 yet improves EM"
+          },
+          "text": "Across all three datasets, adding bridging\nfacts consistently reduces Recall@10 yet improves EM",
+          "url": "https://arxiv.org/html/2603.16415v2"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1795077836563,
+          "id": "hk-ai-preview-1795077836563-44012",
+          "kind": "passage",
+          "note": "AI：Bridging facts 不依賴特定的基礎文件表示。\n=> 現有 RAG 可以保留 Chunking，再加入推理事實。",
+          "range": {
+            "anchors": {
+              "createdAt": 1795077836563,
+              "end": {
+                "css": "p#S5\\.SS3\\.SSS1\\.Px2\\.p1\\.1",
+                "textOffset": 453
+              },
+              "quote": {
+                "exact": "This is\npractically important, since Stage 2 can be applied on top of an existing RAG\nsystem without modifying the underlying indexing pipeline.",
+                "prefix": "ndependent of which Stage 1 representation is in the index. ",
+                "suffix": "\n\n\n\n\n\nDataset\nDatastore\nRecall@10\nEM\n\n\n\nHotpotQA\nQA extracti"
+              },
+              "start": {
+                "css": "p#S5\\.SS3\\.SSS1\\.Px2\\.p1\\.1",
+                "textOffset": 309
+              },
+              "version": 1
+            },
+            "endOffset": 446,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/section[3]/section[1]/section[2]/div[1]/p[1]/text()[2]",
+            "startOffset": 302,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/section[3]/section[1]/section[2]/div[1]/p[1]/text()[2]",
+            "text": "This is\npractically important, since Stage 2 can be applied on top of an existing RAG\nsystem without modifying the underlying indexing pipeline."
+          },
+          "text": "This is\npractically important, since Stage 2 can be applied on top of an existing RAG\nsystem without modifying the underlying indexing pipeline.",
+          "url": "https://arxiv.org/html/2603.16415v2"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1795077836564,
+          "id": "hk-ai-preview-1795077836563-12809",
+          "kind": "passage",
+          "note": "AI：MuSiQue 的檢索延遲接近傳統 RAG。\n=> 離線推理改善了回答品質與檢索成本的取捨。",
+          "range": {
+            "anchors": {
+              "createdAt": 1795077836563,
+              "end": {
+                "css": "p#S5\\.SS1\\.SSS2\\.p1\\.1",
+                "textOffset": 231
+              },
+              "quote": {
+                "exact": "Among single-call methods, IndexRAG achieves the best EM (22.4) with a retrieval latency of 0.30 seconds, nearly identical to Naive RAG while improving EM by 3.4 points.",
+                "prefix": "ble 5 presents the quality-efficiency trade-off on MuSiQue. ",
+                "suffix": " FastGraphRAG, despite requiring only a single LLM call, req"
+              },
+              "start": {
+                "css": "p#S5\\.SS1\\.SSS2\\.p1\\.1",
+                "textOffset": 62
+              },
+              "version": 1
+            },
+            "endOffset": 224,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/section[1]/section[2]/div[1]/p[1]/text()[2]",
+            "startOffset": 55,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/section[1]/section[2]/div[1]/p[1]/text()[2]",
+            "text": "Among single-call methods, IndexRAG achieves the best EM (22.4) with a retrieval latency of 0.30 seconds, nearly identical to Naive RAG while improving EM by 3.4 points."
+          },
+          "text": "Among single-call methods, IndexRAG achieves the best EM (22.4) with a retrieval latency of 0.30 seconds, nearly identical to Naive RAG while improving EM by 3.4 points.",
+          "url": "https://arxiv.org/html/2603.16415v2"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1795077836564,
+          "id": "hk-ai-preview-1795077836564-77144",
+          "kind": "passage",
+          "note": "AI：IndexRAG 的單次呼叫方法平均 F1 最高。\n=> 不增加線上推理輪數，也能改善多跳問答。",
+          "range": {
+            "anchors": {
+              "createdAt": 1795077836564,
+              "end": {
+                "css": "p#S5\\.SS1\\.SSS1\\.Px1\\.p1\\.1",
+                "textOffset": 263
+              },
+              "quote": {
+                "exact": "IndexRAG obtains an average F1 of 51.7, improving over Naive RAG (+4.6), BM25 (+13.2), FastGraphRAG (+2.3), and RAPTOR (+4.7).",
+                "prefix": "hieves the highest average scores across all three metrics. ",
+                "suffix": " On HotpotQA and MuSiQue, IndexRAG ranks first across all me"
+              },
+              "start": {
+                "css": "p#S5\\.SS1\\.SSS1\\.Px1\\.p1\\.1",
+                "textOffset": 137
+              },
+              "version": 1
+            },
+            "endOffset": 263,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/section[1]/section[1]/section[1]/div[1]/p[1]/text()[1]",
+            "startOffset": 137,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/section[1]/section[1]/section[1]/div[1]/p[1]/text()[1]",
+            "text": "IndexRAG obtains an average F1 of 51.7, improving over Naive RAG (+4.6), BM25 (+13.2), FastGraphRAG (+2.3), and RAPTOR (+4.7)."
+          },
+          "text": "IndexRAG obtains an average F1 of 51.7, improving over Naive RAG (+4.6), BM25 (+13.2), FastGraphRAG (+2.3), and RAPTOR (+4.7).",
+          "url": "https://arxiv.org/html/2603.16415v2"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1795077836564,
+          "id": "hk-ai-preview-1795077836564-10874",
+          "kind": "passage",
+          "note": "AI：實驗統一取回二十筆候選，選十筆生成答案。\n=> IndexRAG 額外限制 bridging facts 最多三筆。",
+          "range": {
+            "anchors": {
+              "createdAt": 1795077836564,
+              "end": {
+                "css": "p#S4\\.SS2\\.SSS0\\.Px2\\.p1\\.1",
+                "textOffset": 34
+              },
+              "quote": {
+                "exact": "All methods retrieve 20 candidates",
+                "prefix": "acter overlap in our implementation.\n\n\n\nOnline Inference.\n\n\n",
+                "suffix": " and select the top k=10k=10 for answer generation.\nFor Inde"
+              },
+              "start": {
+                "css": "div#S4\\.SS2\\.SSS0\\.Px2\\.p1",
+                "textOffset": 1
+              },
+              "version": 1
+            },
+            "endOffset": 34,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[4]/section[2]/section[2]/div[1]/p[1]/text()[1]",
+            "startOffset": 1,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[4]/section[2]/section[2]/div[1]/text()[1]",
+            "text": "All methods retrieve 20 candidates"
+          },
+          "text": "All methods retrieve 20 candidates",
+          "url": "https://arxiv.org/html/2603.16415v2"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1795077836564,
+          "id": "hk-ai-preview-1795077836564-73656",
+          "kind": "passage",
+          "note": "AI：Bridging facts 不是摘要，而是跨文件推理結果。\n=> 建立原本不存在、且能直接回答問題的檢索單元。",
+          "range": {
+            "anchors": {
+              "createdAt": 1795077836564,
+              "end": {
+                "css": "p#S3\\.SS2\\.SSS2\\.Px2\\.p2\\.1",
+                "textOffset": 172
+              },
+              "quote": {
+                "exact": "Unlike cross-document summaries, which compress existing content into shorter passages, bridging facts are constructed to directly answer implicit cross-document questions.",
+                "prefix": " to 5 and facts per document to 8 to manage input length.\n\n\n",
+                "suffix": " Figure 1(b) illustrates this. Given Doc A stating “Aylwin i"
+              },
+              "start": {
+                "css": "div#S3\\.SS2\\.SSS2\\.Px2\\.p2",
+                "textOffset": 1
+              },
+              "version": 1
+            },
+            "endOffset": 172,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[3]/section[2]/section[2]/section[2]/div[2]/p[1]/text()[1]",
+            "startOffset": 1,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[3]/section[2]/section[2]/section[2]/div[2]/text()[1]",
+            "text": "Unlike cross-document summaries, which compress existing content into shorter passages, bridging facts are constructed to directly answer implicit cross-document questions."
+          },
+          "text": "Unlike cross-document summaries, which compress existing content into shorter passages, bridging facts are constructed to directly answer implicit cross-document questions.",
+          "url": "https://arxiv.org/html/2603.16415v2"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1795077836565,
+          "id": "hk-ai-preview-1795077836564-16528",
+          "kind": "passage",
+          "note": "AI：利用共同實體整合不同文件的互補資訊。\n=> 將原本隱含的推理結果轉為明確的知識。",
+          "range": {
+            "anchors": {
+              "createdAt": 1795077836564,
+              "end": {
+                "css": "p#S3\\.SS2\\.SSS2\\.p1\\.1",
+                "textOffset": 279
+              },
+              "quote": {
+                "exact": "The key observation motivating this stage is that documents sharing\ncommon entities often contain complementary information. While each\ndocument alone may only provide partial evidence, their combination\ncan yield reasoning conclusions not explicitly stated in any single\nsource.",
+                "prefix": "et al. (2024).\n\n\n\n3.2.2 Stage 2: Bridging Fact Generation\n\n\n",
+                "suffix": " By making these implicit connections explicit and retrievab"
+              },
+              "start": {
+                "css": "div#S3\\.SS2\\.SSS2\\.p1",
+                "textOffset": 1
+              },
+              "version": 1
+            },
+            "endOffset": 279,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[3]/section[2]/section[2]/div[1]/p[1]/text()[1]",
+            "startOffset": 1,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[3]/section[2]/section[2]/div[1]/text()[1]",
+            "text": "The key observation motivating this stage is that documents sharing\ncommon entities often contain complementary information. While each\ndocument alone may only provide partial evidence, their combination\ncan yield reasoning conclusions not explicitly stated in any single\nsource."
+          },
+          "text": "The key observation motivating this stage is that documents sharing\ncommon entities often contain complementary information. While each\ndocument alone may only provide partial evidence, their combination\ncan yield reasoning conclusions not explicitly stated in any single\nsource.",
+          "url": "https://arxiv.org/html/2603.16415v2"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1795077836565,
+          "id": "hk-ai-preview-1795077836565-41253",
+          "kind": "passage",
+          "note": "AI：將文件抽取成問答，再合併答案形成 AKU。\n=> 改善基礎知識的表示方式，而非直接索引原文。",
+          "range": {
+            "anchors": {
+              "createdAt": 1795077836565,
+              "end": {
+                "css": "p#S3\\.SS2\\.SSS1\\.p1\\.1",
+                "textOffset": 337
+              },
+              "quote": {
+                "exact": "We retain only the answers, merging them into a single text unit\nper document as the minimal retrievable unit.",
+                "prefix": " pairs, and associated entities from each document did_{i}.\n",
+                "suffix": " We refer to this unit as an atomic knowledge unit (AKU), de"
+              },
+              "start": {
+                "css": "p#S3\\.SS2\\.SSS1\\.p1\\.1",
+                "textOffset": 227
+              },
+              "version": 1
+            },
+            "endOffset": 112,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[3]/section[2]/section[1]/div[1]/p[1]/text()[4]",
+            "startOffset": 2,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[3]/section[2]/section[1]/div[1]/p[1]/text()[4]",
+            "text": "We retain only the answers, merging them into a single text unit\nper document as the minimal retrievable unit."
+          },
+          "text": "We retain only the answers, merging them into a single text unit\nper document as the minimal retrievable unit.",
+          "url": "https://arxiv.org/html/2603.16415v2"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1795077836565,
+          "id": "hk-ai-preview-1795077836565-58428",
+          "kind": "term",
+          "note": "AI：限制檢索結果中跨文件事實的數量。\n例子：取回十筆資料，最多三筆為 bridging facts。\n在本文：避免較短的生成事實排擠原始知識。",
+          "range": {
+            "anchors": {
+              "createdAt": 1795077836565,
+              "end": {
+                "css": "p#S1\\.I1\\.i2\\.p1\\.1",
+                "textOffset": 196
+              },
+              "quote": {
+                "exact": "balanced\ncontext selection",
+                "prefix": "ly\nretrievable entries in a flat vector store, along with a ",
+                "suffix": " mechanism to control their proportion at retrieval time.\n\n•"
+              },
+              "start": {
+                "css": "p#S1\\.I1\\.i2\\.p1\\.1",
+                "textOffset": 170
+              },
+              "version": 1
+            },
+            "endOffset": 169,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[4]/ul[1]/li[2]/div[1]/p[1]/text()[2]",
+            "startOffset": 143,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[4]/ul[1]/li[2]/div[1]/p[1]/text()[2]",
+            "text": "balanced\ncontext selection"
+          },
+          "text": "balanced\ncontext selection",
+          "url": "https://arxiv.org/html/2603.16415v2"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1795077836566,
+          "id": "hk-ai-preview-1795077836565-25725",
+          "kind": "term",
+          "note": "AI：從文件抽取事實，再合併成可檢索的文字單元。\n例子：將文件中的多組問答只保留答案並合併。\n在本文：作為基礎索引，但不是主要效能提升來源。",
+          "range": {
+            "anchors": {
+              "createdAt": 1795077836565,
+              "end": {
+                "css": "p#S1\\.p3\\.1",
+                "textOffset": 559
+              },
+              "quote": {
+                "exact": "atomic\nknowledge units",
+                "prefix": "radigm as\nindex-time reasoning. During indexing, we extract ",
+                "suffix": " (AKUs) and entities from each document, and identify\nentiti"
+              },
+              "start": {
+                "css": "p#S1\\.p3\\.1",
+                "textOffset": 537
+              },
+              "version": 1
+            },
+            "endOffset": 52,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[3]/p[1]/text()[2]",
+            "startOffset": 30,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[3]/p[1]/text()[2]",
+            "text": "atomic\nknowledge units"
+          },
+          "text": "atomic\nknowledge units",
+          "url": "https://arxiv.org/html/2603.16415v2"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1795077836566,
+          "id": "hk-ai-preview-1795077836566-88830",
+          "kind": "term",
+          "note": "AI：在建立索引時預先完成部分知識推理。\n例子：預先整合某部電影的導演與其出生地。\n在本文：核心設計，實驗顯示能改善多跳問答。",
+          "range": {
+            "anchors": {
+              "createdAt": 1795077836566,
+              "end": {
+                "css": "span#S1\\.p3\\.1\\.1",
+                "textOffset": 20
+              },
+              "quote": {
+                "exact": "index-time reasoning",
+                "prefix": "easoning into an offline step. We refer to this paradigm as\n",
+                "suffix": ". During indexing, we extract atomic\nknowledge units (AKUs) "
+              },
+              "start": {
+                "css": "p#S1\\.p3\\.1",
+                "textOffset": 487
+              },
+              "version": 1
+            },
+            "endOffset": 20,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[3]/p[1]/span[1]/text()[1]",
+            "startOffset": 487,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[3]/p[1]/text()[1]",
+            "text": "index-time reasoning"
+          },
+          "text": "index-time reasoning",
+          "url": "https://arxiv.org/html/2603.16415v2"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1795077836566,
+          "id": "hk-ai-preview-1795077836566-7037",
+          "kind": "passage",
+          "note": "AI：部分跨文件關係不依賴使用者的問題。\n=> 將每次查詢的重複推理轉為離線預處理。",
+          "range": {
+            "anchors": {
+              "createdAt": 1795077836566,
+              "end": {
+                "css": "p#S1\\.p3\\.1",
+                "textOffset": 457
+              },
+              "quote": {
+                "exact": "When two\ndocuments mention the same entity, the link between them is already fixed by\nwhat the documents say. This makes it possible\nto precompute these reasoning connections at indexing time, transforming\nper-query reasoning into an offline step.",
+                "prefix": " observe that these connections do not depend on the query. ",
+                "suffix": " We refer to this paradigm as\nindex-time reasoning. During i"
+              },
+              "start": {
+                "css": "p#S1\\.p3\\.1",
+                "textOffset": 210
+              },
+              "version": 1
+            },
+            "endOffset": 457,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[3]/p[1]/text()[1]",
+            "startOffset": 210,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[3]/p[1]/text()[1]",
+            "text": "When two\ndocuments mention the same entity, the link between them is already fixed by\nwhat the documents say. This makes it possible\nto precompute these reasoning connections at indexing time, transforming\nper-query reasoning into an offline step."
+          },
+          "text": "When two\ndocuments mention the same entity, the link between them is already fixed by\nwhat the documents say. This makes it possible\nto precompute these reasoning connections at indexing time, transforming\nper-query reasoning into an offline step.",
+          "url": "https://arxiv.org/html/2603.16415v2"
+        },
+        {
+          "color": "#ece3fa",
+          "createdAt": 1795077836566,
+          "id": "hk-ai-preview-1795077836566-26205",
+          "kind": "passage",
+          "note": "AI：傳統 RAG 將文件視為獨立的檢索單元。\n=> 單份文件相關，不代表能取回完整推理證據。",
+          "range": {
+            "anchors": {
+              "createdAt": 1795077836566,
+              "end": {
+                "css": "p#S1\\.p2\\.1",
+                "textOffset": 200
+              },
+              "quote": {
+                "exact": "While effective for single-hop questions, conventional RAG pipelines retrieve passages independently and struggle when answering a question requires synthesizing information across multiple documents.",
+                "prefix": " units reported in Table 6 and analyzed in Section 5.2.1.\n\n\n",
+                "suffix": " Multi-hop QA requires reasoning over multiple pieces of evi"
+              },
+              "start": {
+                "css": "div#S1\\.p2",
+                "textOffset": 1
+              },
+              "version": 1
+            },
+            "endOffset": 200,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[2]/p[1]/text()[1]",
+            "startOffset": 1,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[2]/text()[1]",
+            "text": "While effective for single-hop questions, conventional RAG pipelines retrieve passages independently and struggle when answering a question requires synthesizing information across multiple documents."
+          },
+          "text": "While effective for single-hop questions, conventional RAG pipelines retrieve passages independently and struggle when answering a question requires synthesizing information across multiple documents.",
+          "url": "https://arxiv.org/html/2603.16415v2"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1795077836566,
+          "id": "hk-ai-preview-1795077836566-3114",
+          "kind": "term",
+          "note": "AI：整合不同文件的證據後生成的新事實。\n例子：直接描述某部電影的導演出生於哪裡。\n在本文：主要效能提升來源，可直接作為回答證據。",
+          "range": {
+            "anchors": {
+              "createdAt": 1795077836566,
+              "end": {
+                "css": "p#abstract1\\.1",
+                "textOffset": 469
+              },
+              "quote": {
+                "exact": "bridging facts",
+                "prefix": "ifies bridge entities shared across documents and generates ",
+                "suffix": " as independently retrievable units, requiring no additional"
+              },
+              "start": {
+                "css": "p#abstract1\\.1",
+                "textOffset": 455
+              },
+              "version": 1
+            },
+            "endOffset": 469,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[1]",
+            "startOffset": 455,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[1]",
+            "text": "bridging facts"
+          },
+          "text": "bridging facts",
+          "url": "https://arxiv.org/html/2603.16415v2"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1795077836567,
+          "id": "hk-ai-preview-1795077836566-8384",
+          "kind": "term",
+          "note": "AI：出現在多份文件中，可用來建立關聯的實體。\n例子：電影介紹與人物傳記都提到同一位導演。\n在本文：作為辨識跨文件推理關係的依據。",
+          "range": {
+            "anchors": {
+              "createdAt": 1795077836566,
+              "end": {
+                "css": "p#abstract1\\.1",
+                "textOffset": 416
+              },
+              "quote": {
+                "exact": "bridge entities",
+                "prefix": "m online inference to offline indexing. IndexRAG identifies ",
+                "suffix": " shared across documents and generates bridging facts as ind"
+              },
+              "start": {
+                "css": "p#abstract1\\.1",
+                "textOffset": 401
+              },
+              "version": 1
+            },
+            "endOffset": 416,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[1]",
+            "startOffset": 401,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[1]",
+            "text": "bridge entities"
+          },
+          "text": "bridge entities",
+          "url": "https://arxiv.org/html/2603.16415v2"
+        }
+      ],
+      "note": {
+        "context": "傳統 RAG 將文件獨立建立索引，但 Multi-hop QA 的答案可能分散在不同文件中，單次向量檢索難以取得完整的推理證據。\n\nGraphRAG 與迭代式檢索透過圖結構或多輪檢索解決這個問題，卻增加了線上推理的成本與延遲。\n\nIndexRAG 認為文件之間的部分關係並不依賴使用者的問題，因此可以在建立索引時，預先找出共同實體，使用 LLM 生成跨文件推理事實，再將其存入向量資料庫。\n\n實驗顯示，相較於 Naive RAG，平均 F1 提升 4.6 個百分點，同時維持單次檢索與單次 LLM 呼叫。\n\n不過，這種方法較適合具備共同實體的序列推理，對平行比較、較長的推理鏈及單跳問答幫助有限，也存在離線生成錯誤事實的風險。",
+        "formatVersion": 2,
+        "generatedAt": 1795077836605,
+        "guideHighlights": [
+          {
+            "color": "#ece3fa",
+            "extra": "",
+            "kind": "passage",
+            "reason": "傳統 RAG 將文件視為獨立的檢索單元。\n=> 單份文件相關，不代表能取回完整推理證據。",
+            "source": "",
+            "text": "While effective for single-hop questions, conventional RAG pipelines retrieve passages independently and struggle when answering a question requires synthesizing information across multiple documents.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "部分跨文件關係不依賴使用者的問題。\n=> 將每次查詢的重複推理轉為離線預處理。",
+            "source": "",
+            "text": "When two documents mention the same entity, the link between them is already fixed by what the documents say. This makes it possible to precompute these reasoning connections at indexing time, transforming per-query reasoning into an offline step.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "將文件抽取成問答，再合併答案形成 AKU。\n=> 改善基礎知識的表示方式，而非直接索引原文。",
+            "source": "",
+            "text": "We retain only the answers, merging them into a single text unit per document as the minimal retrievable unit.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "利用共同實體整合不同文件的互補資訊。\n=> 將原本隱含的推理結果轉為明確的知識。",
+            "source": "",
+            "text": "The key observation motivating this stage is that documents sharing common entities often contain complementary information. While each document alone may only provide partial evidence, their combination can yield reasoning conclusions not explicitly stated in any single source.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "Bridging facts 不是摘要，而是跨文件推理結果。\n=> 建立原本不存在、且能直接回答問題的檢索單元。",
+            "source": "",
+            "text": "Unlike cross-document summaries, which compress existing content into shorter passages, bridging facts are constructed to directly answer implicit cross-document questions.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "實驗統一取回二十筆候選，選十筆生成答案。\n=> IndexRAG 額外限制 bridging facts 最多三筆。",
+            "source": "",
+            "text": "All methods retrieve 20 candidates",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "IndexRAG 的單次呼叫方法平均 F1 最高。\n=> 不增加線上推理輪數，也能改善多跳問答。",
+            "source": "",
+            "text": "IndexRAG obtains an average F1 of 51.7, improving over Naive RAG (+4.6), BM25 (+13.2), FastGraphRAG (+2.3), and RAPTOR (+4.7).",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "MuSiQue 的檢索延遲接近傳統 RAG。\n=> 離線推理改善了回答品質與檢索成本的取捨。",
+            "source": "",
+            "text": "Among single-call methods, IndexRAG achieves the best EM (22.4) with a retrieval latency of 0.30 seconds, nearly identical to Naive RAG while improving EM by 3.4 points.",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "Bridging facts 不依賴特定的基礎文件表示。\n=> 現有 RAG 可以保留 Chunking，再加入推理事實。",
+            "source": "",
+            "text": "This is practically important, since Stage 2 can be applied on top of an existing RAG system without modifying the underlying indexing pipeline.",
+            "unavailable": false
+          },
+          {
+            "color": "#fff5b8",
+            "extra": "",
+            "kind": "passage",
+            "reason": "原始文件召回率下降，但答案完全匹配率上升。\n=> 找到原始文件與找到有效回答證據並不完全相同。",
+            "source": "",
+            "text": "Across all three datasets, adding bridging facts consistently reduces Recall@10 yet improves EM",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "序列推理難以同時覆蓋兩條平行推理路徑。\n=> 解釋為何比較型問題的改善幅度較小。",
+            "source": "",
+            "text": "Since our bridging facts are generated along sequential reasoning paths, they tend to cover only one of the two parallel paths, providing limited benefit for this question type.",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "實體抽取與事實生成皆可能發生錯誤。\n=> 離線推理仍需要來源追蹤與事實驗證機制。",
+            "source": "",
+            "text": "Missed or noisy entities and hallucinated bridging facts may introduce irrelevant retrieval units and hurt performance.",
+            "unavailable": false
+          }
+        ],
+        "guideTerms": [
+          {
+            "color": "#dfeefc",
+            "explanation": "在建立索引時預先完成部分知識推理。\n例子：預先整合某部電影的導演與其出生地。\n在本文：核心設計，實驗顯示能改善多跳問答。",
+            "kind": "term",
+            "reason": "在建立索引時預先完成部分知識推理。\n例子：預先整合某部電影的導演與其出生地。\n在本文：核心設計，實驗顯示能改善多跳問答。",
+            "text": "index-time reasoning",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "從文件抽取事實，再合併成可檢索的文字單元。\n例子：將文件中的多組問答只保留答案並合併。\n在本文：作為基礎索引，但不是主要效能提升來源。",
+            "kind": "term",
+            "reason": "從文件抽取事實，再合併成可檢索的文字單元。\n例子：將文件中的多組問答只保留答案並合併。\n在本文：作為基礎索引，但不是主要效能提升來源。",
+            "text": "atomic knowledge units",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "出現在多份文件中，可用來建立關聯的實體。\n例子：電影介紹與人物傳記都提到同一位導演。\n在本文：作為辨識跨文件推理關係的依據。",
+            "kind": "term",
+            "reason": "出現在多份文件中，可用來建立關聯的實體。\n例子：電影介紹與人物傳記都提到同一位導演。\n在本文：作為辨識跨文件推理關係的依據。",
+            "text": "bridge entities",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "整合不同文件的證據後生成的新事實。\n例子：直接描述某部電影的導演出生於哪裡。\n在本文：主要效能提升來源，可直接作為回答證據。",
+            "kind": "term",
+            "reason": "整合不同文件的證據後生成的新事實。\n例子：直接描述某部電影的導演出生於哪裡。\n在本文：主要效能提升來源，可直接作為回答證據。",
+            "text": "bridging facts",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "限制檢索結果中跨文件事實的數量。\n例子：取回十筆資料，最多三筆為 bridging facts。\n在本文：避免較短的生成事實排擠原始知識。",
+            "kind": "term",
+            "reason": "限制檢索結果中跨文件事實的數量。\n例子：取回十筆資料，最多三筆為 bridging facts。\n在本文：避免較短的生成事實排擠原始知識。",
+            "text": "balanced context selection",
+            "unavailable": false
+          }
+        ],
+        "model": "chatgpt-web",
+        "provider": "chatgpt",
+        "unlocatedHighlights": [],
+        "unlocatedTerms": [],
+        "url": "https://arxiv.org/html/2603.16415v2"
+      },
+      "mindmap": {
+        "generatedAt": 1795077836635,
+        "outline": "# IndexRAG\n- 背景與問題\n  - 傳統 RAG\n    - 文件獨立檢索\n    - 推理證據分散\n  - 既有解決方法\n    - GraphRAG\n      - 知識圖譜\n      - 線上圖遍歷\n    - IRCoT\n      - 多輪檢索\n      - 多輪推理\n- 核心方法\n  - Index-time Reasoning\n    - 推理移至索引階段\n  - Offline Indexing\n    - Stage 1：知識抽取\n      - 抽取問答與實體\n      - 合併答案形成 AKU\n    - Stage 2：跨文件推理\n      - 尋找共同實體\n        - 文件頻率介於 2～10\n      - 收集相關事實\n        - 最多五份文件\n        - 每份最多八筆事實\n      - LLM 生成推理事實\n    - 統一向量索引\n      - AKU\n      - Bridging facts\n  - Online Inference\n    - Cosine Similarity\n    - Balanced Selection\n      - 選取十筆資料\n      - 最多三筆推理事實\n    - 單次 LLM 生成\n- 實驗設計\n  - 評估資料集\n    - HotpotQA\n    - 2WikiMultiHopQA\n    - MuSiQue\n  - 評估指標\n    - Exact Match\n    - Accuracy\n    - F1 Score\n    - Retrieval Latency\n- 實驗結果\n  - 單次呼叫方法\n    - 平均 F1 提升 4.6\n  - 結合 IRCoT\n    - 平均 F1 達到 55.0\n  - 品質與效率\n    - 檢索延遲接近傳統 RAG\n    - 索引小於 HippoRAG2\n- 消融實驗\n  - 基礎知識表示\n    - Chunking\n    - Summary\n    - QA Extraction\n  - 跨文件事實\n    - 相容不同基礎索引\n    - 原始文件召回率下降\n    - 答案正確率提升\n  - 問題類型\n    - 組合型改善明顯\n    - 推論型改善明顯\n    - 平行比較改善有限\n- 結論與限制\n  - 離線推理降低線上負擔\n  - 單跳問答收益有限\n  - 四跳推理收益有限\n  - LLM 可能生成錯誤事實\n  - 跨語言泛化尚未驗證\n  - 動態語料尚未驗證\n  - 未來研究\n    - 高階跨文件推理\n    - 依問題調整事實比例\n    - 預測實體擴展價值",
+        "title": "IndexRAG"
+      },
+      "readingDesk": {
+        "cards": [],
+        "updatedAt": 1796894751376,
+        "version": 1
+      }
+    },
+    {
       "url": "https://arxiv.org/html/2610.14224v1",
       "title": "Harness2: Recursive Agent Harnessing foran Open World",
       "tags": [
@@ -217,15 +964,452 @@
       "mindmap": null
     },
     {
+      "url": "https://bfl.ai/blog/flux-3",
+      "title": "FLUX 3 - Real World Models: Towards Multimodal Flow Models as the Backbone of Visual Intelligence. | Black Forest Labs",
+      "tags": [
+        "多模態模型",
+        "具身智能",
+        "人工智慧",
+        "Black Forest Labs",
+        "圖像生成"
+      ],
+      "entries": [
+        {
+          "color": "#fff5b8",
+          "createdAt": 1785298270432,
+          "id": "hk-ai-preview-1785298270432-91325",
+          "note": "AI：官方將透過 API 與私有權重存取方式，陸續提供 FLUX 3 Video 的影音生成與編輯功能。",
+          "range": {
+            "anchors": {
+              "createdAt": 1785298270431,
+              "end": {
+                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\]:nth-of-type(2) > li.pl-1\\.5 > span.block.text-\\[1\\.125rem\\]",
+                "textOffset": 95
+              },
+              "quote": {
+                "exact": "Video and audio generation and editing through APIs and private weight access. (“FLUX 3 Video”)",
+                "prefix": " flow matching model. These capabilities and models include:",
+                "suffix": "Action prediction through selected research and commercial p"
+              },
+              "start": {
+                "css": "body.__variable_3d9088.__variable_46fe82 > main > article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > p.mx-auto.max-w-\\[720px\\]:nth-of-type(20)",
+                "textOffset": 320
+              },
+              "version": 1
+            },
+            "endOffset": 10,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[2]/li[1]/span[1]/text()[3]",
+            "startOffset": 320,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/p[20]/text()[1]",
+            "text": "Video and audio generation and editing through APIs and private weight access. (“FLUX 3 Video”)"
+          },
+          "text": "Video and audio generation and editing through APIs and private weight access. (“FLUX 3 Video”)",
+          "url": "https://bfl.ai/blog/flux-3"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1785298270432,
+          "id": "hk-ai-preview-1785298270432-34684",
+          "note": "AI：相較於舊版 FLUX，FLUX 3 在處理複雜 Prompt 指令與渲染高精準度多語言文字上有顯著提升。",
+          "range": {
+            "anchors": {
+              "createdAt": 1785298270432,
+              "end": {
+                "css": "body.__variable_3d9088.__variable_46fe82 > main > article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > p.mx-auto.max-w-\\[720px\\]:nth-of-type(16)",
+                "textOffset": 319
+              },
+              "quote": {
+                "exact": "In preliminary evaluations conducted during midtraining, FLUX 3 already shows a significant improvement over earlier versions of FLUX: its ability to handle complex prompts and text generation has improved significantly.",
+                "prefix": "n a wide variety of styles, aspect ratios, and resolutions. ",
+                "suffix": " The model produces a wide range of output styles (see the f"
+              },
+              "start": {
+                "css": "body.__variable_3d9088.__variable_46fe82 > main > article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > p.mx-auto.max-w-\\[720px\\]:nth-of-type(16)",
+                "textOffset": 99
+              },
+              "version": 1
+            },
+            "endOffset": 87,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/p[16]/text()[4]",
+            "startOffset": 95,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/p[16]/text()[2]",
+            "text": "In preliminary evaluations conducted during midtraining, FLUX 3 already shows a significant improvement over earlier versions of FLUX: its ability to handle complex prompts and text generation has improved significantly."
+          },
+          "text": "In preliminary evaluations conducted during midtraining, FLUX 3 already shows a significant improvement over earlier versions of FLUX: its ability to handle complex prompts and text generation has improved significantly.",
+          "url": "https://bfl.ai/blog/flux-3"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1785298270432,
+          "id": "hk-ai-preview-1785298270432-59586",
+          "note": "AI：早期測試評估僅採用 720p 解析度與 10 秒長度的影音片段進行分析。",
+          "range": {
+            "anchors": {
+              "createdAt": 1785298270432,
+              "end": {
+                "css": "body.__variable_3d9088.__variable_46fe82 > main > article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > p.mx-auto.max-w-\\[720px\\]:nth-of-type(11)",
+                "textOffset": 98
+              },
+              "quote": {
+                "exact": "For the preliminary analysis below, we generated 10-second text-to-video clips in 720p with audio.",
+                "prefix": "inematics.Strong typography generation and animated designs.",
+                "suffix": "Evaluations are early and we expect further improvementsAs t"
+              },
+              "start": {
+                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(10) > span.block.text-\\[1\\.125rem\\]",
+                "textOffset": 50
+              },
+              "version": 1
+            },
+            "endOffset": 98,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/p[11]/text()[1]",
+            "startOffset": 50,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[10]/span[1]/text()[1]",
+            "text": "For the preliminary analysis below, we generated 10-second text-to-video clips in 720p with audio."
+          },
+          "text": "For the preliminary analysis below, we generated 10-second text-to-video clips in 720p with audio.",
+          "url": "https://bfl.ai/blog/flux-3"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1785298270433,
+          "id": "hk-ai-preview-1785298270433-96237",
+          "note": "AI：模型在文字字形生成與動態視覺設計上展現出優異的精準度與表現力。",
+          "range": {
+            "anchors": {
+              "createdAt": 1785298270432,
+              "end": {
+                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(10) > span.block.text-\\[1\\.125rem\\]",
+                "textOffset": 50
+              },
+              "quote": {
+                "exact": "Strong typography generation and animated designs.",
+                "prefix": "s from candid camcorder footage to animation and cinematics.",
+                "suffix": "For the preliminary analysis below, we generated 10-second t"
+              },
+              "start": {
+                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(9) > span.block.text-\\[1\\.125rem\\]",
+                "textOffset": 127
+              },
+              "version": 1
+            },
+            "endOffset": 50,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[10]/span[1]/text()[1]",
+            "startOffset": 99,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[9]/span[1]/text()[3]",
+            "text": "Strong typography generation and animated designs."
+          },
+          "text": "Strong typography generation and animated designs.",
+          "url": "https://bfl.ai/blog/flux-3"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1785298270433,
+          "id": "hk-ai-preview-1785298270433-59509",
+          "note": "AI：具有極高風格多樣性，能輕鬆涵蓋手持攝影機紀錄片、動畫到電影質感等不同風格。",
+          "range": {
+            "anchors": {
+              "createdAt": 1785298270433,
+              "end": {
+                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(9) > span.block.text-\\[1\\.125rem\\]",
+                "textOffset": 127
+              },
+              "quote": {
+                "exact": "High style diversity -- FLUX 3 Video easily handles ranges of styles from candid camcorder footage to animation and cinematics.",
+                "prefix": "ining of individual clips into longer, multi-shot sequences.",
+                "suffix": "Strong typography generation and animated designs.For the pr"
+              },
+              "start": {
+                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(8) > span.block.text-\\[1\\.125rem\\]",
+                "textOffset": 71
+              },
+              "version": 1
+            },
+            "endOffset": 99,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[9]/span[1]/text()[3]",
+            "startOffset": 71,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[8]/span[1]/text()[1]",
+            "text": "High style diversity -- FLUX 3 Video easily handles ranges of styles from candid camcorder footage to animation and cinematics."
+          },
+          "text": "High style diversity -- FLUX 3 Video easily handles ranges of styles from candid camcorder footage to animation and cinematics.",
+          "url": "https://bfl.ai/blog/flux-3"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1785298270433,
+          "id": "hk-ai-preview-1785298270433-22601",
+          "note": "AI：支援極廣泛的視覺風格與畫面比例選擇，打破傳統電影輸出的限制。",
+          "range": {
+            "anchors": {
+              "createdAt": 1785298270433,
+              "end": {
+                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(7) > span.block.text-\\[1\\.125rem\\]",
+                "textOffset": 101
+              },
+              "quote": {
+                "exact": "A broad range of visual styles and aspect ratios, extending far beyond conventional cinematic output.",
+                "prefix": "d transitions between defined moments.Multilingual dialogue.",
+                "suffix": "Agentic chaining of individual clips into longer, multi-shot"
+              },
+              "start": {
+                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(6) > span.block.text-\\[1\\.125rem\\]",
+                "textOffset": 22
+              },
+              "version": 1
+            },
+            "endOffset": 94,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[7]/span[1]/text()[3]",
+            "startOffset": 22,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[6]/span[1]/text()[1]",
+            "text": "A broad range of visual styles and aspect ratios, extending far beyond conventional cinematic output."
+          },
+          "text": "A broad range of visual styles and aspect ratios, extending far beyond conventional cinematic output.",
+          "url": "https://bfl.ai/blog/flux-3"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1785298270433,
+          "id": "hk-ai-preview-1785298270433-80337",
+          "note": "AI：可透過關鍵影格控制不同時間點之間的過渡畫面生成。",
+          "range": {
+            "anchors": {
+              "createdAt": 1785298270433,
+              "end": {
+                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(5) > span.block.text-\\[1\\.125rem\\]",
+                "textOffset": 80
+              },
+              "quote": {
+                "exact": "Keyframe-to-video generation for controlled transitions between defined moments.",
+                "prefix": "erative video-audio continuation from input video and audio.",
+                "suffix": "Multilingual dialogue.A broad range of visual styles and asp"
+              },
+              "start": {
+                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(4) > span.block.text-\\[1\\.125rem\\]",
+                "textOffset": 63
+              },
+              "version": 1
+            },
+            "endOffset": 80,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[5]/span[1]/text()[1]",
+            "startOffset": 63,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[4]/span[1]/text()[1]",
+            "text": "Keyframe-to-video generation for controlled transitions between defined moments."
+          },
+          "text": "Keyframe-to-video generation for controlled transitions between defined moments.",
+          "url": "https://bfl.ai/blog/flux-3"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1785298270433,
+          "id": "hk-ai-preview-1785298270433-16616",
+          "note": "AI：具備根據輸入的影音片段進行生成式影音接續延伸的能力。",
+          "range": {
+            "anchors": {
+              "createdAt": 1785298270433,
+              "end": {
+                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(4) > span.block.text-\\[1\\.125rem\\]",
+                "textOffset": 63
+              },
+              "quote": {
+                "exact": "Generative video-audio continuation from input video and audio.",
+                "prefix": "r instance the same character - into a new scene or context.",
+                "suffix": "Keyframe-to-video generation for controlled transitions betw"
+              },
+              "start": {
+                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(3) > span.block.text-\\[1\\.125rem\\]",
+                "textOffset": 157
+              },
+              "version": 1
+            },
+            "endOffset": 63,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[4]/span[1]/text()[1]",
+            "startOffset": 157,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[3]/span[1]/text()[1]",
+            "text": "Generative video-audio continuation from input video and audio."
+          },
+          "text": "Generative video-audio continuation from input video and audio.",
+          "url": "https://bfl.ai/blog/flux-3"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1785298270434,
+          "id": "hk-ai-preview-1785298270433-47468",
+          "note": "AI：支援片轉影片生成，能將參考影片中的關鍵角色或元素遷移至新場景。",
+          "range": {
+            "anchors": {
+              "createdAt": 1785298270433,
+              "end": {
+                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(3) > span.block.text-\\[1\\.125rem\\]",
+                "textOffset": 157
+              },
+              "quote": {
+                "exact": "Video-to-video generation from a reference clip, carrying central elements of a source video - for instance the same character - into a new scene or context.",
+                "prefix": "ng frame (“animation”) or using images as visual references.",
+                "suffix": "Generative video-audio continuation from input video and aud"
+              },
+              "start": {
+                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(2) > span.block.text-\\[1\\.125rem\\]",
+                "textOffset": 118
+              },
+              "version": 1
+            },
+            "endOffset": 157,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[3]/span[1]/text()[1]",
+            "startOffset": 118,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[2]/span[1]/text()[1]",
+            "text": "Video-to-video generation from a reference clip, carrying central elements of a source video - for instance the same character - into a new scene or context."
+          },
+          "text": "Video-to-video generation from a reference clip, carrying central elements of a source video - for instance the same character - into a new scene or context.",
+          "url": "https://bfl.ai/blog/flux-3"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1785298270434,
+          "id": "hk-ai-preview-1785298270434-3709",
+          "note": "AI：提供圖轉影片生成功能，支援從起始單張影格延伸動畫或將圖像作為視覺參考。",
+          "range": {
+            "anchors": {
+              "createdAt": 1785298270434,
+              "end": {
+                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5:nth-of-type(2) > span.block.text-\\[1\\.125rem\\]",
+                "textOffset": 118
+              },
+              "quote": {
+                "exact": "Image-to-video generation, either continuing from a starting frame (“animation”) or using images as visual references.",
+                "prefix": "come with native audio generation):Text-to-video generation.",
+                "suffix": "Video-to-video generation from a reference clip, carrying ce"
+              },
+              "start": {
+                "css": "article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > ul.mx-auto.max-w-\\[720px\\] > li.pl-1\\.5 > span.block.text-\\[1\\.125rem\\]",
+                "textOffset": 25
+              },
+              "version": 1
+            },
+            "endOffset": 118,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[2]/span[1]/text()[1]",
+            "startOffset": 25,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/ul[1]/li[1]/span[1]/text()[1]",
+            "text": "Image-to-video generation, either continuing from a starting frame (“animation”) or using images as visual references."
+          },
+          "text": "Image-to-video generation, either continuing from a starting frame (“animation”) or using images as visual references.",
+          "url": "https://bfl.ai/blog/flux-3"
+        },
+        {
+          "color": "#ece3fa",
+          "createdAt": 1785298270434,
+          "id": "hk-ai-preview-1785298270434-84133",
+          "note": "AI：FLUX 3 的最終開發目標是實現能跨越物理與數位環境進行感知、預測與行動的真實世界視覺智能。\n延伸：開發能理解物理規律並執行行動的模型，通常被視為邁向通用人工智慧（AGI）與具身智能關鍵的一步。\n來源：Embodied AI",
+          "range": {
+            "anchors": {
+              "createdAt": 1785298270434,
+              "end": {
+                "css": "body.__variable_3d9088.__variable_46fe82 > main > article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > p.mx-auto.max-w-\\[720px\\]:nth-of-type(5)",
+                "textOffset": 215
+              },
+              "quote": {
+                "exact": "FLUX 3 is our first model built entirely on that principle, and a checkpoint on our mission to develop real-world visual intelligence: models that perceive, predict, and act across physical and digital environments.",
+                "prefix": "arate and start being evidence about one underlying reality.",
+                "suffix": " Early results in content creation and physical AI suggest i"
+              },
+              "start": {
+                "css": "body.__variable_3d9088.__variable_46fe82 > main > article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > p.mx-auto.max-w-\\[720px\\]:nth-of-type(4)",
+                "textOffset": 332
+              },
+              "version": 1
+            },
+            "endOffset": 211,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/p[5]/text()[2]",
+            "startOffset": 332,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/p[4]/text()[1]",
+            "text": "FLUX 3 is our first model built entirely on that principle, and a checkpoint on our mission to develop real-world visual intelligence: models that perceive, predict, and act across physical and digital environments."
+          },
+          "text": "FLUX 3 is our first model built entirely on that principle, and a checkpoint on our mission to develop real-world visual intelligence: models that perceive, predict, and act across physical and digital environments.",
+          "url": "https://bfl.ai/blog/flux-3"
+        },
+        {
+          "color": "#ece3fa",
+          "createdAt": 1785298270434,
+          "id": "hk-ai-preview-1785298270434-34587",
+          "note": "AI：單一模態無法完整描述現實，多模態聯合學習才能補足視覺或聽覺各自遺失的資訊。\n延伸：多模態對齊與融合理論常用於解決感測器訊息缺失問題，是物理 AI 的重要核心基礎。\n來源：Multimodal Machine Learning: A Survey and Taxonomy",
+          "range": {
+            "anchors": {
+              "createdAt": 1785298270434,
+              "end": {
+                "css": "body.__variable_3d9088.__variable_46fe82 > main > article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > p.mx-auto.max-w-\\[720px\\]:nth-of-type(3)",
+                "textOffset": 188
+              },
+              "quote": {
+                "exact": "No single modality provides a complete description. Each is a projection of the same underlying reality, captured by different sensors, each of which loses some information in the process.",
+                "prefix": "bjects hold together, how things move, and how events sound.",
+                "suffix": " Images capture spatial structures and relationships at a sp"
+              },
+              "start": {
+                "css": "body.__variable_3d9088.__variable_46fe82 > main > article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > p.mx-auto.max-w-\\[720px\\]:nth-of-type(2)",
+                "textOffset": 329
+              },
+              "version": 1
+            },
+            "endOffset": 188,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/p[3]/text()[2]",
+            "startOffset": 126,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/p[2]/text()[3]",
+            "text": "No single modality provides a complete description. Each is a projection of the same underlying reality, captured by different sensors, each of which loses some information in the process."
+          },
+          "text": "No single modality provides a complete description. Each is a projection of the same underlying reality, captured by different sensors, each of which loses some information in the process.",
+          "url": "https://bfl.ai/blog/flux-3"
+        },
+        {
+          "color": "#ece3fa",
+          "createdAt": 1785298270434,
+          "id": "hk-ai-preview-1785298270434-20975",
+          "note": "AI：FLUX 3 是 Black Forest Labs 推出的全新多模態基底模型。",
+          "range": {
+            "anchors": {
+              "createdAt": 1785298270434,
+              "end": {
+                "css": "body.__variable_3d9088.__variable_46fe82 > main > article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > p.mx-auto.max-w-\\[720px\\]:nth-of-type(2)",
+                "textOffset": 46
+              },
+              "quote": {
+                "exact": "FLUX 3 is our new multimodal foundation model.",
+                "prefix": "y 23, 20265 min readFLUX 3 is now available in Early Access.",
+                "suffix": " It jointly learns from images, videos, and audio within a u"
+              },
+              "start": {
+                "css": "main > article.container-small.mt-6 > div.mt-10.md\\:mt-16:nth-of-type(2) > div.mt-8.lg\\:order-1 > p.mx-auto.max-w-\\[720px\\] > em.text-green.font-medium",
+                "textOffset": 40
+              },
+              "version": 1
+            },
+            "endOffset": 42,
+            "endXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/p[2]/text()[2]",
+            "startOffset": 36,
+            "startXPath": "/html[1]/body[1]/main[1]/article[1]/div[2]/div[1]/p[1]/em[1]/text()[2]",
+            "text": "FLUX 3 is our new multimodal foundation model."
+          },
+          "text": "FLUX 3 is our new multimodal foundation model.",
+          "url": "https://bfl.ai/blog/flux-3"
+        }
+      ],
+      "note": {
+        "generatedAt": 1785298270438,
+        "model": "chatgpt-web",
+        "note": "Black Forest Labs 推出全新多模態基底模型 FLUX 3，旨在作為真實世界視覺智能的核心。傳統模型多半將圖像、影片與音訊分開處理，而 FLUX 3 基於 Self-Flow 架構，將多種模態整合於統一架構中同步訓練，透過跨模態的物理與因果約束（如聲音符合撞擊、運動符合質量），建立對真實世界的通用認知。\n\n在功能上，FLUX 3 Video 單次可生成最長 20 秒且具原生配音的高品質影片，並支援文字／圖像／影片轉影片、關鍵影格控制、Agent 化多鏡頭串聯及多語言對話等；此外，模型在複雜 Prompt 解析與文字渲染上也較前代 FLUX 大幅進步。\n\n除了內容創作，FLUX 3 的世界理解能力更延伸至動作預測領域。官方與 mimic robotics 合作開發 FLUX-mimic 影片動作模型，成功將基底模型應用於機器人精細操作，並已在 Audi 生產線進行實測。未來，Black Forest Labs 將透過 API、私有權重與開放權重（FLUX 3 Dev）陸續釋出相關能力，朝向結合感知、動作與語言預測的下一代全方位模型邁進。",
+        "provider": "chatgpt",
+        "url": "https://bfl.ai/blog/flux-3"
+      },
+      "mindmap": null
+    },
+    {
       "url": "https://blog.bytebytego.com/p/ep220-rag-vs-graph-rag-vs-agentic",
       "title": "EP220: RAG vs Graph RAG vs Agentic RAG",
       "tags": [
         "人工智慧",
         "系統設計",
-        "測試金字塔",
-        "API 安全",
+        "軟體工程",
+        "資訊安全",
         "RAG",
-        "Redis"
+        "記憶體快取"
       ],
       "entries": [
         {
@@ -4354,8 +5538,6 @@
         "人工智慧",
         "多模態模型",
         "文件解析",
-        "OCR",
-        "Benchmark",
         "模型評測"
       ],
       "entries": [
@@ -5190,7 +6372,6 @@
       "title": "GitHub - tt-a1i/archify: Turn any idea, plan, or codebase into a beautiful interactive diagram. An agent skill for Claude Code, Codex, and more. · GitHub",
       "tags": [
         "系統設計",
-        "軟體架構",
         "開發者指南",
         "圖表自動化",
         "人工智慧"
@@ -8758,7 +9939,7 @@
         "大型語言模型",
         "人工智慧對齊",
         "模型評測",
-        "強化學習",
+        "機器學習",
         "AI 安全"
       ],
       "entries": [
@@ -9546,7 +10727,6 @@
         "人工智慧對齊",
         "大型語言模型",
         "系統設計",
-        "推論優化",
         "機器學習"
       ],
       "entries": [
@@ -10278,6 +11458,217 @@
         "generatedAt": 1794303696448,
         "outline": "# 訓練中的模型自我改造\n- 研究背景\n  - 傳統架構固定\n  - 梯度下降的限制\n    - 捷徑學習\n    - 長度泛化不足\n  - Agent 參與訓練\n- 核心方法\n  - 機制介入\n    - 觀察隱藏狀態\n    - 虛擬梯度定位\n    - 錯誤樣本分群\n  - 產生程式層\n    - 候選程式評分\n    - 零值閘門插入\n    - 對照實驗篩選\n- 實驗一：Nanochat\n  - 插入三個程式層\n  - 驗證 Loss 下降\n- 實驗二：演化時機\n  - 擴展注意力範圍\n  - 比較插入時間\n    - 起始加入：55%\n    - 中途加入：72%\n- 實驗三：CLRS-Text\n  - 演算法任務\n  - 修補長度缺口\n  - 整體準確率達84%\n  - 探針定位內部數值\n- 實驗四：模型改進自身\n  - DeepSeek\n    - 讀取隱藏狀態\n    - 判斷答案正誤\n    - 重新生成答案\n    - 準確率達71%\n  - Qwen\n    - 自行撰寫策略\n    - 停止或重新推理\n    - 準確率達66%\n    - 額外推理成本\n- 未來方向與限制\n  - 可讀程式與對齊\n  - 介入工具仍不成熟\n  - 程式層效能優化\n  - 超越固定架構\n  - 遞迴自我改進",
         "title": "訓練中的模型自我改造"
+      }
+    },
+    {
+      "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "title": "The Organizational AI Gap - by Ethan Mollick",
+      "tags": [
+        "人工智慧",
+        "多智能體系統",
+        "AI 代理人",
+        "Organizational Design"
+      ],
+      "entries": [
+        {
+          "color": "#fff5b8",
+          "createdAt": 1796105573777,
+          "id": "hk-1796105573760-51554",
+          "note": "測試",
+          "range": {
+            "anchors": {
+              "createdAt": 1796105573760,
+              "end": {
+                "css": "div.container > div.single-post > div.pencraft.pc-display-contents > article.typography.newsletter-post > div.post-header > h1.post-title.published",
+                "textOffset": 25
+              },
+              "quote": {
+                "exact": "The Organizational AI Gap",
+                "prefix": "\n\n        \n\n        One Useful ThingUpgrade to paidTranslate",
+                "suffix": "Single-player AIs in a multiplayer worldEthan Mollick8 hours"
+              },
+              "start": {
+                "css": "div.container > div.single-post > div.pencraft.pc-display-contents > article.typography.newsletter-post > div.post-header > h1.post-title.published",
+                "textOffset": 0
+              },
+              "version": 1
+            },
+            "endOffset": 0,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/h3[1]",
+            "startOffset": 0,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/h1[1]/text()[1]",
+            "text": "The Organizational AI Gap"
+          },
+          "text": "The Organizational AI Gap",
+          "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap"
+        }
+      ],
+      "note": {
+        "context": "AI 已經讓少數員工的生產力大幅提升，卻沒有同步提升整間企業的生產力，反而引發部門衝突、權責混亂與管理問題。\n\n作者認為根本原因在於 AI 主要是為個人工作（Single-player）設計，而企業的價值來自多人協作（Multiplayer），兩者之間存在結構性落差。\n\n為了解決這個問題，作者提出四種組織導入模式，分別從團隊成員、共享技能、自主化工廠與組織作業系統切入，探討 AI 如何融入或重構企業。\n\n現有研究與實際案例顯示，AI 已具備一定的任務執行與自主協作能力，但仍不擅長理解人類組織中的權責、人際關係與文化，部分模式也仍處於探索階段。\n\n作者最後區分自動化（Automation）與產能擴張（Expansion），指出前者可以依靠個人完成，後者則需要組織共同改變。若無法解決多人協作問題，企業可能只能透過削減成本取得 AI 效益。",
+        "formatVersion": 2,
+        "generatedAt": 1796104982029,
+        "guideHighlights": [
+          {
+            "color": "#ece3fa",
+            "extra": "",
+            "kind": "passage",
+            "reason": "個別員工擁有 AI，不代表企業具備整體 AI 能力。\n=> 建立個人生產力與組織生產力之間的落差。",
+            "source": "",
+            "text": "Today, a company where 10,000 people each have a powerful AI simply has 10,000 private AI accounts. There is no organizational advantage.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "依 AI 的角色與組織變革程度建立分類框架。\n=> 提供理解四種多人協作模式的共同基礎。",
+            "source": "",
+            "text": "I think of these as AI as an entity and AI as a tool. The second dimension is whether the approach is sustaining or disruptive. A sustaining approach keeps roughly the organizational structure you already have. A disruptive one deeply changes the nature of the organization.",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "AI 能完成任務，卻不一定理解組織中的潛規則。\n=> 解釋為何強大的 AI 助手不一定是好的團隊成員。",
+            "source": "",
+            "text": "They can be very good at solving the stated task while missing the unstated social rules around it. They don’t really get the subtleties of hierarchy and who gets to decide what is done.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "AI 應具有團隊共同認可的角色與職責。\n=> 嘗試解決 AI 的權責、歸屬與信任問題。",
+            "source": "",
+            "text": "I do think there is a better version of this quadrant: an AI that belongs to the team, with a role the team has actually agreed on.",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "共享 Skills 能將組織知識融入個人的 AI 工作。\n=> 不改變組織架構，也能建立部分協作效益。",
+            "source": "",
+            "text": "Each use looks single-player, but it has multiplayer baked in as the skill library encourages the AI to do things in the way your organization prefers, presumably giving you a source of competitive advantage.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "Skills 需要由員工、實驗團隊與管理者共同治理。\n=> 說明共享知識庫本身也需要組織協作機制。",
+            "source": "",
+            "text": "The Crowd, the people doing the work, know which skills are worth writing. A Lab has to test them, cut them, and keep them current. Leadership has to decide what the library is for.",
+            "unavailable": false
+          },
+          {
+            "color": "#fff5b8",
+            "extra": "",
+            "kind": "passage",
+            "reason": "Skills 的長期價值可能轉向組織知識與文化。\n=> 模型能力提升後，企業專屬 Context 可能更加重要。",
+            "source": "",
+            "text": "I suspect that the durable value of skills will increasingly come from giving the AI guidance on how to work with an organizations systems and culture.",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "明確目標與驗收機制有助於多 Agent 協作。\n=> 解釋自主化工廠在特定任務中可行的原因。",
+            "source": "",
+            "text": "Agent swarms can be easier to coordinate when they share a clear objective and a way to test whether they have succeeded.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "透過任務分派、人類介入與全局監督建立分工。\n=> 補足自主 Agent 系統缺乏組織治理的問題。",
+            "source": "",
+            "text": "We already have delegators in agentic workflows: an agent orchestrates and delegates the work. We could also add a facilitator, whose job is to decide when to bring in a person. And we should add an auditor with an organizational point-of-view, something like a superego for the swarm, watching for bad behavior that only shows up across the whole system.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "將 AI 作為企業資訊流與工作分配的基礎設施。\n=> 從局部任務自動化延伸至整體組織重構。",
+            "source": "",
+            "text": "Everything in the company is wired into a few very smart models. Information flows up to leaders, instructions flow down, and the AI assigns work to people and builds the workflows.",
+            "unavailable": false
+          },
+          {
+            "color": "#fff5b8",
+            "extra": "",
+            "kind": "passage",
+            "reason": "擴大企業產能需要組織協調，而非個人效率。\n=> 區分降低人力成本與創造額外產值的不同條件。",
+            "source": "",
+            "text": "Expansion is a multiplayer problem. It takes coordination and organizational work, not brilliant individual action.",
+            "unavailable": false
+          },
+          {
+            "color": "#fff5b8",
+            "extra": "",
+            "kind": "passage",
+            "reason": "AI 自主工作的進步速度超過人機協作能力。\n=> 回到全文主線，指出組織 AI 落差尚未獲得解決。",
+            "source": "",
+            "text": "The agents are getting better at working without us faster than they are getting better at working with us, and the AI labs understand single-player work far better than multiplayer.",
+            "unavailable": false
+          }
+        ],
+        "guideTerms": [
+          {
+            "color": "#ffe6cc",
+            "explanation": "讓多人與 AI 在共同的組織環境中協作。\n例子：不同部門透過 AI 共享資訊並協調任務。\n在本文：核心問題，作者提出四種可能的實現模式。",
+            "kind": "term",
+            "reason": "讓多人與 AI 在共同的組織環境中協作。\n例子：不同部門透過 AI 共享資訊並協調任務。\n在本文：核心問題，作者提出四種可能的實現模式。",
+            "text": "multiplayer",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "explanation": "團隊共同掌握誰知道什麼、誰擅長什麼。\n例子：遇到法規問題時，知道應該詢問哪位同事。\n在本文：AI 團隊成員的理想定位，尚未充分驗證。",
+            "kind": "term",
+            "reason": "團隊共同掌握誰知道什麼、誰擅長什麼。\n例子：遇到法規問題時，知道應該詢問哪位同事。\n在本文：AI 團隊成員的理想定位，尚未充分驗證。",
+            "text": "transactive memory system",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "explanation": "由 AI Agents 自主完成整個工作任務。\n例子：多個 Agents 自行分工開發軟體。\n在本文：已有軟體開發案例，但適用範圍仍有限。",
+            "kind": "term",
+            "reason": "由 AI Agents 自主完成整個工作任務。\n例子：多個 Agents 自行分工開發軟體。\n在本文：已有軟體開發案例，但適用範圍仍有限。",
+            "text": "dark factory",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "explanation": "AI 主導工作，必要時主動尋求人類協助。\n例子：Agent 遇到權限問題時向主管取得核准。\n在本文：作者提出的協作模式，仍缺乏成熟實作。",
+            "kind": "term",
+            "reason": "AI 主導工作，必要時主動尋求人類協助。\n例子：Agent 遇到權限問題時向主管取得核准。\n在本文：作者提出的協作模式，仍缺乏成熟實作。",
+            "text": "twilight factory",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "explanation": "透過 AI 突破傳統管理者的資訊處理限制。\n例子：主管透過 AI 掌握各地工廠的營運異常。\n在本文：已有初步案例，但完整組織形態仍未知。",
+            "kind": "term",
+            "reason": "透過 AI 突破傳統管理者的資訊處理限制。\n例子：主管透過 AI 掌握各地工廠的營運異常。\n在本文：已有初步案例，但完整組織形態仍未知。",
+            "text": "infinite span of control",
+            "unavailable": false
+          }
+        ],
+        "model": "chatgpt-web",
+        "provider": "chatgpt",
+        "unlocatedHighlights": [],
+        "unlocatedTerms": [],
+        "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap"
+      },
+      "mindmap": {
+        "generatedAt": 1796104982050,
+        "outline": "# The Organizational AI Gap\n- 組織 AI 落差\n  - 個人生產力提升\n    - 小型高效率團隊\n    - 部門權責衝突\n  - 單人與多人模式\n    - 獨立 AI 帳號\n    - 缺乏組織效益\n- 四種 Multiplayer 模式\n  - 分類維度\n    - AI 的角色\n      - 工作參與者\n      - 共用基礎設施\n    - 組織變革程度\n      - 維持既有架構\n      - 重構組織架構\n  - AI 團隊成員\n    - 角色定位\n      - 權限與職責\n      - 團隊共同認可\n    - 社會互動限制\n      - 階級與潛規則\n      - 信任與忠誠\n    - 團隊共享記憶\n  - 共享 Skills\n    - 組織知識共享\n    - 技能庫治理\n      - Leadership\n      - Lab\n      - Crowd\n    - 模型能力提升\n      - 操作指令價值下降\n      - 組織文化價值提升\n  - 自主化工廠\n    - Dark Factory\n      - Agent 自主協作\n      - 明確目標與驗收\n    - Twilight Factory\n      - 人類專業知識\n      - 人類授權介入\n    - Agent 角色分工\n      - Delegator\n      - Facilitator\n      - Auditor\n  - 組織作業系統\n    - 整合企業資訊\n    - 資訊與指令流動\n    - 無限管理幅度\n    - 管理階層重構\n- Multiplayer 的挑戰\n  - 人際工作仍是弱點\n  - 企業取得 AI 效益\n    - Automation\n      - 個人即可執行\n      - 降低人力成本\n    - Expansion\n      - 需要組織協調\n      - 擴大企業產出\n  - 自主能力與協作落差\n    - 自主能力快速提升\n    - 人機協作發展落後",
+        "title": "The Organizational AI Gap"
       }
     },
     {

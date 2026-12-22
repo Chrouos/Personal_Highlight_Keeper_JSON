@@ -414,8 +414,8 @@
       "tags": [
         "即時語音",
         "開發者指南",
-        "語音轉文字",
-        "API 遷移",
+        "自然語言處理",
+        "軟體工程",
         "OpenAI API",
         "WebRTC"
       ],
@@ -819,7 +819,6 @@
       "title": "GitHub - tt-a1i/archify: Turn any idea, plan, or codebase into a beautiful interactive diagram. An agent skill for Claude Code, Codex, and more. · GitHub",
       "tags": [
         "系統設計",
-        "軟體架構",
         "開發者指南",
         "圖表自動化",
         "人工智慧"
