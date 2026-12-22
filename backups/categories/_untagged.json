@@ -36946,6 +36946,47 @@
       "mindmap": null
     },
     {
+      "url": "https://careers.qualcomm.com/careers/job/446722815661?hl=en",
+      "title": "專案分析師（助理）| 高通公司",
+      "tags": [],
+      "entries": [
+        {
+          "color": "#ece3fa",
+          "createdAt": 1797926256735,
+          "id": "hk-1797926256732-71536",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1797926256731,
+              "end": {
+                "css": "div#job-description-container > div.container-3Gm1a",
+                "textOffset": 656
+              },
+              "quote": {
+                "exact": "Power Automate",
+                "prefix": "timization and implement automation using AI tools, Python, ",
+                "suffix": ", and other digital solutions.業務流程自動化：識別工作流程最佳化的機會，並使用人工智慧工具"
+              },
+              "start": {
+                "css": "div#job-description-container > div.container-3Gm1a",
+                "textOffset": 642
+              },
+              "version": 1
+            },
+            "endOffset": 113,
+            "endXPath": "/html[1]/body[1]/div[4]/div[1]/main[1]/div[2]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/ul[1]/li[2]/text()[1]",
+            "startOffset": 99,
+            "startXPath": "/html[1]/body[1]/div[4]/div[1]/main[1]/div[2]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/ul[1]/li[2]/text()[1]",
+            "text": "Power Automate"
+          },
+          "text": "Power Automate",
+          "url": "https://careers.qualcomm.com/careers/job/446722815661?hl=en"
+        }
+      ],
+      "note": null,
+      "mindmap": null
+    },
+    {
       "url": "https://careers.tsmc.com/zh_TW/careers/JobDetail?jobId=517&source=104",
       "title": "Data Scientist Engineer",
       "tags": [],
