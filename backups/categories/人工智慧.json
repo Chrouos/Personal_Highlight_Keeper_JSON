@@ -5186,6 +5186,26 @@
       }
     },
     {
+      "url": "https://github.com/tt-a1i/archify",
+      "title": "GitHub - tt-a1i/archify: Turn any idea, plan, or codebase into a beautiful interactive diagram. An agent skill for Claude Code, Codex, and more. · GitHub",
+      "tags": [
+        "系統設計",
+        "軟體架構",
+        "開發者指南",
+        "圖表自動化",
+        "人工智慧"
+      ],
+      "entries": [],
+      "note": {
+        "generatedAt": 1788146585573,
+        "model": "chatgpt-web",
+        "note": "Archify 是一套專為 Cursor、Claude Code、Codex CLI 等 AI Agent 設計的 Node.js 架構圖渲染與驗證系統。傳統的 AI 繪圖往往面臨 layout 錯亂或直接產生無效 SVG 的問題，而 Archify 的核心運作機制是讓 Agent 先輸出帶有強型別的 JSON 中介表示式 (IR)，再透過確定性的編譯器將其轉換為互動式 HTML 或向量圖表。\n\n這套工具強調「真實性」與「嚴謹度」。在產出圖像前，系統會進行嚴格的原子化驗證，包含 Schema、版面配置與路徑間距檢查，若驗證失敗則會傳回結構化的修復憑證，引導 Agent 自動進行修正。除了支援系統架構、工作流程、時序圖、資料流與生命週期等五種圖表外，它還能比較程式碼合併前後的架構快照（Before/Delta/After），並精確顯示元件的增刪與路徑變更。整個系統不需連接實體基礎設施或綁定專案，使用者直接在 Agent 視窗中描述系統即可生成單一且包含互動功能的 HTML 檔案，極大地簡化了技術溝通與架構審查的流程。",
+        "provider": "chatgpt",
+        "url": "https://github.com/tt-a1i/archify"
+      },
+      "mindmap": null
+    },
+    {
       "url": "https://huggingface.co/blog/mistral-large4",
       "title": "Welcome Le Chonk: Mistral Large 4 on Hugging Face",
       "tags": [

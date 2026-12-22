@@ -13,7 +13,7 @@
     {
       "tag": "人工智慧",
       "file": "categories/人工智慧.json",
-      "pageCount": 18
+      "pageCount": 19
     },
     {
       "tag": "大型語言模型",
@@ -61,19 +61,19 @@
       "pageCount": 9
     },
     {
+      "tag": "AI 代理人",
+      "file": "categories/AI 代理人.json",
+      "pageCount": 7
+    },
+    {
       "tag": "自然語言處理",
       "file": "categories/自然語言處理.json",
       "pageCount": 7
     },
     {
-      "tag": "AI 代理人",
-      "file": "categories/AI 代理人.json",
-      "pageCount": 6
-    },
-    {
       "tag": "多智能體系統",
       "file": "categories/多智能體系統.json",
-      "pageCount": 5
+      "pageCount": 6
     },
     {
       "tag": "提示詞工程",
@@ -161,16 +161,6 @@
       "pageCount": 1
     },
     {
-      "tag": "AI",
-      "file": "categories/AI.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "AI代理人",
-      "file": "categories/AI代理人.json",
-      "pageCount": 1
-    },
-    {
       "tag": "API 安全",
       "file": "categories/API 安全.json",
       "pageCount": 1
@@ -228,11 +218,6 @@
     {
       "tag": "Meta",
       "file": "categories/Meta.json",
-      "pageCount": 1
-    },
-    {
-      "tag": "Multi-Agent System",
-      "file": "categories/Multi-Agent System.json",
       "pageCount": 1
     },
     {

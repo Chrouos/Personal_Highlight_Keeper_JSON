@@ -1,7 +1,7 @@
 {
   "type": "highlight-keeper-bulk",
   "version": 2,
-  "exportedAt": 1797906494216,
+  "exportedAt": 1797910759884,
   "pages": [
     {
       "url": "http://10.166.57.21:47194/workflow",
@@ -1958,7 +1958,7 @@
         "多媒體模型",
         "圖像生成",
         "隱形浮水印",
-        "AI代理人",
+        "AI 代理人",
         "Meta",
         "Muse Image"
       ],
@@ -60792,7 +60792,7 @@
         "軟體架構",
         "開發者指南",
         "圖表自動化",
-        "AI"
+        "人工智慧"
       ],
       "entries": [],
       "note": {
@@ -148057,7 +148057,7 @@
       "title": "The Organizational AI Gap - by Ethan Mollick",
       "tags": [
         "Organizational AI",
-        "Multi-Agent System",
+        "多智能體系統",
         "Agent Skills",
         "Human-AI Collaboration",
         "Organizational Design",
