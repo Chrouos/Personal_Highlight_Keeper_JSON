@@ -1,7 +1,7 @@
 {
   "type": "highlight-keeper-index",
   "version": 1,
-  "totalPages": 737,
+  "totalPages": 738,
   "fullBackup": "highlight-keeper.json",
   "categories": [
     {
@@ -16,6 +16,11 @@
       "pageCount": 18
     },
     {
+      "tag": "大型語言模型",
+      "file": "categories/大型語言模型.json",
+      "pageCount": 14
+    },
+    {
       "tag": "成本控制",
       "file": "categories/成本控制.json",
       "pageCount": 14
@@ -23,11 +28,6 @@
     {
       "tag": "多模態模型",
       "file": "categories/多模態模型.json",
-      "pageCount": 13
-    },
-    {
-      "tag": "大型語言模型",
-      "file": "categories/大型語言模型.json",
       "pageCount": 13
     },
     {
@@ -58,7 +58,7 @@
     {
       "tag": "模型評測",
       "file": "categories/模型評測.json",
-      "pageCount": 8
+      "pageCount": 9
     },
     {
       "tag": "自然語言處理",
@@ -71,8 +71,18 @@
       "pageCount": 6
     },
     {
+      "tag": "多智能體系統",
+      "file": "categories/多智能體系統.json",
+      "pageCount": 5
+    },
+    {
       "tag": "提示詞工程",
       "file": "categories/提示詞工程.json",
+      "pageCount": 5
+    },
+    {
+      "tag": "軟體工程",
+      "file": "categories/軟體工程.json",
       "pageCount": 5
     },
     {
@@ -86,8 +96,8 @@
       "pageCount": 4
     },
     {
-      "tag": "多智能體系統",
-      "file": "categories/多智能體系統.json",
+      "tag": "具身智能",
+      "file": "categories/具身智能.json",
       "pageCount": 4
     },
     {
@@ -106,9 +116,9 @@
       "pageCount": 4
     },
     {
-      "tag": "軟體工程",
-      "file": "categories/軟體工程.json",
-      "pageCount": 4
+      "tag": "AI 安全",
+      "file": "categories/AI 安全.json",
+      "pageCount": 3
     },
     {
       "tag": "Embedding",
@@ -119,16 +129,6 @@
       "tag": "OpenAI API",
       "file": "categories/OpenAI API.json",
       "pageCount": 3
-    },
-    {
-      "tag": "具身智能",
-      "file": "categories/具身智能.json",
-      "pageCount": 3
-    },
-    {
-      "tag": "AI 安全",
-      "file": "categories/AI 安全.json",
-      "pageCount": 2
     },
     {
       "tag": "即時語音",

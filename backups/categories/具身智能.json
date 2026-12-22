@@ -1228,6 +1228,786 @@
       }
     },
     {
+      "url": "https://openai.com/zh-Hant/index/voyager/",
+      "title": "OpenAI Voyager 正式登場 | OpenAI",
+      "tags": [
+        "大型語言模型",
+        "多智能體系統",
+        "具身智能",
+        "軟體工程",
+        "模型評測",
+        "AI 安全"
+      ],
+      "entries": [
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797905779806,
+          "id": "hk-1797905779739-36986",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1797905779739,
+              "end": {
+                "css": "section.group\\/component-group.\\@container > div.\\@container.w-full > div.col-span-full.grid > div.max-w-container.\\@container:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(2) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 30
+              },
+              "quote": {
+                "exact": "透過 Voyager 提供的第一個模型是 GPT-Ada",
+                "prefix": "Voyager 以迭代部署的原則為基礎。我們會運用從這些合作中學到的經驗，盡可能快速、安全地改進向所有人提供的模型。我們",
+                "suffix": "。雖然我們仍在探索 GPT-Ada 的能力，但它已在 OpenAI 內部帶來重大轉變。令我們驚訝的是，即使軟體已經過高度"
+              },
+              "start": {
+                "css": "section.group\\/component-group.\\@container > div.\\@container.w-full > div.col-span-full.grid > div.max-w-container.\\@container:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(2) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 2
+              },
+              "version": 1
+            },
+            "endOffset": 7,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[2]/p[1]/strong[1]/text()[1]",
+            "startOffset": 2,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[2]/p[1]/text()[1]",
+            "text": "透過 Voyager 提供的第一個模型是 GPT-Ada"
+          },
+          "text": "透過 Voyager 提供的第一個模型是 GPT-Ada",
+          "url": "https://openai.com/zh-Hant/index/voyager/"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797905792529,
+          "id": "hk-1797905792464-96889",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1797905792464,
+              "end": {
+                "css": "section#chip-design > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(2) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 28
+              },
+              "quote": {
+                "exact": "晶片設計能力是提升 AI 系統速度與效率最重要的關鍵之一",
+                "prefix": "程式最佳化動畫與遊戲開發機器人技術實體工程預測軟體工程安全性開放使用資訊你將發現什麼？01晶片設計從零開始打造突破性設計",
+                "suffix": "。我們先前曾展示⁠，模型如何協助改善我們第一款客製化推論晶片 Jalapeño，以及 AMD 的旗艦 GPU 與 CPU"
+              },
+              "start": {
+                "css": "section#chip-design > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(2) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 0
+              },
+              "version": 1
+            },
+            "endOffset": 28,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[1]/div[2]/div[2]/p[1]/text()[1]",
+            "startOffset": 0,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[1]/div[2]/div[2]/p[1]/text()[1]",
+            "text": "晶片設計能力是提升 AI 系統速度與效率最重要的關鍵之一"
+          },
+          "text": "晶片設計能力是提升 AI 系統速度與效率最重要的關鍵之一",
+          "url": "https://openai.com/zh-Hant/index/voyager/"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797905973349,
+          "id": "hk-ai-preview-1797905973349-43598",
+          "kind": "passage",
+          "note": "AI：前沿能力將依據使用情境逐步開放。\n=> 以實際應用經驗平衡技術創新與部署風險。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797905973348,
+              "end": {
+                "css": "section#safety > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(4) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 198
+              },
+              "quote": {
+                "exact": "我們將依據合作夥伴想解決的問題，針對特定使用情境授予存取權限。我們共同學到的經驗，將作為未來考量如何擴大開放這些能力的依據。",
+                "prefix": "系統的開發；而隨著 AI 在實體世界中承擔更複雜的任務，機器人技術與實體工程的進展，將要求越來越高的安全性與可靠性標準。",
+                "suffix": "請參閱系統說明卡⁠(在新視窗中開啟)，進一步了解我們的評估與防護措施。開放使用資訊許多最有條件將我們最先進 AI 付諸應"
+              },
+              "start": {
+                "css": "section#safety > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(4) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 136
+              },
+              "version": 1
+            },
+            "endOffset": 198,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[8]/div[2]/div[4]/p[1]/text()[1]",
+            "startOffset": 136,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[8]/div[2]/div[4]/p[1]/text()[1]",
+            "text": "我們將依據合作夥伴想解決的問題，針對特定使用情境授予存取權限。我們共同學到的經驗，將作為未來考量如何擴大開放這些能力的依據。"
+          },
+          "text": "我們將依據合作夥伴想解決的問題，針對特定使用情境授予存取權限。我們共同學到的經驗，將作為未來考量如何擴大開放這些能力的依據。",
+          "url": "https://openai.com/zh-Hant/index/voyager/"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1797905973350,
+          "id": "hk-ai-preview-1797905973350-34523",
+          "kind": "passage",
+          "note": "AI：透過大規模平行協作完成複雜軟體開發。\n=> 開發時間縮短，但仍需要大量運算資源。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797905973349,
+              "end": {
+                "css": "section#software-engineering > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(11) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0 > a.transition.ease-curve-a",
+                "textOffset": 9
+              },
+              "quote": {
+                "exact": "在兩天內，每次約 70 個 GPT-Ada 智慧體共同協作，累計投入超過 3,000 個智慧體小時，建構了 jillclimb",
+                "prefix": "Voyager 模型在每一輪建構的內容。我們分享這些紀錄，是希望讓大家了解，只需多麼少量的引導，就能打造出可運作的引擎。",
+                "suffix": "⁠(在新視窗中開啟)，同時平均使用約 270 個 CPU 與超過 1 TiB 的 RAM。工作節點累計使用超過 12,0"
+              },
+              "start": {
+                "css": "div.relative.mt-3 > div.flex.w-full > div.grow > div.text-copy-secondary.text-caption > div.prose.prose-caption > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 84
+              },
+              "version": 1
+            },
+            "endOffset": 9,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[7]/div[2]/div[11]/p[1]/a[1]/text()[1]",
+            "startOffset": 84,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[7]/div[2]/figure[1]/div[1]/div[1]/figcaption[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]/text()[1]",
+            "text": "在兩天內，每次約 70 個 GPT-Ada 智慧體共同協作，累計投入超過 3,000 個智慧體小時，建構了 jillclimb"
+          },
+          "text": "在兩天內，每次約 70 個 GPT-Ada 智慧體共同協作，累計投入超過 3,000 個智慧體小時，建構了 jillclimb",
+          "url": "https://openai.com/zh-Hant/index/voyager/"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1797905973350,
+          "id": "hk-ai-preview-1797905973350-77005",
+          "kind": "passage",
+          "note": "AI：工程師負責設定架構、限制與驗收標準。\n=> 人類角色轉向規格制定與品質驗證。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797905973350,
+              "end": {
+                "css": "section#software-engineering > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(10) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 50
+              },
+              "quote": {
+                "exact": "工程師制定了初始設計、選擇測試，並要求引擎只能使用安全 Rust，不得使用標準函式庫或外部相依套件。",
+                "prefix": "，以降低防範惡意 JS 的成本；二是在任意暫停點建立執行階段狀態的快照，並進行細粒度的版本管理，以免需要重新產生程式碼。",
+                "suffix": "智慧體使用 GPT-Ada 分工合作、建構引擎並執行測試，期間只需工程師偶爾提供引導。工程師僅以 88 則訊息、共 2,"
+              },
+              "start": {
+                "css": "section#software-engineering > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(9) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 100
+              },
+              "version": 1
+            },
+            "endOffset": 50,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[7]/div[2]/div[10]/p[1]/text()[1]",
+            "startOffset": 100,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[7]/div[2]/div[9]/p[1]/text()[1]",
+            "text": "工程師制定了初始設計、選擇測試，並要求引擎只能使用安全 Rust，不得使用標準函式庫或外部相依套件。"
+          },
+          "text": "工程師制定了初始設計、選擇測試，並要求引擎只能使用安全 Rust，不得使用標準函式庫或外部相依套件。",
+          "url": "https://openai.com/zh-Hant/index/voyager/"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1797905973351,
+          "id": "hk-ai-preview-1797905973350-40460",
+          "kind": "term",
+          "note": "AI：讓模型透過撰寫程式來操作及組合工具。\n例子：使用 JavaScript 呼叫多個 API 並處理結果。\n在本文：自行開發 JavaScript 引擎的主要應用背景。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797905973350,
+              "end": {
+                "css": "section#software-engineering > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(5) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0 > a.transition.ease-curve-a",
+                "textOffset": 7
+              },
+              "quote": {
+                "exact": "程式化工具呼叫",
+                "prefix": "體，打造複雜系統。為何嘗試完全客製化的解決方案在我們的產品中，模型可以撰寫 JavaScript 來呼叫工具。這通常稱為",
+                "suffix": "⁠(在新視窗中開啟)或程式碼模式。我們自 3 月起提供這項功能，並從 GPT-5.6 起將其設為模型的預設模式。雖然這對"
+              },
+              "start": {
+                "css": "section#software-engineering > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(5) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 37
+              },
+              "version": 1
+            },
+            "endOffset": 7,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[7]/div[2]/div[5]/p[1]/a[1]/text()[1]",
+            "startOffset": 37,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[7]/div[2]/div[5]/p[1]/text()[1]",
+            "text": "程式化工具呼叫"
+          },
+          "text": "程式化工具呼叫",
+          "url": "https://openai.com/zh-Hant/index/voyager/"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1797905973351,
+          "id": "hk-ai-preview-1797905973351-33694",
+          "kind": "term",
+          "note": "AI：衡量預測機率與實際結果差異的指標。\n例子：預測下雨機率 90%，結果沒下雨，誤差較大。\n在本文：用於評估模型的事件機率預測能力。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797905973351,
+              "end": {
+                "css": "div.relative.mt-3 > div.flex.w-full > div.grow > div.text-copy-secondary.text-caption > div.prose.prose-caption > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 13
+              },
+              "quote": {
+                "exact": "Brier 分數",
+                "prefix": "界使用者特別肯定 GPT-Ada 在開放式研究問題上的能力：它能自主提出新穎且具影響力的想法，並持續深入探索。我們使用 ",
+                "suffix": "衡量預測誤差，將預測機率與實際結果相比，並對信心十足卻預測錯誤的情況給予更重的懲罰。07軟體工程協調智慧體，依規格打造宏"
+              },
+              "start": {
+                "css": "div.relative.mt-3 > div.flex.w-full > div.grow > div.text-copy-secondary.text-caption > div.prose.prose-caption > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 5
+              },
+              "version": 1
+            },
+            "endOffset": 13,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[6]/div[2]/figure[1]/div[1]/div[1]/figcaption[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]/text()[1]",
+            "startOffset": 5,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[6]/div[2]/figure[1]/div[1]/div[1]/figcaption[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]/text()[1]",
+            "text": "Brier 分數"
+          },
+          "text": "Brier 分數",
+          "url": "https://openai.com/zh-Hant/index/voyager/"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1797905973351,
+          "id": "hk-ai-preview-1797905973351-1966",
+          "kind": "passage",
+          "note": "AI：候選模型能更準確地估計事件發生機率。\n=> AI 的價值也包含提供更可靠的決策依據。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797905973351,
+              "end": {
+                "css": "section#trading > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(4) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 93
+              },
+              "quote": {
+                "exact": "在使用 ForecastBench 的 824 道問題進行的回測中，Voyager 的一個候選模型，相較於人類與自動化系統共同參與的預測市場和預測社群共識，將預測誤差降低了 14.5%。",
+                "prefix": "空公司是否調整航線，或製造商保留多少庫存。即使這些估計只有小幅改善，累積到企業數以千計的決策上，也能創造可觀的經濟價值。",
+                "suffix": "這些問題來自九輪 ForecastBench 測試，舉行時間均晚於全部五個模型的知識截止日期，因此排除了模型記住答案的風"
+              },
+              "start": {
+                "css": "section#trading > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(3) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 111
+              },
+              "version": 1
+            },
+            "endOffset": 93,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[6]/div[2]/div[4]/p[1]/text()[1]",
+            "startOffset": 111,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[6]/div[2]/div[3]/p[1]/text()[1]",
+            "text": "在使用 ForecastBench 的 824 道問題進行的回測中，Voyager 的一個候選模型，相較於人類與自動化系統共同參與的預測市場和預測社群共識，將預測誤差降低了 14.5%。"
+          },
+          "text": "在使用 ForecastBench 的 824 道問題進行的回測中，Voyager 的一個候選模型，相較於人類與自動化系統共同參與的預測市場和預測社群共識，將預測誤差降低了 14.5%。",
+          "url": "https://openai.com/zh-Hant/index/voyager/"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1797905973352,
+          "id": "hk-ai-preview-1797905973352-98417",
+          "kind": "passage",
+          "note": "AI：AI 可結合設計與物理模擬探索工程改良方案。\n=> 顯示研發潛力，但尚非實車驗證結果。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797905973351,
+              "end": {
+                "css": "section#physical-engineering > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(4) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 171
+              },
+              "quote": {
+                "exact": "在與 Mazda 的合作中，Voyager 的一個候選模型找到了一項設計，讓 CX-5 在模擬中的風阻降低 9.3%。",
+                "prefix": "⁠中所強調的，我們的模型現在能結合工程設計、模擬與智慧體協調，同時探索數十個迭代版本，並確保變更符合真實世界的物理原理。",
+                "suffix": "Diode 的 PCB Gym 基準測試⁠(在新視窗中開啟)用於測試電路板元件配置與佈線；在其中最困難的問題上，GPT-"
+              },
+              "start": {
+                "css": "section#physical-engineering > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(4) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 112
+              },
+              "version": 1
+            },
+            "endOffset": 118,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[5]/div[2]/div[4]/p[1]/text()[2]",
+            "startOffset": 59,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[5]/div[2]/div[4]/p[1]/text()[2]",
+            "text": "在與 Mazda 的合作中，Voyager 的一個候選模型找到了一項設計，讓 CX-5 在模擬中的風阻降低 9.3%。"
+          },
+          "text": "在與 Mazda 的合作中，Voyager 的一個候選模型找到了一項設計，讓 CX-5 在模擬中的風阻降低 9.3%。",
+          "url": "https://openai.com/zh-Hant/index/voyager/"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1797905973352,
+          "id": "hk-ai-preview-1797905973352-72951",
+          "kind": "passage",
+          "note": "AI：實體世界的自主操作仍存在安全與可靠性問題。\n=> 能力提升不代表已經適合全面部署。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797905973352,
+              "end": {
+                "css": "section#robotics > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(13) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 52
+              },
+              "quote": {
+                "exact": "對於模型能力如何應用於機器人技術，我們的理解仍處於早期階段。這項工作將需要大幅提高安全性與可靠性的標準。",
+                "prefix": "快讓複雜系統上線運作，還是希望在機器人遇到陌生物件或情境時，使用我們的即時機器人 API 加以控制，我們都期待與你合作。",
+                "suffix": "確保這些系統安全行動、符合人類意圖，並在既定限制內運作，將持續是我們工作的核心。05實體工程拓展工程師的創造能力我們相信"
+              },
+              "start": {
+                "css": "section#robotics > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(12) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 110
+              },
+              "version": 1
+            },
+            "endOffset": 52,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[4]/div[2]/div[13]/p[1]/text()[1]",
+            "startOffset": 110,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[4]/div[2]/div[12]/p[1]/text()[1]",
+            "text": "對於模型能力如何應用於機器人技術，我們的理解仍處於早期階段。這項工作將需要大幅提高安全性與可靠性的標準。"
+          },
+          "text": "對於模型能力如何應用於機器人技術，我們的理解仍處於早期階段。這項工作將需要大幅提高安全性與可靠性的標準。",
+          "url": "https://openai.com/zh-Hant/index/voyager/"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1797905973352,
+          "id": "hk-ai-preview-1797905973352-26300",
+          "kind": "passage",
+          "note": "AI：機器人透過模擬、實作與回饋反覆修正動作。\n=> 展示 AI 在實體環境中進行迭代實驗的能力。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797905973352,
+              "end": {
+                "css": "section#robotics > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(10) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 90
+              },
+              "quote": {
+                "exact": "在每次演奏之間，模型先在模擬環境中測試不同的手部動作，再到鋼琴上嘗試。在其中一個樂段，機器人從 59 個音符中錯了 12 個，進步到全部 59 個都彈對，所花時間不到 20 分鐘。",
+                "prefix": "方影片中，我們的一位研究人員協助機器人練習 Tchaikovsky 的《糖梅仙子之舞》，像鋼琴老師指導學生一樣給予回饋。",
+                "suffix": "你的瀏覽器不支援影片標籤。00:00這種從回饋中學習、並在實體世界中進行實驗的能力，可能為科學與工程帶來的影響，讓我們格"
+              },
+              "start": {
+                "css": "section#robotics > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(9) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 89
+              },
+              "version": 1
+            },
+            "endOffset": 90,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[4]/div[2]/div[10]/p[1]/text()[1]",
+            "startOffset": 89,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[4]/div[2]/div[9]/p[1]/text()[1]",
+            "text": "在每次演奏之間，模型先在模擬環境中測試不同的手部動作，再到鋼琴上嘗試。在其中一個樂段，機器人從 59 個音符中錯了 12 個，進步到全部 59 個都彈對，所花時間不到 20 分鐘。"
+          },
+          "text": "在每次演奏之間，模型先在模擬環境中測試不同的手部動作，再到鋼琴上嘗試。在其中一個樂段，機器人從 59 個音符中錯了 12 個，進步到全部 59 個都彈對，所花時間不到 20 分鐘。",
+          "url": "https://openai.com/zh-Hant/index/voyager/"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1797905973353,
+          "id": "hk-ai-preview-1797905973353-37565",
+          "kind": "passage",
+          "note": "AI：模型產出的不是只有影片，而是可修改的場景。\n=> 生成結果可以直接融入既有動畫製作流程。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797905973352,
+              "end": {
+                "css": "section#animation-and-game-development > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(6) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 40
+              },
+              "quote": {
+                "exact": "而且，由於底層場景可完全編輯，動畫師可以改變車外天氣，同時保留場景其餘部分不變。",
+                "prefix": "在安全帽面罩上移動。全部 12 條音軌都完全由程式碼生成。雨滴打在擋風玻璃上的聲音，正是來自畫面中被雨刷掃開的那些水滴。",
+                "suffix": "比較駕駛沿賽道行駛時，拉力賽車駕駛艙的線框網格與最終算圖。網格最終算圖拉力賽車行駛於濕滑林間道路的 3D 線框模型與完成"
+              },
+              "start": {
+                "css": "section#animation-and-game-development > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(5) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 97
+              },
+              "version": 1
+            },
+            "endOffset": 40,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[3]/div[2]/div[6]/p[1]/text()[1]",
+            "startOffset": 97,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[3]/div[2]/div[5]/p[1]/text()[1]",
+            "text": "而且，由於底層場景可完全編輯，動畫師可以改變車外天氣，同時保留場景其餘部分不變。"
+          },
+          "text": "而且，由於底層場景可完全編輯，動畫師可以改變車外天氣，同時保留場景其餘部分不變。",
+          "url": "https://openai.com/zh-Hant/index/voyager/"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1797905973353,
+          "id": "hk-ai-preview-1797905973353-5218",
+          "kind": "passage",
+          "note": "AI：軟體最佳化可能大幅降低推論硬體成本。\n=> 最大潛在降幅為 72%，但取決於生成速度要求。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797905973353,
+              "end": {
+                "css": "section#kernel-optimization > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(5) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 85
+              },
+              "quote": {
+                "exact": "經 SemiAnalysis 驗證的基準測試顯示，視目標生成速度而定，GPT-Ada 的軟體可能將處理相同流量所需的硬體支出，從 1 億美元降至最低 2,800 萬美元。",
+                "prefix": "程式碼的執行速度。模型接著協調一組智慧體平行進行實驗，重寫 GPU 核心程式，並改變它們在各個 GPU 之間的排程方式。",
+                "suffix": "資料來源：SemiAnalysis在 AMD GPU 上，我們模型撰寫的 MI355x 程式碼，以每美元效能衡量，優於外"
+              },
+              "start": {
+                "css": "section#kernel-optimization > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(4) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 122
+              },
+              "version": 1
+            },
+            "endOffset": 85,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[2]/div[2]/div[5]/p[1]/text()[1]",
+            "startOffset": 122,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[2]/div[2]/div[4]/p[1]/text()[1]",
+            "text": "經 SemiAnalysis 驗證的基準測試顯示，視目標生成速度而定，GPT-Ada 的軟體可能將處理相同流量所需的硬體支出，從 1 億美元降至最低 2,800 萬美元。"
+          },
+          "text": "經 SemiAnalysis 驗證的基準測試顯示，視目標生成速度而定，GPT-Ada 的軟體可能將處理相同流量所需的硬體支出，從 1 億美元降至最低 2,800 萬美元。",
+          "url": "https://openai.com/zh-Hant/index/voyager/"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1797905973353,
+          "id": "hk-ai-preview-1797905973353-44478",
+          "kind": "passage",
+          "note": "AI：讓多個智慧體平行探索底層運算最佳化方案。\n=> 不必更換硬體，也可能提升既有運算資源的效率。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797905973353,
+              "end": {
+                "css": "section#kernel-optimization > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(4) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 122
+              },
+              "quote": {
+                "exact": "模型接著協調一組智慧體平行進行實驗，重寫 GPU 核心程式，並改變它們在各個 GPU 之間的排程方式。",
+                "prefix": "位工程師讓 Codex 取得 GPU 存取權限，並提供簡單的提示詞，要求它在維持模型品質的同時加快現有程式碼的執行速度。",
+                "suffix": "經 SemiAnalysis 驗證的基準測試顯示，視目標生成速度而定，GPT-Ada 的軟體可能將處理相同流量所需的硬體"
+              },
+              "start": {
+                "css": "section#kernel-optimization > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(4) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 71
+              },
+              "version": 1
+            },
+            "endOffset": 122,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[2]/div[2]/div[4]/p[1]/text()[1]",
+            "startOffset": 71,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[2]/div[2]/div[4]/p[1]/text()[1]",
+            "text": "模型接著協調一組智慧體平行進行實驗，重寫 GPU 核心程式，並改變它們在各個 GPU 之間的排程方式。"
+          },
+          "text": "模型接著協調一組智慧體平行進行實驗，重寫 GPU 核心程式，並改變它們在各個 GPU 之間的排程方式。",
+          "url": "https://openai.com/zh-Hant/index/voyager/"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1797905973354,
+          "id": "hk-ai-preview-1797905973353-89818",
+          "kind": "passage",
+          "note": "AI：新模型在 CPU 設計最佳化上取得顯著進展。\n=> 效能來自模擬估算，尚非實體晶片量測結果。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797905973353,
+              "end": {
+                "css": "section#chip-design > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(6) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 144
+              },
+              "quote": {
+                "exact": "我們模型通過測試的設計，其平均估計吞吐量達到參考核心的 5.0 倍。相較之下，GPT-6.3 Astra 通過測試的設計平均為 2.1 倍，GPT-6.2 Astra 則為 1.6 倍。",
+                "prefix": "並通過記憶體測試。為估算以每秒指令數衡量的吞吐量，我們將各設計在模擬中每個時脈週期完成的指令數，乘以其估計最高時脈速度。",
+                "suffix": "我們計算了所有通過測試設計的平均估計吞吐量，並對所有具有使用量資料的嘗試進行 Token 數加權計算。GDPx 基準測試"
+              },
+              "start": {
+                "css": "section#chip-design > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(6) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 51
+              },
+              "version": 1
+            },
+            "endOffset": 144,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[1]/div[2]/div[6]/p[1]/text()[1]",
+            "startOffset": 51,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[1]/div[2]/div[6]/p[1]/text()[1]",
+            "text": "我們模型通過測試的設計，其平均估計吞吐量達到參考核心的 5.0 倍。相較之下，GPT-6.3 Astra 通過測試的設計平均為 2.1 倍，GPT-6.2 Astra 則為 1.6 倍。"
+          },
+          "text": "我們模型通過測試的設計，其平均估計吞吐量達到參考核心的 5.0 倍。相較之下，GPT-6.3 Astra 通過測試的設計平均為 2.1 倍，GPT-6.2 Astra 則為 1.6 倍。",
+          "url": "https://openai.com/zh-Hant/index/voyager/"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1797905973354,
+          "id": "hk-ai-preview-1797905973354-25844",
+          "kind": "term",
+          "note": "AI：一種開放標準的處理器指令集架構。\n例子：工程師可依相同指令集設計不同 CPU。\n在本文：用於驗證 AI 自主設計 CPU 的能力。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797905973354,
+              "end": {
+                "css": "h3#designing-an-out-of-order-risc-v-cpu-core-from-scratch",
+                "textOffset": 18
+              },
+              "quote": {
+                "exact": "RISC-V",
+                "prefix": "們使用 GPT-Ada 取得的最新成果顯示，AI 從零開始設計日益複雜晶片的能力，已來到轉捩點。從零開始設計亂序執行的 ",
+                "suffix": " CPU 核心在複雜的專有晶片設計工作中，GPT-Ada 解決了早期模型能力所不及的問題。為了呈現這項進展，我們擴充了先"
+              },
+              "start": {
+                "css": "h3#designing-an-out-of-order-risc-v-cpu-core-from-scratch",
+                "textOffset": 12
+              },
+              "version": 1
+            },
+            "endOffset": 18,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[1]/div[2]/div[3]/h3[1]/text()[1]",
+            "startOffset": 12,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[1]/div[2]/div[3]/h3[1]/text()[1]",
+            "text": "RISC-V"
+          },
+          "text": "RISC-V",
+          "url": "https://openai.com/zh-Hant/index/voyager/"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1797905973355,
+          "id": "hk-ai-preview-1797905973355-37607",
+          "kind": "term",
+          "note": "AI：此處指交由 GPU 執行的運算程式（Kernel）。\n例子：神經網路中的矩陣乘法運算。\n在本文：GPT-Ada 透過改寫程式提升 GPU 效率。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797905973354,
+              "end": {
+                "css": "div#visual-tour-cards > ul.grid.grid-cols-2 > li.pdrLoW_card.\\@lg\\:col-span-4:nth-of-type(2) > div.px-3.pt-3 > h3.text-h5.\\@max-sm\\:text-base\\/5 > a.transition.ease-curve-a",
+                "textOffset": 4
+              },
+              "quote": {
+                "exact": "核心程式",
+                "prefix": "Voyager 模型能做什麼？Play visual tourVisual tourClose tour01晶片設計02",
+                "suffix": "最佳化03動畫與遊戲開發04機器人技術05實體工程06預測07軟體工程晶片設計核心程式最佳化動畫與遊戲開發機器人技術實體"
+              },
+              "start": {
+                "css": "div#visual-tour-cards > ul.grid.grid-cols-2 > li.pdrLoW_card.\\@lg\\:col-span-4:nth-of-type(2) > span.relative.grid > span.absolute.inset-s-3",
+                "textOffset": 2
+              },
+              "version": 1
+            },
+            "endOffset": 4,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/section[2]/div[3]/ul[1]/li[2]/div[1]/h3[1]/a[1]/text()[1]",
+            "startOffset": 2,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/section[2]/div[3]/ul[1]/li[2]/span[1]/span[1]/text()[1]",
+            "text": "核心程式"
+          },
+          "text": "核心程式",
+          "url": "https://openai.com/zh-Hant/index/voyager/"
+        },
+        {
+          "color": "#ece3fa",
+          "createdAt": 1797905973356,
+          "id": "hk-ai-preview-1797905973355-8067",
+          "kind": "passage",
+          "note": "AI：透過真實合作場域取得模型改進所需的回饋。\n=> Voyager 同時是應用計畫與模型研發機制。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797905973355,
+              "end": {
+                "css": "section.group\\/component-group.\\@container > div.\\@container.w-full > div.col-span-full.grid > div.max-w-container.\\@container:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2 > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 172
+              },
+              "quote": {
+                "exact": "Voyager 以迭代部署的原則為基礎。我們會運用從這些合作中學到的經驗，盡可能快速、安全地改進向所有人提供的模型。",
+                "prefix": "重要的專案中取得突破性成果，我們將讓他們使用新興 AI 能力，並攜手開發全新能力，其中有些可能是個別合作關係專屬的成果。",
+                "suffix": "我們透過 Voyager 提供的第一個模型是 GPT-Ada。雖然我們仍在探索 GPT-Ada 的能力，但它已在 Ope"
+              },
+              "start": {
+                "css": "section.group\\/component-group.\\@container > div.\\@container.w-full > div.col-span-full.grid > div.max-w-container.\\@container:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2 > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 114
+              },
+              "version": 1
+            },
+            "endOffset": 172,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/p[1]/text()[1]",
+            "startOffset": 114,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/p[1]/text()[1]",
+            "text": "Voyager 以迭代部署的原則為基礎。我們會運用從這些合作中學到的經驗，盡可能快速、安全地改進向所有人提供的模型。"
+          },
+          "text": "Voyager 以迭代部署的原則為基礎。我們會運用從這些合作中學到的經驗，盡可能快速、安全地改進向所有人提供的模型。",
+          "url": "https://openai.com/zh-Hant/index/voyager/"
+        }
+      ],
+      "note": {
+        "context": "核心觀點：OpenAI 透過 Voyager 將前沿模型導入真實的科研與工程場域，探索 AI 從輔助人類工作走向自主設計、實驗與最佳化的能力。\n\n1. Voyager 是合作計畫，而非單純的模型發布\n企業與研究機構可以提前使用前沿模型，或與 OpenAI 共同開發特定能力。\nOpenAI 再利用實際部署經驗改進模型及安全措施。\n\n2. AI 開始突破既有工程效能\n晶片設計：GPT-Ada 通過測試的 CPU 設計，平均估計吞吐量達參考核心的 5 倍。\n核心程式最佳化：透過多智慧體平行實驗，提升既有 GPU 的推論效率。\n實體工程：結合工程設計與物理模擬，使 Mazda CX-5 的模擬風阻降低 9.3%。\n\n3. 從生成內容走向自主實驗\n動畫與遊戲：直接建立可編輯的 3D 場景、物理模擬與遊戲機制。\n機器人：觀察環境、接收回饋並反覆修正動作。\n預測：候選模型在 824 道問題的回測中，相較市場與社群共識降低 14.5% 的預測誤差。\n\n4. 自主協作能力與部署限制\nGPT-Ada 協調約 70 個並行智慧體，在兩天內建構 JavaScript 引擎，但消耗大量運算資源。\n由於模型具備更強的資安及 AI 自我改進能力，OpenAI 將採取有限開放與迭代部署。\n\n延伸解讀：AI 正從執行單一任務的工具，逐漸轉變為能協調資源、提出方案、執行實驗並驗證結果的研發系統。",
+        "formatVersion": 2,
+        "generatedAt": 1797905973438,
+        "guideHighlights": [
+          {
+            "color": "#ece3fa",
+            "extra": "",
+            "kind": "passage",
+            "reason": "透過真實合作場域取得模型改進所需的回饋。\n=> Voyager 同時是應用計畫與模型研發機制。",
+            "source": "",
+            "text": "Voyager 以迭代部署的原則為基礎。我們會運用從這些合作中學到的經驗，盡可能快速、安全地改進向所有人提供的模型。",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "新模型在 CPU 設計最佳化上取得顯著進展。\n=> 效能來自模擬估算，尚非實體晶片量測結果。",
+            "source": "",
+            "text": "我們模型通過測試的設計，其平均估計吞吐量達到參考核心的 5.0 倍。相較之下，GPT-6.3 Astra 通過測試的設計平均為 2.1 倍，GPT-6.2 Astra 則為 1.6 倍。",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "讓多個智慧體平行探索底層運算最佳化方案。\n=> 不必更換硬體，也可能提升既有運算資源的效率。",
+            "source": "",
+            "text": "模型接著協調一組智慧體平行進行實驗，重寫 GPU 核心程式，並改變它們在各個 GPU 之間的排程方式。",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "軟體最佳化可能大幅降低推論硬體成本。\n=> 最大潛在降幅為 72%，但取決於生成速度要求。",
+            "source": "",
+            "text": "經 SemiAnalysis 驗證的基準測試顯示，視目標生成速度而定，GPT-Ada 的軟體可能將處理相同流量所需的硬體支出，從 1 億美元降至最低 2,800 萬美元。",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "模型產出的不是只有影片，而是可修改的場景。\n=> 生成結果可以直接融入既有動畫製作流程。",
+            "source": "",
+            "text": "而且，由於底層場景可完全編輯，動畫師可以改變車外天氣，同時保留場景其餘部分不變。",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "機器人透過模擬、實作與回饋反覆修正動作。\n=> 展示 AI 在實體環境中進行迭代實驗的能力。",
+            "source": "",
+            "text": "在每次演奏之間，模型先在模擬環境中測試不同的手部動作，再到鋼琴上嘗試。在其中一個樂段，機器人從 59 個音符中錯了 12 個，進步到全部 59 個都彈對，所花時間不到 20 分鐘。",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "AI 可結合設計與物理模擬探索工程改良方案。\n=> 顯示研發潛力，但尚非實車驗證結果。",
+            "source": "",
+            "text": "在與 Mazda 的合作中，Voyager 的一個候選模型找到了一項設計，讓 CX-5 在模擬中的風阻降低 9.3%。",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "候選模型能更準確地估計事件發生機率。\n=> AI 的價值也包含提供更可靠的決策依據。",
+            "source": "",
+            "text": "在使用 ForecastBench 的 824 道問題進行的回測中，Voyager 的一個候選模型，相較於人類與自動化系統共同參與的預測市場和預測社群共識，將預測誤差降低了 14.5%。",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "工程師負責設定架構、限制與驗收標準。\n=> 人類角色轉向規格制定與品質驗證。",
+            "source": "",
+            "text": "工程師制定了初始設計、選擇測試，並要求引擎只能使用安全 Rust，不得使用標準函式庫或外部相依套件。",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "透過大規模平行協作完成複雜軟體開發。\n=> 開發時間縮短，但仍需要大量運算資源。",
+            "source": "",
+            "text": "在兩天內，每次約 70 個 GPT-Ada 智慧體共同協作，累計投入超過 3,000 個智慧體小時，建構了 jillclimb",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "實體世界的自主操作仍存在安全與可靠性問題。\n=> 能力提升不代表已經適合全面部署。",
+            "source": "",
+            "text": "對於模型能力如何應用於機器人技術，我們的理解仍處於早期階段。這項工作將需要大幅提高安全性與可靠性的標準。",
+            "unavailable": false
+          },
+          {
+            "color": "#fff5b8",
+            "extra": "",
+            "kind": "passage",
+            "reason": "前沿能力將依據使用情境逐步開放。\n=> 以實際應用經驗平衡技術創新與部署風險。",
+            "source": "",
+            "text": "我們將依據合作夥伴想解決的問題，針對特定使用情境授予存取權限。我們共同學到的經驗，將作為未來考量如何擴大開放這些能力的依據。",
+            "unavailable": false
+          }
+        ],
+        "guideTerms": [
+          {
+            "color": "#dfeefc",
+            "covered": true,
+            "explanation": "分階段開放技術，依實際回饋持續改進。\n例子：先提供少數企業使用，再逐步擴大開放。\n在本文：Voyager 的模型部署與風險管理原則。",
+            "kind": "term",
+            "reason": "分階段開放技術，依實際回饋持續改進。\n例子：先提供少數企業使用，再逐步擴大開放。\n在本文：Voyager 的模型部署與風險管理原則。",
+            "text": "迭代部署",
+            "unavailable": true
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "一種開放標準的處理器指令集架構。\n例子：工程師可依相同指令集設計不同 CPU。\n在本文：用於驗證 AI 自主設計 CPU 的能力。",
+            "kind": "term",
+            "reason": "一種開放標準的處理器指令集架構。\n例子：工程師可依相同指令集設計不同 CPU。\n在本文：用於驗證 AI 自主設計 CPU 的能力。",
+            "text": "RISC-V",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "此處指交由 GPU 執行的運算程式（Kernel）。\n例子：神經網路中的矩陣乘法運算。\n在本文：GPT-Ada 透過改寫程式提升 GPU 效率。",
+            "kind": "term",
+            "reason": "此處指交由 GPU 執行的運算程式（Kernel）。\n例子：神經網路中的矩陣乘法運算。\n在本文：GPT-Ada 透過改寫程式提升 GPU 效率。",
+            "text": "核心程式",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "衡量預測機率與實際結果差異的指標。\n例子：預測下雨機率 90%，結果沒下雨，誤差較大。\n在本文：用於評估模型的事件機率預測能力。",
+            "kind": "term",
+            "reason": "衡量預測機率與實際結果差異的指標。\n例子：預測下雨機率 90%，結果沒下雨，誤差較大。\n在本文：用於評估模型的事件機率預測能力。",
+            "text": "Brier 分數",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "讓模型透過撰寫程式來操作及組合工具。\n例子：使用 JavaScript 呼叫多個 API 並處理結果。\n在本文：自行開發 JavaScript 引擎的主要應用背景。",
+            "kind": "term",
+            "reason": "讓模型透過撰寫程式來操作及組合工具。\n例子：使用 JavaScript 呼叫多個 API 並處理結果。\n在本文：自行開發 JavaScript 引擎的主要應用背景。",
+            "text": "程式化工具呼叫",
+            "unavailable": false
+          }
+        ],
+        "model": "chatgpt-web",
+        "provider": "chatgpt",
+        "unlocatedHighlights": [],
+        "unlocatedTerms": [
+          {
+            "explanation": "分階段開放技術，依實際回饋持續改進。\n例子：先提供少數企業使用，再逐步擴大開放。\n在本文：Voyager 的模型部署與風險管理原則。",
+            "text": "迭代部署",
+            "unavailable": true
+          }
+        ],
+        "url": "https://openai.com/zh-Hant/index/voyager/"
+      },
+      "mindmap": {
+        "generatedAt": 1797905973466,
+        "outline": "# OpenAI Voyager\n- 計畫定位\n  - 前沿模型合作\n  - 迭代部署\n  - GPT-Ada\n- 晶片設計\n  - RISC-V CPU\n    - 64 位元架構\n    - EDA 模擬驗證\n    - 5 倍估計吞吐量\n  - GDPx 基準測試\n- 核心程式最佳化\n  - 多智慧體平行實驗\n    - GPU Kernel 重寫\n    - GPU 排程最佳化\n  - 硬體成本降低\n- 動畫與遊戲開發\n  - 可編輯 3D 場景\n    - 物理模擬\n    - 程式化音效\n  - CRITTERZ 遊戲\n- 機器人技術\n  - 通用任務操作\n  - 模擬與實體環境\n  - 回饋與反覆實驗\n    - 花瓶姿態修正\n    - 鋼琴演奏修正\n- 實體工程\n  - 工程設計與模擬\n    - 汽車風阻最佳化\n    - 電路板佈局\n    - 筆記型電腦設計\n- 預測\n  - ForecastBench\n  - Brier 分數\n  - 預測誤差降低\n- 軟體工程\n  - 既有引擎限制\n    - 記憶體安全\n    - 執行狀態還原\n  - jillclimb 引擎\n    - 安全 Rust\n    - 多智慧體協作\n    - 標準符合性測試\n- 安全性\n  - 能力風險評估\n  - 安全性與可靠性\n  - 特定情境授權\n- 開放使用\n  - 精選合作機構\n  - Codex / OpenAI API\n  - 逐步擴大開放",
+        "title": "OpenAI Voyager"
+      }
+    },
+    {
       "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
       "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2 \\ Anthropic",
       "tags": [
