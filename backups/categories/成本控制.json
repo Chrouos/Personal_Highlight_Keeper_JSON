@@ -8100,6 +8100,818 @@
       }
     },
     {
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "title": "克勞德作品5.6和克勞德十四行詩5.6介紹\\人本主義",
+      "tags": [
+        "大型語言模型",
+        "AI 代理人",
+        "模型評測",
+        "多模態模型",
+        "成本控制",
+        "AI 安全"
+      ],
+      "entries": [
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797921094946,
+          "id": "hk-1797921094920-30598",
+          "note": "Opus 5.6 的能力 > 5.5 但價格一樣\nSonnet 5.6 的能力 > 5.5 但價格一樣",
+          "range": {
+            "anchors": {
+              "createdAt": 1797921094920,
+              "end": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.PA4F1q_article-summary",
+                "textOffset": 39
+              },
+              "quote": {
+                "exact": "Opus 5.6 and Sonnet 5.6",
+                "prefix": "  主題Claude Opus  克勞德沃克Claude Sonnet  克勞德·索內特We’re launching ",
+                "suffix": ": two much more intelligent models for coding, analysis, and"
+              },
+              "start": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.PA4F1q_article-summary",
+                "textOffset": 16
+              },
+              "version": 1
+            },
+            "endOffset": 39,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[1]/text()[1]",
+            "startOffset": 16,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[1]/text()[1]",
+            "text": "Opus 5.6 and Sonnet 5.6"
+          },
+          "text": "Opus 5.6 and Sonnet 5.6",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "color": "#ece3fa",
+          "createdAt": 1797921134120,
+          "id": "hk-1797921134090-97101",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1797921134090,
+              "end": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(2)",
+                "textOffset": 99
+              },
+              "quote": {
+                "exact": "Claude Opus 5.6 is a substantial improvement on Claude Opus 5.5 and is available at the same price.",
+                "prefix": "推出 Opus 5.6 和 Sonnet 5.6：這是兩個更聰明的編碼、分析和設計模型，在高風險領域具有強大的保障措施。",
+                "suffix": " It’s more conscientious than Opus 5.5, reading sources deep"
+              },
+              "start": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(2)",
+                "textOffset": 0
+              },
+              "version": 1
+            },
+            "endOffset": 99,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[2]/text()[1]",
+            "startOffset": 0,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[2]/text()[1]",
+            "text": "Claude Opus 5.6 is a substantial improvement on Claude Opus 5.5 and is available at the same price."
+          },
+          "text": "Claude Opus 5.6 is a substantial improvement on Claude Opus 5.5 and is available at the same price.",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "color": "#ece3fa",
+          "createdAt": 1797921144407,
+          "id": "hk-1797921144375-27174",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1797921144375,
+              "end": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(3)",
+                "textOffset": 124
+              },
+              "quote": {
+                "exact": "Claude Sonnet 5.6 also shows greatly improved intelligence compared with Claude Sonnet 5.5 and is priced the same per token.",
+                "prefix": "建模擬和可視化、輔助前端網頁開發、讀取複雜圖表和文檔、生成 3D 模型以及創建圖像和視頻等方面都遠勝 Opus 5.5。",
+                "suffix": " It’s more dependable on high-volume work. In everyday conve"
+              },
+              "start": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(3)",
+                "textOffset": 0
+              },
+              "version": 1
+            },
+            "endOffset": 124,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[3]/text()[1]",
+            "startOffset": 0,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[3]/text()[1]",
+            "text": "Claude Sonnet 5.6 also shows greatly improved intelligence compared with Claude Sonnet 5.5 and is priced the same per token."
+          },
+          "text": "Claude Sonnet 5.6 also shows greatly improved intelligence compared with Claude Sonnet 5.5 and is priced the same per token.",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1797921384511,
+          "id": "hk-ai-preview-1797921384511-32408",
+          "kind": "passage",
+          "note": "AI：新模型無法停用 Thinking。\n=> 既有低延遲應用需要重新調整推理強度與預算。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797921384511,
+              "end": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > ul.PA4F1q_reading-column.text-body-1-serif",
+                "textOffset": 406
+              },
+              "quote": {
+                "exact": "For both models, thinking is always on, and requests that turn it off will return an error.",
+                "prefix": "5.6 use preserved thinking and support summarized thinking. ",
+                "suffix": " If you use Sonnet 5.5 without thinking today, set effort to"
+              },
+              "start": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > ul.PA4F1q_reading-column.text-body-1-serif",
+                "textOffset": 315
+              },
+              "version": 1
+            },
+            "endOffset": 53,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/ul[1]/li[1]/text()[4]",
+            "startOffset": 2,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/ul[1]/li[1]/text()[3]",
+            "text": "For both models, thinking is always on, and requests that turn it off will return an error."
+          },
+          "text": "For both models, thinking is always on, and requests that turn it off will return an error.",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1797921384512,
+          "id": "hk-ai-preview-1797921384511-36067",
+          "kind": "passage",
+          "note": "AI：企業自行保存加密資料，系統仍保留濫用監控。\n=> 嘗試兼顧企業資料隱私與模型安全。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797921384511,
+              "end": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(45)",
+                "textOffset": 700
+              },
+              "quote": {
+                "exact": "With EFS, customers encrypt and store their own data, and our automated systems monitor it for abuse.",
+                "prefix": "rements, we developed Enterprise Frontier Safeguards (EFS). ",
+                "suffix": " Neither Anthropic personnel nor your cloud provider’s perso"
+              },
+              "start": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(45)",
+                "textOffset": 599
+              },
+              "version": 1
+            },
+            "endOffset": 109,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[45]/text()[3]",
+            "startOffset": 8,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[45]/text()[3]",
+            "text": "With EFS, customers encrypt and store their own data, and our automated systems monitor it for abuse."
+          },
+          "text": "With EFS, customers encrypt and store their own data, and our automated systems monitor it for abuse.",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1797921384512,
+          "id": "hk-ai-preview-1797921384512-14726",
+          "kind": "term",
+          "note": "AI：服務供應商不保留客戶輸入及輸出資料的機制。\n在本文：Opus 5.6 提供企業客戶此部署選項。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797921384512,
+              "end": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(44)",
+                "textOffset": 46
+              },
+              "quote": {
+                "exact": "Zero Data Retention",
+                "prefix": " Frontier Safeguards and Opus 5.6Opus 5.6 is available with ",
+                "suffix": " (ZDR) for enterprise customers on the Claude Platform or th"
+              },
+              "start": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(44)",
+                "textOffset": 27
+              },
+              "version": 1
+            },
+            "endOffset": 46,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[44]/text()[1]",
+            "startOffset": 27,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[44]/text()[1]",
+            "text": "Zero Data Retention"
+          },
+          "text": "Zero Data Retention",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797921384513,
+          "id": "hk-ai-preview-1797921384512-18895",
+          "kind": "passage",
+          "note": "AI：多數對齊評測指標達到或超越前代模型。\n=> 能力提升並未在這些測試中普遍造成對齊退步。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797921384512,
+              "end": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(42)",
+                "textOffset": 168
+              },
+              "quote": {
+                "exact": "Claude Opus 5.6 and Claude Sonnet 5.6 performed as well as, or better than, any of our previous models on 10 of 11 alignment measures in our automated behavioral audit.",
+                "prefix": "w Claude behaves in training and internal work at Anthropic.",
+                "suffix": "3 As shown below, both models acted out of line with the con"
+              },
+              "start": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(41)",
+                "textOffset": 482
+              },
+              "version": 1
+            },
+            "endOffset": 168,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[42]/text()[1]",
+            "startOffset": 268,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[41]/text()[4]",
+            "text": "Claude Opus 5.6 and Claude Sonnet 5.6 performed as well as, or better than, any of our previous models on 10 of 11 alignment measures in our automated behavioral audit."
+          },
+          "text": "Claude Opus 5.6 and Claude Sonnet 5.6 performed as well as, or better than, any of our previous models on 10 of 11 alignment measures in our automated behavioral audit.",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1797921384513,
+          "id": "hk-ai-preview-1797921384513-57017",
+          "kind": "passage",
+          "note": "AI：Opus 新增針對大型語言模型預訓練的研究限制。\n=> Anthropic 試圖控制 AI 加速自身發展所帶來的風險。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797921384513,
+              "end": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(34)",
+                "textOffset": 105
+              },
+              "quote": {
+                "exact": "We’re launching Opus 5.6 with a new classifier that blocks research on pretraining large language models.",
+                "prefix": "place, narrow the classifier policy.LLM pretraining research",
+                "suffix": " We don’t want to hold back capabilities from our users with"
+              },
+              "start": {
+                "css": "h4#llm-pretraining-research",
+                "textOffset": 24
+              },
+              "version": 1
+            },
+            "endOffset": 59,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[34]/text()[2]",
+            "startOffset": 24,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/h4[3]/text()[1]",
+            "text": "We’re launching Opus 5.6 with a new classifier that blocks research on pretraining large language models."
+          },
+          "text": "We’re launching Opus 5.6 with a new classifier that blocks research on pretraining large language models.",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1797921384513,
+          "id": "hk-ai-preview-1797921384513-87240",
+          "kind": "term",
+          "note": "AI：自動判斷輸入是否屬於特定類別的系統。\n例子：辨識高風險請求後切換至較舊模型。\n在本文：用於限制可能造成危害的模型使用方式。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797921384513,
+              "end": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(33)",
+                "textOffset": 472
+              },
+              "quote": {
+                "exact": "classifier",
+                "prefix": "ifiers and, when our full framework is in place, narrow the ",
+                "suffix": " policy.LLM pretraining researchWe’re launching Opus 5.6 wit"
+              },
+              "start": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(33)",
+                "textOffset": 462
+              },
+              "version": 1
+            },
+            "endOffset": 472,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[33]/text()[1]",
+            "startOffset": 462,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[33]/text()[1]",
+            "text": "classifier"
+          },
+          "text": "classifier",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "color": "#ece3fa",
+          "createdAt": 1797921384514,
+          "id": "hk-ai-preview-1797921384514-38465",
+          "kind": "passage",
+          "note": "AI：生物研究能力提升，使模型必須延後公開部署。\n=> 安全措施的成熟度開始影響模型發布時程。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797921384513,
+              "end": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(26)",
+                "textOffset": 596
+              },
+              "quote": {
+                "exact": "This fall, we concluded that the coverage of these safeguards needed to improve even further before we could release Claude Opus 5.6, and we delayed the model’s public deployment until these protections met a higher bar.",
+                "prefix": "ng many potentially dangerous areas of biological research. ",
+                "suffix": "Our Responsible Scaling Policy calls for additional safeguar"
+              },
+              "start": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(26)",
+                "textOffset": 376
+              },
+              "version": 1
+            },
+            "endOffset": 596,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[26]/text()[1]",
+            "startOffset": 376,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[26]/text()[1]",
+            "text": "This fall, we concluded that the coverage of these safeguards needed to improve even further before we could release Claude Opus 5.6, and we delayed the model’s public deployment until these protections met a higher bar."
+          },
+          "text": "This fall, we concluded that the coverage of these safeguards needed to improve even further before we could release Claude Opus 5.6, and we delayed the model’s public deployment until these protections met a higher bar.",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1797921384514,
+          "id": "hk-ai-preview-1797921384514-20544",
+          "kind": "passage",
+          "note": "AI：安全機制會辨識高風險請求並切換模型。\n=> 透過能力降級，在可用性與安全性之間取得平衡。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797921384514,
+              "end": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(25)",
+                "textOffset": 367
+              },
+              "quote": {
+                "exact": "In most cases, a classifier (an automated screening system) will redirect a potentially harmful query to a less capable model and notify the user (this happens automatically in our apps and can be enabled by developers using our API).",
+                "prefix": "our safety mechanisms block certain categories of activity. ",
+                "suffix": " The diagram below summarizes our safeguards for both models"
+              },
+              "start": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(25)",
+                "textOffset": 133
+              },
+              "version": 1
+            },
+            "endOffset": 30,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[25]/text()[2]",
+            "startOffset": 133,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[25]/text()[1]",
+            "text": "In most cases, a classifier (an automated screening system) will redirect a potentially harmful query to a less capable model and notify the user (this happens automatically in our apps and can be enabled by developers using our API)."
+          },
+          "text": "In most cases, a classifier (an automated screening system) will redirect a potentially harmful query to a less capable model and notify the user (this happens automatically in our apps and can be enabled by developers using our API).",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1797921384514,
+          "id": "hk-ai-preview-1797921384514-78329",
+          "kind": "passage",
+          "note": "AI：Sonnet 在大量文件審查中展現更高的錯誤檢出率。\n=> 較低單價的模型也能承擔高頻率審查工作。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797921384514,
+              "end": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(20)",
+                "textOffset": 279
+              },
+              "quote": {
+                "exact": "In one evaluation, an external tester had it audit 540 pages of company documents, where it found 94% of planted errors, compared with just 65% for Sonnet 5.5.",
+                "prefix": " on repetitive tasks like checking inboxes or spreadsheets. ",
+                "suffix": " In a test of our own, we gave Sonnet 5.6 and Sonnet 5.5 a m"
+              },
+              "start": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(20)",
+                "textOffset": 120
+              },
+              "version": 1
+            },
+            "endOffset": 279,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[20]/text()[1]",
+            "startOffset": 120,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[20]/text()[1]",
+            "text": "In one evaluation, an external tester had it audit 540 pages of company documents, where it found 94% of planted errors, compared with just 65% for Sonnet 5.5."
+          },
+          "text": "In one evaluation, an external tester had it audit 540 pages of company documents, where it found 94% of planted errors, compared with just 65% for Sonnet 5.5.",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1797921384514,
+          "id": "hk-ai-preview-1797921384514-78924",
+          "kind": "passage",
+          "note": "AI：模型透過編寫程式建立影像及影片。\n=> 視覺內容生成來自程式設計，而非直接生成像素。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797921384514,
+              "end": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(18)",
+                "textOffset": 243
+              },
+              "quote": {
+                "exact": "It is not an image or video model—that is, it was not trained specifically to produce images or video and does not do so directly. It does so by writing software.",
+                "prefix": "n impressive capacity to make images and videos of its own. ",
+                "suffix": " See below for a small selection of the panoply of images, a"
+              },
+              "start": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(18)",
+                "textOffset": 81
+              },
+              "version": 1
+            },
+            "endOffset": 243,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[18]/text()[1]",
+            "startOffset": 81,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[18]/text()[1]",
+            "text": "It is not an image or video model—that is, it was not trained specifically to produce images or video and does not do so directly. It does so by writing software."
+          },
+          "text": "It is not an image or video model—that is, it was not trained specifically to produce images or video and does not do so directly. It does so by writing software.",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1797921384515,
+          "id": "hk-ai-preview-1797921384514-48759",
+          "kind": "passage",
+          "note": "AI：拼圖實驗展示新模型的空間理解與操作能力。\n=> 視覺推理的進步也能改善 Computer Use。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797921384514,
+              "end": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(16)",
+                "textOffset": 268
+              },
+              "quote": {
+                "exact": "Opus 5.6 finished in all five runs in 13–17 minutes; Opus 5.5 did not finish any.",
+                "prefix": "by using a computer to point, click, and adjust the pieces. ",
+                "suffix": " These sped-up videos show each model’s middle run.Opus 5.6 "
+              },
+              "start": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(16)",
+                "textOffset": 187
+              },
+              "version": 1
+            },
+            "endOffset": 268,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[16]/text()[1]",
+            "startOffset": 187,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[16]/text()[1]",
+            "text": "Opus 5.6 finished in all five runs in 13–17 minutes; Opus 5.5 did not finish any."
+          },
+          "text": "Opus 5.6 finished in all five runs in 13–17 minutes; Opus 5.5 did not finish any.",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1797921384515,
+          "id": "hk-ai-preview-1797921384515-59369",
+          "kind": "passage",
+          "note": "AI：新模型能在十分鐘內完成部分高複雜度工程任務。\n=> 能力提升體現在有限時間內的任務完成率。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797921384515,
+              "end": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(11)",
+                "textOffset": 350
+              },
+              "quote": {
+                "exact": "By contrast, Opus 5.6 managed to build a working (if slow) virtual computer in three out of five attempts.",
+                "prefix": "time limit wasn’t long enough and didn’t complete the task. ",
+                "suffix": " When we increased the time limit to 12 hours, both models s"
+              },
+              "start": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(11)",
+                "textOffset": 244
+              },
+              "version": 1
+            },
+            "endOffset": 350,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[11]/text()[1]",
+            "startOffset": 244,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[11]/text()[1]",
+            "text": "By contrast, Opus 5.6 managed to build a working (if slow) virtual computer in three out of five attempts."
+          },
+          "text": "By contrast, Opus 5.6 managed to build a working (if slow) virtual computer in three out of five attempts.",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1797921384515,
+          "id": "hk-ai-preview-1797921384515-65377",
+          "kind": "passage",
+          "note": "AI：相同推理強度下，模型能力提升且執行成本下降。\n=> 模型升級不一定需要增加運算預算。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797921384515,
+              "end": {
+                "css": "div#_R_72t5fiv9kcnnb_-panel-0 > div.PA4F1q_media-column > figure._3ia3wq_frame > div._3ia3wq_footnote.JQQKta_rich:nth-of-type(2)",
+                "textOffset": 84
+              },
+              "quote": {
+                "exact": "At Medium effort, Opus 5.6 scores 56% to Opus 5.5’s 31% at a lower cost per rollout.",
+                "prefix": "05060Score (%)0.50125102050Cost per rollout (USD, log scale)",
+                "suffix": " Sonnet 5.6 scores 47% to Sonnet 5.5’s 15% but at a higher c"
+              },
+              "start": {
+                "css": "figure._3ia3wq_frame > div._3ia3wq_panel > div._3ia3wq_plot:nth-of-type(2) > svg._3ia3wq_svg > g:nth-of-type(2) > text._3ia3wq_axisLabel",
+                "textOffset": 33
+              },
+              "version": 1
+            },
+            "endOffset": 84,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[2]/section[1]/div[2]/div[1]/div[1]/figure[1]/div[2]/p[1]/text()[1]",
+            "startOffset": 33,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[2]/section[1]/div[2]/div[1]/div[1]/figure[1]/div[1]/div[2]/svg[1]/g[2]/text[1]/tspan[1]/text()[1]",
+            "text": "At Medium effort, Opus 5.6 scores 56% to Opus 5.5’s 31% at a lower cost per rollout."
+          },
+          "text": "At Medium effort, Opus 5.6 scores 56% to Opus 5.5’s 31% at a lower cost per rollout.",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1797921384516,
+          "id": "hk-ai-preview-1797921384515-79989",
+          "kind": "passage",
+          "note": "AI：Sonnet 為提高工作完整性，增加了工具相關消耗。\n=> Token 單價不變，不代表實際任務成本不變。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797921384515,
+              "end": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(9)",
+                "textOffset": 349
+              },
+              "quote": {
+                "exact": "To be more thorough in its coding work, it pulls more tools into its context and costs around 10% more at default levels in Claude Code.",
+                "prefix": "also provides substantially better results than Sonnet 5.5. ",
+                "suffix": " For cost-sensitive use cases, setting Sonnet 5.6’s effort l"
+              },
+              "start": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(9)",
+                "textOffset": 213
+              },
+              "version": 1
+            },
+            "endOffset": 349,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[9]/text()[1]",
+            "startOffset": 213,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[9]/text()[1]",
+            "text": "To be more thorough in its coding work, it pulls more tools into its context and costs around 10% more at default levels in Claude Code."
+          },
+          "text": "To be more thorough in its coding work, it pulls more tools into its context and costs around 10% more at default levels in Claude Code.",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1797921384516,
+          "id": "hk-ai-preview-1797921384516-46596",
+          "kind": "term",
+          "note": "AI：控制模型投入多少推理資源的設定。\n補充：推理強度通常會影響成本與執行時間。\n在本文：用於比較不同推理強度的成本效益。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797921384516,
+              "end": {
+                "css": "div.zKqBAG_layer > table.zKqBAG_table.zKqBAG_own-first > tbody > tr.zKqBAG_first-data-row.zKqBAG_under-label:nth-of-type(2) > td.zKqBAG_pinned.zKqBAG_first-column > span.zKqBAG_qualifier:nth-of-type(2)",
+                "textOffset": 12
+              },
+              "quote": {
+                "exact": "effort",
+                "prefix": "  代理編碼FrontierCode 2.0 Main  FrontierCode 2.0 主程序57.6%Xhigh ",
+                "suffix": "  高努力52.1%Xhigh effort  高努力44.1%46.2%High effort  努力37.0%Age"
+              },
+              "start": {
+                "css": "div.zKqBAG_layer > table.zKqBAG_table.zKqBAG_own-first > tbody > tr.zKqBAG_first-data-row.zKqBAG_under-label:nth-of-type(2) > td.zKqBAG_pinned.zKqBAG_first-column > span.zKqBAG_qualifier:nth-of-type(2)",
+                "textOffset": 6
+              },
+              "version": 1
+            },
+            "endOffset": 12,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[1]/div[1]/figure[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[1]/span[2]/span[1]/text()[1]",
+            "startOffset": 6,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/section[1]/div[2]/div[1]/div[1]/figure[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[1]/span[2]/span[1]/text()[1]",
+            "text": "effort"
+          },
+          "text": "effort",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1797921384516,
+          "id": "hk-ai-preview-1797921384516-56950",
+          "kind": "term",
+          "note": "AI：理解物件的位置、方向及空間關係的能力。\n例子：判斷拼圖片應旋轉多少才能正確接合。\n在本文：透過拼圖、3D 設計及工程任務展示能力。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797921384516,
+              "end": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(2)",
+                "textOffset": 260
+              },
+              "quote": {
+                "exact": "spatial awareness",
+                "prefix": "ck its work. It shows particular improvements in vision and ",
+                "suffix": ", making it much better than Opus 5.5 at building simulation"
+              },
+              "start": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(2)",
+                "textOffset": 243
+              },
+              "version": 1
+            },
+            "endOffset": 161,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[2]/text()[2]",
+            "startOffset": 144,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[2]/text()[2]",
+            "text": "spatial awareness"
+          },
+          "text": "spatial awareness",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        }
+      ],
+      "note": {
+        "context": "核心觀點：Anthropic 推出能力更強、單價不變的 Opus 5.6 與 Sonnet 5.6，同時透過安全限制控制前沿模型的濫用風險。\n\n1. 模型能力與成本效益\nOpus 5.6 主攻複雜工程、科學研究與視覺推理。\nSonnet 5.6 主攻日常工作、大量重複任務，並成為免費方案的預設模型。\n官方 FrontierCode 評測中，Medium Effort 的 Opus 從 31% 提升至 56%，單次執行成本反而下降。\nSonnet 標準推理設定下的 Claude Code 成本則增加約 10%。\n\n2. 從文字推理走向空間與工程推理\nOpus 5.6 能操作 Blender、完成拼圖、設計電路及建立物理模擬。\n它並非直接生成圖片或影片，而是編寫程式完成渲染。\nSonnet 5.6 在外部測試者的文件審查實驗中，錯誤檢出率由 65% 提升至 94%。\n\n3. 模型越強，安全限制越多\nAnthropic 針對生物學、密碼學、資安及 LLM 預訓練設置安全分類器。\n部分高風險請求會自動轉交較舊的模型。\n其中，Opus 5.6 限制預訓練研究，目的是避免 AI 加速自身能力發展，使安全措施無法跟上。\n一般程式開發、Fine-tuning 與 RL 並非該分類器預計攔截的對象。\n\n4. 產品與部署\n兩款模型維持前代 API 單價，但 Thinking 強制啟用。\n企業可透過 EFS 自行加密保存資料，同時保留自動化安全監控。\n新模型也將導入 Claude Duet 與 Claude 3D Builds。\n\n延伸解讀：Agentic System 的成本評估不應只看 Token 單價，也應計算任務成功率、工具使用量及重試次數。更強的模型可能透過減少無效迭代來降低整體成本，但仍需實際驗證。",
+        "formatVersion": 2,
+        "generatedAt": 1797921384559,
+        "guideHighlights": [
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "相同推理強度下，模型能力提升且執行成本下降。\n=> 模型升級不一定需要增加運算預算。",
+            "source": "",
+            "text": "At Medium effort, Opus 5.6 scores 56% to Opus 5.5’s 31% at a lower cost per rollout.",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "Sonnet 為提高工作完整性，增加了工具相關消耗。\n=> Token 單價不變，不代表實際任務成本不變。",
+            "source": "",
+            "text": "To be more thorough in its coding work, it pulls more tools into its context and costs around 10% more at default levels in Claude Code.",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "新模型能在十分鐘內完成部分高複雜度工程任務。\n=> 能力提升體現在有限時間內的任務完成率。",
+            "source": "",
+            "text": "By contrast, Opus 5.6 managed to build a working (if slow) virtual computer in three out of five attempts.",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "拼圖實驗展示新模型的空間理解與操作能力。\n=> 視覺推理的進步也能改善 Computer Use。",
+            "source": "",
+            "text": "Opus 5.6 finished in all five runs in 13–17 minutes; Opus 5.5 did not finish any.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "模型透過編寫程式建立影像及影片。\n=> 視覺內容生成來自程式設計，而非直接生成像素。",
+            "source": "",
+            "text": "It is not an image or video model—that is, it was not trained specifically to produce images or video and does not do so directly. It does so by writing software.",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "Sonnet 在大量文件審查中展現更高的錯誤檢出率。\n=> 較低單價的模型也能承擔高頻率審查工作。",
+            "source": "",
+            "text": "In one evaluation, an external tester had it audit 540 pages of company documents, where it found 94% of planted errors, compared with just 65% for Sonnet 5.5.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "安全機制會辨識高風險請求並切換模型。\n=> 透過能力降級，在可用性與安全性之間取得平衡。",
+            "source": "",
+            "text": "In most cases, a classifier (an automated screening system) will redirect a potentially harmful query to a less capable model and notify the user (this happens automatically in our apps and can be enabled by developers using our API).",
+            "unavailable": false
+          },
+          {
+            "color": "#ece3fa",
+            "extra": "",
+            "kind": "passage",
+            "reason": "生物研究能力提升，使模型必須延後公開部署。\n=> 安全措施的成熟度開始影響模型發布時程。",
+            "source": "",
+            "text": "This fall, we concluded that the coverage of these safeguards needed to improve even further before we could release Claude Opus 5.6, and we delayed the model’s public deployment until these protections met a higher bar.",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "Opus 新增針對大型語言模型預訓練的研究限制。\n=> Anthropic 試圖控制 AI 加速自身發展所帶來的風險。",
+            "source": "",
+            "text": "We’re launching Opus 5.6 with a new classifier that blocks research on pretraining large language models.",
+            "unavailable": false
+          },
+          {
+            "color": "#fff5b8",
+            "extra": "",
+            "kind": "passage",
+            "reason": "多數對齊評測指標達到或超越前代模型。\n=> 能力提升並未在這些測試中普遍造成對齊退步。",
+            "source": "",
+            "text": "Claude Opus 5.6 and Claude Sonnet 5.6 performed as well as, or better than, any of our previous models on 10 of 11 alignment measures in our automated behavioral audit.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "企業自行保存加密資料，系統仍保留濫用監控。\n=> 嘗試兼顧企業資料隱私與模型安全。",
+            "source": "",
+            "text": "With EFS, customers encrypt and store their own data, and our automated systems monitor it for abuse.",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "新模型無法停用 Thinking。\n=> 既有低延遲應用需要重新調整推理強度與預算。",
+            "source": "",
+            "text": "For both models, thinking is always on, and requests that turn it off will return an error.",
+            "unavailable": false
+          }
+        ],
+        "guideTerms": [
+          {
+            "color": "#dfeefc",
+            "covered": false,
+            "explanation": "AI 自主規劃、修改程式、執行測試並修正錯誤。\n例子：Agent 修改程式後執行測試，失敗時再次修正。\n在本文：透過 FrontierCode 評估自主開發能力。",
+            "kind": "term",
+            "reason": "AI 自主規劃、修改程式、執行測試並修正錯誤。\n例子：Agent 修改程式後執行測試，失敗時再次修正。\n在本文：透過 FrontierCode 評估自主開發能力。",
+            "text": "Agentic coding",
+            "unavailable": true
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "控制模型投入多少推理資源的設定。\n補充：推理強度通常會影響成本與執行時間。\n在本文：用於比較不同推理強度的成本效益。",
+            "kind": "term",
+            "reason": "控制模型投入多少推理資源的設定。\n補充：推理強度通常會影響成本與執行時間。\n在本文：用於比較不同推理強度的成本效益。",
+            "text": "effort",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "理解物件的位置、方向及空間關係的能力。\n例子：判斷拼圖片應旋轉多少才能正確接合。\n在本文：透過拼圖、3D 設計及工程任務展示能力。",
+            "kind": "term",
+            "reason": "理解物件的位置、方向及空間關係的能力。\n例子：判斷拼圖片應旋轉多少才能正確接合。\n在本文：透過拼圖、3D 設計及工程任務展示能力。",
+            "text": "spatial awareness",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "自動判斷輸入是否屬於特定類別的系統。\n例子：辨識高風險請求後切換至較舊模型。\n在本文：用於限制可能造成危害的模型使用方式。",
+            "kind": "term",
+            "reason": "自動判斷輸入是否屬於特定類別的系統。\n例子：辨識高風險請求後切換至較舊模型。\n在本文：用於限制可能造成危害的模型使用方式。",
+            "text": "classifier",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "服務供應商不保留客戶輸入及輸出資料的機制。\n在本文：Opus 5.6 提供企業客戶此部署選項。",
+            "kind": "term",
+            "reason": "服務供應商不保留客戶輸入及輸出資料的機制。\n在本文：Opus 5.6 提供企業客戶此部署選項。",
+            "text": "Zero Data Retention",
+            "unavailable": false
+          }
+        ],
+        "model": "chatgpt-web",
+        "provider": "chatgpt",
+        "unlocatedHighlights": [],
+        "unlocatedTerms": [
+          {
+            "explanation": "AI 自主規劃、修改程式、執行測試並修正錯誤。\n例子：Agent 修改程式後執行測試，失敗時再次修正。\n在本文：透過 FrontierCode 評估自主開發能力。",
+            "text": "Agentic coding",
+            "unavailable": true
+          }
+        ],
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      },
+      "mindmap": {
+        "generatedAt": 1797921384608,
+        "outline": "# Claude Opus 5.6 & Sonnet 5.6\n- 模型定位\n  - Opus\n    - 複雜工程\n    - 科學研究\n    - 視覺推理\n  - Sonnet\n    - 日常工作\n    - 大量重複任務\n    - 免費方案\n- 模型評測\n  - 自主程式開發\n  - 科學研究能力\n  - 成本效益\n    - 推理強度\n    - 單次執行成本\n- 實際應用\n  - 複雜工程\n    - 虛擬電腦\n    - 電路設計\n  - 視覺與空間推理\n    - 拼圖操作\n    - Blender 動畫\n    - 程式化渲染\n  - 日常工作\n    - 文件審查\n    - 簡報修改\n    - 介面錯誤修正\n- AI 安全\n  - 安全分類器\n    - 模型降級\n    - 誤判限制\n  - 高風險研究\n    - 生物學\n    - 密碼學\n    - 預訓練研究\n    - 資安\n  - 模型對齊\n    - 行為評測\n    - 誠實性\n  - 企業安全\n    - ZDR\n    - EFS\n- 產品與部署\n  - API 定價\n  - 強制 Thinking\n  - Claude Duet\n  - Claude 3D Builds\n  - Fast mode",
+        "title": "Claude Opus 5.6 & Sonnet 5.6"
+      }
+    },
+    {
       "url": "https://www.anthropic.com/research/contextual-retrieval",
       "title": "Contextual retrieval in AI systems \\ Anthropic",
       "tags": [

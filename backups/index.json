@@ -8,7 +8,7 @@
       "tag": null,
       "untagged": true,
       "file": "categories/_untagged.json",
-      "pageCount": 696
+      "pageCount": 695
     },
     {
       "tag": "人工智慧",
@@ -18,17 +18,17 @@
     {
       "tag": "大型語言模型",
       "file": "categories/大型語言模型.json",
-      "pageCount": 16
+      "pageCount": 17
     },
     {
       "tag": "成本控制",
       "file": "categories/成本控制.json",
-      "pageCount": 14
+      "pageCount": 15
     },
     {
       "tag": "多模態模型",
       "file": "categories/多模態模型.json",
-      "pageCount": 13
+      "pageCount": 14
     },
     {
       "tag": "機器學習",
@@ -38,6 +38,11 @@
     {
       "tag": "延遲優化",
       "file": "categories/延遲優化.json",
+      "pageCount": 10
+    },
+    {
+      "tag": "模型評測",
+      "file": "categories/模型評測.json",
       "pageCount": 10
     },
     {
@@ -51,19 +56,14 @@
       "pageCount": 10
     },
     {
+      "tag": "AI 代理人",
+      "file": "categories/AI 代理人.json",
+      "pageCount": 9
+    },
+    {
       "tag": "人工智慧對齊",
       "file": "categories/人工智慧對齊.json",
       "pageCount": 9
-    },
-    {
-      "tag": "模型評測",
-      "file": "categories/模型評測.json",
-      "pageCount": 9
-    },
-    {
-      "tag": "AI 代理人",
-      "file": "categories/AI 代理人.json",
-      "pageCount": 8
     },
     {
       "tag": "自然語言處理",
@@ -79,6 +79,11 @@
       "tag": "多智能體系統",
       "file": "categories/多智能體系統.json",
       "pageCount": 6
+    },
+    {
+      "tag": "AI 安全",
+      "file": "categories/AI 安全.json",
+      "pageCount": 5
     },
     {
       "tag": "RAG",
@@ -104,11 +109,6 @@
       "tag": "開發者指南",
       "file": "categories/開發者指南.json",
       "pageCount": 5
-    },
-    {
-      "tag": "AI 安全",
-      "file": "categories/AI 安全.json",
-      "pageCount": 4
     },
     {
       "tag": "Embedding",
