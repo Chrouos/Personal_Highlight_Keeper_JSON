@@ -1,14 +1,14 @@
 {
   "type": "highlight-keeper-index",
   "version": 1,
-  "totalPages": 740,
+  "totalPages": 742,
   "fullBackup": "highlight-keeper.json",
   "categories": [
     {
       "tag": null,
       "untagged": true,
       "file": "categories/_untagged.json",
-      "pageCount": 696
+      "pageCount": 698
     },
     {
       "tag": "人工智慧",

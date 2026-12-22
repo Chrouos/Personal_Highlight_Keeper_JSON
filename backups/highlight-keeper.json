@@ -1,7 +1,7 @@
 {
   "type": "highlight-keeper-bulk",
   "version": 2,
-  "exportedAt": 1797926741877,
+  "exportedAt": 1797927641878,
   "pages": [
     {
       "url": "http://10.166.57.21:47194/workflow",
@@ -80437,6 +80437,79 @@
       "mindmap": null
     },
     {
+      "url": "https://learn.microsoft.com/zh-tw/power-automate/flow-types",
+      "title": "什麼是 Power Automate？ - Power Automate | Microsoft Learn",
+      "tags": [],
+      "entries": [
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797926868684,
+          "id": "hk-1797926868682-13084",
+          "note": "e.g. n8n",
+          "range": {
+            "anchors": {
+              "createdAt": 1797926868682,
+              "end": {
+                "css": "main#main > div.reading-width.margin-inline-auto:nth-of-type(3) > div > div.content:nth-of-type(5)",
+                "textOffset": 43
+              },
+              "quote": {
+                "exact": "Power Automate 可協助您簡化商務程序並自動執行重複任務",
+                "prefix": "\n\t\t\n\t  \n\t\t本文內容流程類型在 Power Apps 中建立及管理流程後續步驟相關資訊 \n\t 憑藉其自動化功能，",
+                "suffix": "。 其直覺的介面和眾多連接器使您幾乎不需要任何編碼知識即可建立工作流程。 您可以拖放元件並設定工作流程以節省時間並提高效"
+              },
+              "start": {
+                "css": "main#main > div.reading-width.margin-inline-auto:nth-of-type(3) > div > div.content:nth-of-type(5)",
+                "textOffset": 9
+              },
+              "version": 1
+            },
+            "endOffset": 43,
+            "endXPath": "/html[1]/body[1]/main[1]/div[3]/div[1]/div[5]/p[1]/text()[1]",
+            "startOffset": 9,
+            "startXPath": "/html[1]/body[1]/main[1]/div[3]/div[1]/div[5]/p[1]/text()[1]",
+            "text": "Power Automate 可協助您簡化商務程序並自動執行重複任務"
+          },
+          "text": "Power Automate 可協助您簡化商務程序並自動執行重複任務",
+          "url": "https://learn.microsoft.com/zh-tw/power-automate/flow-types"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797926876381,
+          "id": "hk-1797926876380-54981",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1797926876380,
+              "end": {
+                "css": "main#main > div.reading-width.margin-inline-auto:nth-of-type(3) > div > div.content:nth-of-type(5)",
+                "textOffset": 104
+              },
+              "quote": {
+                "exact": "拖放元件並設定工作流程以節省時間並提高效率",
+                "prefix": " 可協助您簡化商務程序並自動執行重複任務。 其直覺的介面和眾多連接器使您幾乎不需要任何編碼知識即可建立工作流程。 您可以",
+                "suffix": "。 Power Automate 可以處理跨多個應用程式和服務傳送通知等簡單任務以及更複雜的流程。 它具有靈活性和可擴展"
+              },
+              "start": {
+                "css": "main#main > div.reading-width.margin-inline-auto:nth-of-type(3) > div > div.content:nth-of-type(5)",
+                "textOffset": 83
+              },
+              "version": 1
+            },
+            "endOffset": 61,
+            "endXPath": "/html[1]/body[1]/main[1]/div[3]/div[1]/div[5]/p[1]/text()[2]",
+            "startOffset": 40,
+            "startXPath": "/html[1]/body[1]/main[1]/div[3]/div[1]/div[5]/p[1]/text()[2]",
+            "text": "拖放元件並設定工作流程以節省時間並提高效率"
+          },
+          "text": "拖放元件並設定工作流程以節省時間並提高效率",
+          "url": "https://learn.microsoft.com/zh-tw/power-automate/flow-types"
+        }
+      ],
+      "note": null,
+      "mindmap": null
+    },
+    {
       "url": "https://learn.microsoft.com/zh-tw/training/modules/get-started-with-ai-in-azure/1-introduction?ns-enrollment-type=learningpath&ns-enrollment-id=learn.wwl.get-started-ai-apps-agents&pivots=video",
       "title": "微軟人工智慧鑄造廠 - Training | Microsoft Learn",
       "tags": [],
@@ -113833,6 +113906,47 @@
           },
           "text": "E-HUB供應鏈平台服務",
           "url": "https://services.tradevan.com.tw/e-commerce/e-hub/"
+        }
+      ],
+      "note": null,
+      "mindmap": null
+    },
+    {
+      "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "tags": [],
+      "entries": [
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797927285571,
+          "id": "hk-1797927285554-6567",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1797927285554,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 1920
+              },
+              "quote": {
+                "exact": "RSI - Recursive Self-Improvement",
+                "prefix": " and slow down when we need to.This appears to be all about ",
+                "suffix": ". Anthropic are already experiencing significant boosts to t"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 1888
+              },
+              "version": 1
+            },
+            "endOffset": 61,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[6]/text()[1]",
+            "startOffset": 29,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[6]/text()[1]",
+            "text": "RSI - Recursive Self-Improvement"
+          },
+          "text": "RSI - Recursive Self-Improvement",
+          "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
         }
       ],
       "note": null,
