@@ -105603,6 +105603,111 @@
       "mindmap": null
     },
     {
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "title": "克勞德作品5.6和克勞德十四行詩5.6介紹\\人本主義",
+      "tags": [],
+      "entries": [
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797921094946,
+          "id": "hk-1797921094920-30598",
+          "note": "Opus 5.6 的能力 > 5.5 但價格一樣\nSonnet 5.6 的能力 > 5.5 但價格一樣",
+          "range": {
+            "anchors": {
+              "createdAt": 1797921094920,
+              "end": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.PA4F1q_article-summary",
+                "textOffset": 39
+              },
+              "quote": {
+                "exact": "Opus 5.6 and Sonnet 5.6",
+                "prefix": "  主題Claude Opus  克勞德沃克Claude Sonnet  克勞德·索內特We’re launching ",
+                "suffix": ": two much more intelligent models for coding, analysis, and"
+              },
+              "start": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.PA4F1q_article-summary",
+                "textOffset": 16
+              },
+              "version": 1
+            },
+            "endOffset": 39,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[1]/text()[1]",
+            "startOffset": 16,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[1]/text()[1]",
+            "text": "Opus 5.6 and Sonnet 5.6"
+          },
+          "text": "Opus 5.6 and Sonnet 5.6",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "color": "#ece3fa",
+          "createdAt": 1797921134120,
+          "id": "hk-1797921134090-97101",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1797921134090,
+              "end": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(2)",
+                "textOffset": 99
+              },
+              "quote": {
+                "exact": "Claude Opus 5.6 is a substantial improvement on Claude Opus 5.5 and is available at the same price.",
+                "prefix": "推出 Opus 5.6 和 Sonnet 5.6：這是兩個更聰明的編碼、分析和設計模型，在高風險領域具有強大的保障措施。",
+                "suffix": " It’s more conscientious than Opus 5.5, reading sources deep"
+              },
+              "start": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(2)",
+                "textOffset": 0
+              },
+              "version": 1
+            },
+            "endOffset": 99,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[2]/text()[1]",
+            "startOffset": 0,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[2]/text()[1]",
+            "text": "Claude Opus 5.6 is a substantial improvement on Claude Opus 5.5 and is available at the same price."
+          },
+          "text": "Claude Opus 5.6 is a substantial improvement on Claude Opus 5.5 and is available at the same price.",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "color": "#ece3fa",
+          "createdAt": 1797921144407,
+          "id": "hk-1797921144375-27174",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1797921144375,
+              "end": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(3)",
+                "textOffset": 124
+              },
+              "quote": {
+                "exact": "Claude Sonnet 5.6 also shows greatly improved intelligence compared with Claude Sonnet 5.5 and is priced the same per token.",
+                "prefix": "建模擬和可視化、輔助前端網頁開發、讀取複雜圖表和文檔、生成 3D 模型以及創建圖像和視頻等方面都遠勝 Opus 5.5。",
+                "suffix": " It’s more dependable on high-volume work. In everyday conve"
+              },
+              "start": {
+                "css": "div._34kOha_page.theme-ivory > div.IH3uWG_root > article._34kOha_article > div.JsRY2q_surface > div.PA4F1q_body.JsRY2q_launch-body > p.PA4F1q_reading-column.post-text:nth-of-type(3)",
+                "textOffset": 0
+              },
+              "version": 1
+            },
+            "endOffset": 124,
+            "endXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[3]/text()[1]",
+            "startOffset": 0,
+            "startXPath": "/html[1]/body[1]/main[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[3]/text()[1]",
+            "text": "Claude Sonnet 5.6 also shows greatly improved intelligence compared with Claude Sonnet 5.5 and is priced the same per token."
+          },
+          "text": "Claude Sonnet 5.6 also shows greatly improved intelligence compared with Claude Sonnet 5.5 and is priced the same per token.",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        }
+      ],
+      "note": null,
+      "mindmap": null
+    },
+    {
       "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
       "title": "Effective context engineering for AI agents \\ Anthropic",
       "tags": [],
