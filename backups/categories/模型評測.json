@@ -4376,6 +4376,714 @@
       }
     },
     {
+      "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "tags": [
+        "大型語言模型",
+        "AI 安全",
+        "模型評測",
+        "多模態模型",
+        "AI 代理人",
+        "Anthropic"
+      ],
+      "entries": [
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797927285571,
+          "id": "hk-1797927285554-6567",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1797927285554,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 1920
+              },
+              "quote": {
+                "exact": "RSI - Recursive Self-Improvement",
+                "prefix": " and slow down when we need to.This appears to be all about ",
+                "suffix": ". Anthropic are already experiencing significant boosts to t"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 1888
+              },
+              "version": 1
+            },
+            "endOffset": 61,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[6]/text()[1]",
+            "startOffset": 29,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[6]/text()[1]",
+            "text": "RSI - Recursive Self-Improvement"
+          },
+          "text": "RSI - Recursive Self-Improvement",
+          "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797928045821,
+          "id": "hk-ai-preview-1797928045820-99609",
+          "kind": "passage",
+          "note": "AI：Opus 5.6 在第三方評測中超越前代模型。\n=> 外部評測提供模型能力提升的量化證據。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797928045819,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 16347
+              },
+              "quote": {
+                "exact": "Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5.",
+                "prefix": "e Index at less than half the Cost per Task versus Fable 5.2",
+                "suffix": " It is strong at every effort level: Opus 5.6 (low) scores h"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 16206
+              },
+              "version": 1
+            },
+            "endOffset": 141,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/blockquote[8]/p[2]/text()[1]",
+            "startOffset": 193,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/blockquote[8]/p[1]/text()[1]",
+            "text": "Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5."
+          },
+          "text": "Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5.",
+          "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1797928045821,
+          "id": "hk-ai-preview-1797928045821-21785",
+          "kind": "passage",
+          "note": "AI：透過瀏覽器直接執行資料探索工具。\n=> 降低資料應用的部署門檻。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797928045821,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 15019
+              },
+              "quote": {
+                "exact": "Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly",
+                "prefix": "he <datasette-lite> Web Component (Datasette Advent Day 20):",
+                "suffix": " - see this previous video for more on how that works.Until "
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 14931
+              },
+              "version": 1
+            },
+            "endOffset": 74,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[83]/span[1]/text()[1]",
+            "startOffset": 1,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[82]/span[2]/text()[1]",
+            "text": "Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly"
+          },
+          "text": "Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly",
+          "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797928045822,
+          "id": "hk-ai-preview-1797928045821-35400",
+          "kind": "passage",
+          "note": "AI：設計師可能從建立功能轉向刪除多餘功能。\n=> AI 生成過多內容可能反而增加設計工作。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797928045821,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 12174
+              },
+              "quote": {
+                "exact": "Designers ironically will become de-constructors instead of ‘builders’.",
+                "prefix": "sions on which features generated by the Al tool to remove. ",
+                "suffix": "Hang Xu, with the perfect illustration of working with codin"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 12103
+              },
+              "version": 1
+            },
+            "endOffset": 190,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/blockquote[6]/p[2]/text()[1]",
+            "startOffset": 119,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/blockquote[6]/p[2]/text()[1]",
+            "text": "Designers ironically will become de-constructors instead of ‘builders’."
+          },
+          "text": "Designers ironically will become de-constructors instead of ‘builders’.",
+          "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1797928045822,
+          "id": "hk-ai-preview-1797928045822-18171",
+          "kind": "term",
+          "note": "AI：讓編譯後的程式能在瀏覽器中執行的技術。\n在本文：支援 Datasette Lite 在瀏覽器內執行。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797928045822,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 8752
+              },
+              "quote": {
+                "exact": "WebAssembly",
+                "prefix": "most every platform, but was missing the Emscripten/Pyodide/",
+                "suffix": " build.I shipped my own wheel to PyPI under the name re2-pyo"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 8741
+              },
+              "version": 1
+            },
+            "endOffset": 78,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[44]/span[2]/text()[1]",
+            "startOffset": 67,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[44]/span[2]/text()[1]",
+            "text": "WebAssembly"
+          },
+          "text": "WebAssembly",
+          "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1797928045822,
+          "id": "hk-ai-preview-1797928045822-88663",
+          "kind": "passage",
+          "note": "AI：AI 代理人可以建議並設定資料轉換操作。\n=> AI 從回答問題逐漸融入實際資料工作流。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797928045822,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 8372
+              },
+              "quote": {
+                "exact": "The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data.",
+                "prefix": "like Geocoding or extracting data using regular expressions.",
+                "suffix": "Release: re2-pyodide v1.1.20261208Google’s re2 library provi"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 8230
+              },
+              "version": 1
+            },
+            "endOffset": 142,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[41]/text()[1]",
+            "startOffset": 156,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[40]/text()[1]",
+            "text": "The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data."
+          },
+          "text": "The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data.",
+          "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797928045823,
+          "id": "hk-ai-preview-1797928045823-5121",
+          "kind": "passage",
+          "note": "AI：作者認為 Sonnet 5.6 可能是最強免費模型。\n=> 前沿模型能力的取得門檻正在降低。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797928045822,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 5520
+              },
+              "quote": {
+                "exact": "I believe that means that Sonnet 5.6 now represents the frontier in terms of freely available models.",
+                "prefix": " as the free tier for their consumer-facing Claude product. ",
+                "suffix": "Is the frontier December model generation complete?December "
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 5419
+              },
+              "version": 1
+            },
+            "endOffset": 271,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[23]/text()[1]",
+            "startOffset": 170,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[23]/text()[1]",
+            "text": "I believe that means that Sonnet 5.6 now represents the frontier in terms of freely available models."
+          },
+          "text": "I believe that means that Sonnet 5.6 now represents the frontier in terms of freely available models.",
+          "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1797928045823,
+          "id": "hk-ai-preview-1797928045823-23180",
+          "kind": "passage",
+          "note": "AI：使用相同提示詞測試不同模型與推理強度。\n=> 透過實際產物觀察模型的生成表現。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797928045823,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 4811
+              },
+              "quote": {
+                "exact": "I ran “Generate an SVG of a pelican riding a bicycle” against both Sonnet 5.6 and Opus 5.6 at all five of their effort levels - low, medium, high, xhigh, max.",
+                "prefix": "name Gary!And some pelicans riding bicycles for good measure",
+                "suffix": " Here are the max pelicans for Sonnet and for Opus:Meanwhile"
+              },
+              "start": {
+                "css": "article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup > h4.header-anchor-post:nth-of-type(3)",
+                "textOffset": 50
+              },
+              "version": 1
+            },
+            "endOffset": 68,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[18]/span[3]/text()[1]",
+            "startOffset": 50,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/h4[3]/text()[1]",
+            "text": "I ran “Generate an SVG of a pelican riding a bicycle” against both Sonnet 5.6 and Opus 5.6 at all five of their effort levels - low, medium, high, xhigh, max."
+          },
+          "text": "I ran “Generate an SVG of a pelican riding a bicycle” against both Sonnet 5.6 and Opus 5.6 at all five of their effort levels - low, medium, high, xhigh, max.",
+          "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1797928045823,
+          "id": "hk-ai-preview-1797928045823-41031",
+          "kind": "passage",
+          "note": "AI：模型將音訊轉為圖像，利用視覺能力檢查。\n=> 展現面對工具限制時的自主解題能力。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797928045823,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 4392
+              },
+              "quote": {
+                "exact": "At one point I caught Opus 5.6 rendering out the sound as an image so it could use vision input to estimate if the levels were correct!",
+                "prefix": " it.This generation of models are creative problem-solvers. ",
+                "suffix": "Claude added a bunch of AI in-jokes and, like Astra before i"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 4257
+              },
+              "version": 1
+            },
+            "endOffset": 191,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[16]/text()[1]",
+            "startOffset": 56,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[16]/text()[1]",
+            "text": "At one point I caught Opus 5.6 rendering out the sound as an image so it could use vision input to estimate if the levels were correct!"
+          },
+          "text": "At one point I caught Opus 5.6 rendering out the sound as an image so it could use vision input to estimate if the levels were correct!",
+          "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1797928045824,
+          "id": "hk-ai-preview-1797928045823-11805",
+          "kind": "passage",
+          "note": "AI：兩個模型能使用的內容生成工具不同。\n=> 任務成果不完全取決於模型本身的能力。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797928045823,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 4053
+              },
+              "quote": {
+                "exact": "Astra had access to ChatGPT’s image generation model to create assets; Claude had to generate everything entirely with code.",
+                "prefix": "dvantage against GPT-6.3 Astra here for a couple of reasons:",
+                "suffix": "Astra has audio input now, and can evaluate its sound work d"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 3929
+              },
+              "version": 1
+            },
+            "endOffset": 124,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/ul[2]/li[1]/p[1]/text()[1]",
+            "startOffset": 80,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[15]/text()[1]",
+            "text": "Astra had access to ChatGPT’s image generation model to create assets; Claude had to generate everything entirely with code."
+          },
+          "text": "Astra had access to ChatGPT’s image generation model to create assets; Claude had to generate everything entirely with code.",
+          "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1797928045824,
+          "id": "hk-ai-preview-1797928045824-80044",
+          "kind": "passage",
+          "note": "AI：模型主動加入物理重心的視覺化功能。\n=> 展現理解抽象要求並轉化為具體功能的能力。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797928045824,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 3613
+              },
+              "quote": {
+                "exact": "It took “make sure the physics of the animation are credible” very seriously, adding a mode to the animation that illustrates the center of mass.",
+                "prefix": "vaScript animation, which I recorded as the following video:",
+                "suffix": "AI slop video generationI ramped the effort level up to Max "
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 3468
+              },
+              "version": 1
+            },
+            "endOffset": 79,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[12]/span[2]/text()[1]",
+            "startOffset": 42,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[11]/span[3]/text()[1]",
+            "text": "It took “make sure the physics of the animation are credible” very seriously, adding a mode to the animation that illustrates the center of mass."
+          },
+          "text": "It took “make sure the physics of the animation are credible” very seriously, adding a mode to the animation that illustrates the center of mass.",
+          "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
+        },
+        {
+          "color": "#ece3fa",
+          "createdAt": 1797928045824,
+          "id": "hk-ai-preview-1797928045824-79140",
+          "kind": "passage",
+          "note": "AI：社群透過排除 Anthropic 的授權條款表達反對。\n=> 顯示研究限制已引發開發者社群反彈。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797928045824,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 2504
+              },
+              "quote": {
+                "exact": "A new source-available (not Open Source) license called MITNC-1.0 for “MIT + NO CLAUDE” has started circulating that provides software on permissive terms for everyone except Anthropic, and has apparently shown up in 11,000 repos already.",
+                "prefix": "catch up.This new policy has gone down like a lead balloon. ",
+                "suffix": "Given the comparative strength of GPT-6.3 Astra and Gemini 4"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 2266
+              },
+              "version": 1
+            },
+            "endOffset": 9,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[7]/span[4]/text()[1]",
+            "startOffset": 51,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[7]/span[1]/text()[1]",
+            "text": "A new source-available (not Open Source) license called MITNC-1.0 for “MIT + NO CLAUDE” has started circulating that provides software on permissive terms for everyone except Anthropic, and has apparently shown up in 11,000 repos already."
+          },
+          "text": "A new source-available (not Open Source) license called MITNC-1.0 for “MIT + NO CLAUDE” has started circulating that provides software on permissive terms for everyone except Anthropic, and has apparently shown up in 11,000 repos already.",
+          "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1797928045824,
+          "id": "hk-ai-preview-1797928045824-70275",
+          "kind": "passage",
+          "note": "AI：Anthropic 內部研究模型不受相同限制。\n=> 形成內外部研究者之間的能力取得差異。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797928045824,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 1689
+              },
+              "quote": {
+                "exact": "Our own research models don’t have these limits.",
+                "prefix": "horitarian governments close the gap with democracies. [...]",
+                "suffix": " The same risks apply to us, but when our models help us fin"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 1641
+              },
+              "version": 1
+            },
+            "endOffset": 48,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/blockquote[1]/p[4]/text()[1]",
+            "startOffset": 383,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/blockquote[1]/p[3]/text()[1]",
+            "text": "Our own research models don’t have these limits."
+          },
+          "text": "Our own research models don’t have these limits.",
+          "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1797928045825,
+          "id": "hk-ai-preview-1797928045824-77995",
+          "kind": "term",
+          "note": "AI：讓相同運算資源產生更強模型的演算法。\n例子：改善訓練效率，在相同算力下提升模型能力。\n在本文：被 Anthropic 視為限制研究的主要原因。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797928045824,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 1156
+              },
+              "quote": {
+                "exact": "compute multipliers",
+                "prefix": "lar, models are getting increasingly capable at discovering ",
+                "suffix": ": algorithms that allow developers to build even more powerf"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 1137
+              },
+              "version": 1
+            },
+            "endOffset": 89,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/blockquote[1]/p[2]/text()[1]",
+            "startOffset": 70,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/blockquote[1]/p[2]/text()[1]",
+            "text": "compute multipliers"
+          },
+          "text": "compute multipliers",
+          "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1797928045825,
+          "id": "hk-ai-preview-1797928045825-23208",
+          "kind": "passage",
+          "note": "AI：Anthropic 開始限制模型協助預訓練研究。\n=> 模型使用權限成為研究成本之外的新限制。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797928045825,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 1061
+              },
+              "quote": {
+                "exact": "Starting with our next Opus model, we’ll block research on LLM pretraining.",
+                "prefix": "ressed in this tweet by Anthropic co-founder Sam McCandlish:",
+                "suffix": " [...]In particular, models are getting increasingly capable"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 986
+              },
+              "version": 1
+            },
+            "endOffset": 75,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/blockquote[1]/p[1]/text()[1]",
+            "startOffset": 40,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[5]/span[3]/text()[1]",
+            "text": "Starting with our next Opus model, we’ll block research on LLM pretraining."
+          },
+          "text": "Starting with our next Opus model, we’ll block research on LLM pretraining.",
+          "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
+        }
+      ],
+      "note": {
+        "context": "核心觀點：Claude 5.6 展現更強的自主解題能力，但 Anthropic 對外部 AI 研究的新限制，引發安全治理與技術壟斷的爭議。\n\n1. 模型能力提升，研究權限卻受到限制\nSonnet 5.6 與 Opus 5.6 維持前代定價，能力進一步提升。\n\nAnthropic 開始限制外部研究者使用新版 Opus 進行 LLM 預訓練研究，但內部研究模型不受相同限制。\n\n官方認為 AI 加速模型研發可能帶來安全風險，作者則質疑這是否也構成競爭壁壘。\n\n2. 從生成內容到自主解決問題\n作者透過機場變形機器人、影片生成、SVG 繪圖測試模型能力。\n\nOpus 不只生成動畫，還加入物理重心的視覺化功能。\n\n在無法直接聆聽音訊的情況下，模型甚至將音訊轉為圖像進行檢查。\n\n3. 前沿模型競爭\nSonnet 5.6 已開放給免費使用者，作者認為它可能是目前最強的免費模型。\n\n根據 Artificial Analysis，Opus 5.6 的 Intelligence Index 達到 65 分，超越 Fable 5.2，且單項任務成本不到其一半。\n\n4. AI 工具與開發工作流\n電子報後半段介紹 Datasette 的資料處理代理人、瀏覽器部署及相關工具更新。\n\n另外也討論 AI 如何改變軟體設計流程，以及不同職業對 AI 價值的認知差異。",
+        "formatVersion": 2,
+        "generatedAt": 1797928045889,
+        "guideHighlights": [
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "Anthropic 開始限制模型協助預訓練研究。\n=> 模型使用權限成為研究成本之外的新限制。",
+            "source": "",
+            "text": "Starting with our next Opus model, we’ll block research on LLM pretraining.",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "Anthropic 內部研究模型不受相同限制。\n=> 形成內外部研究者之間的能力取得差異。",
+            "source": "",
+            "text": "Our own research models don’t have these limits.",
+            "unavailable": false
+          },
+          {
+            "color": "#ece3fa",
+            "extra": "",
+            "kind": "passage",
+            "reason": "社群透過排除 Anthropic 的授權條款表達反對。\n=> 顯示研究限制已引發開發者社群反彈。",
+            "source": "",
+            "text": "A new source-available (not Open Source) license called MITNC-1.0 for “MIT + NO CLAUDE” has started circulating that provides software on permissive terms for everyone except Anthropic, and has apparently shown up in 11,000 repos already.",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "模型主動加入物理重心的視覺化功能。\n=> 展現理解抽象要求並轉化為具體功能的能力。",
+            "source": "",
+            "text": "It took “make sure the physics of the animation are credible” very seriously, adding a mode to the animation that illustrates the center of mass.",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "兩個模型能使用的內容生成工具不同。\n=> 任務成果不完全取決於模型本身的能力。",
+            "source": "",
+            "text": "Astra had access to ChatGPT’s image generation model to create assets; Claude had to generate everything entirely with code.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "模型將音訊轉為圖像，利用視覺能力檢查。\n=> 展現面對工具限制時的自主解題能力。",
+            "source": "",
+            "text": "At one point I caught Opus 5.6 rendering out the sound as an image so it could use vision input to estimate if the levels were correct!",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "使用相同提示詞測試不同模型與推理強度。\n=> 透過實際產物觀察模型的生成表現。",
+            "source": "",
+            "text": "I ran “Generate an SVG of a pelican riding a bicycle” against both Sonnet 5.6 and Opus 5.6 at all five of their effort levels - low, medium, high, xhigh, max.",
+            "unavailable": false
+          },
+          {
+            "color": "#fff5b8",
+            "extra": "",
+            "kind": "passage",
+            "reason": "作者認為 Sonnet 5.6 可能是最強免費模型。\n=> 前沿模型能力的取得門檻正在降低。",
+            "source": "",
+            "text": "I believe that means that Sonnet 5.6 now represents the frontier in terms of freely available models.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "AI 代理人可以建議並設定資料轉換操作。\n=> AI 從回答問題逐漸融入實際資料工作流。",
+            "source": "",
+            "text": "The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data.",
+            "unavailable": false
+          },
+          {
+            "color": "#fff5b8",
+            "extra": "",
+            "kind": "passage",
+            "reason": "設計師可能從建立功能轉向刪除多餘功能。\n=> AI 生成過多內容可能反而增加設計工作。",
+            "source": "",
+            "text": "Designers ironically will become de-constructors instead of ‘builders’.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "透過瀏覽器直接執行資料探索工具。\n=> 降低資料應用的部署門檻。",
+            "source": "",
+            "text": "Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly",
+            "unavailable": false
+          },
+          {
+            "color": "#fff5b8",
+            "extra": "",
+            "kind": "passage",
+            "reason": "Opus 5.6 在第三方評測中超越前代模型。\n=> 外部評測提供模型能力提升的量化證據。",
+            "source": "",
+            "text": "Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5.",
+            "unavailable": false
+          }
+        ],
+        "guideTerms": [
+          {
+            "color": "#dfeefc",
+            "explanation": "讓相同運算資源產生更強模型的演算法。\n例子：改善訓練效率，在相同算力下提升模型能力。\n在本文：被 Anthropic 視為限制研究的主要原因。",
+            "kind": "term",
+            "reason": "讓相同運算資源產生更強模型的演算法。\n例子：改善訓練效率，在相同算力下提升模型能力。\n在本文：被 Anthropic 視為限制研究的主要原因。",
+            "text": "compute multipliers",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "covered": true,
+            "explanation": "使用大量資料訓練語言模型基礎能力的階段。\n在本文：新版 Opus 將限制協助外部進行此類研究。",
+            "kind": "term",
+            "reason": "使用大量資料訓練語言模型基礎能力的階段。\n在本文：新版 Opus 將限制協助外部進行此類研究。",
+            "text": "LLM pretraining",
+            "unavailable": true
+          },
+          {
+            "color": "#dfeefc",
+            "covered": true,
+            "explanation": "原始碼公開，但使用權可能受到額外限制。\n例子：允許閱讀程式碼，卻禁止特定企業使用。\n在本文：MITNC-1.0 屬於此類授權。",
+            "kind": "term",
+            "reason": "原始碼公開，但使用權可能受到額外限制。\n例子：允許閱讀程式碼，卻禁止特定企業使用。\n在本文：MITNC-1.0 屬於此類授權。",
+            "text": "source-available",
+            "unavailable": true
+          },
+          {
+            "color": "#dfeefc",
+            "covered": true,
+            "explanation": "控制模型投入多少推理運算的強度設定。\n在本文：作者使用五種強度測試 SVG 生成能力。",
+            "kind": "term",
+            "reason": "控制模型投入多少推理運算的強度設定。\n在本文：作者使用五種強度測試 SVG 生成能力。",
+            "text": "effort levels",
+            "unavailable": true
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "讓編譯後的程式能在瀏覽器中執行的技術。\n在本文：支援 Datasette Lite 在瀏覽器內執行。",
+            "kind": "term",
+            "reason": "讓編譯後的程式能在瀏覽器中執行的技術。\n在本文：支援 Datasette Lite 在瀏覽器內執行。",
+            "text": "WebAssembly",
+            "unavailable": false
+          }
+        ],
+        "model": "chatgpt-web",
+        "provider": "chatgpt",
+        "unlocatedHighlights": [],
+        "unlocatedTerms": [
+          {
+            "explanation": "原始碼公開，但使用權可能受到額外限制。\n例子：允許閱讀程式碼，卻禁止特定企業使用。\n在本文：MITNC-1.0 屬於此類授權。",
+            "text": "source-available",
+            "unavailable": true
+          },
+          {
+            "explanation": "使用大量資料訓練語言模型基礎能力的階段。\n在本文：新版 Opus 將限制協助外部進行此類研究。",
+            "text": "LLM pretraining",
+            "unavailable": true
+          },
+          {
+            "explanation": "控制模型投入多少推理運算的強度設定。\n在本文：作者使用五種強度測試 SVG 生成能力。",
+            "text": "effort levels",
+            "unavailable": true
+          }
+        ],
+        "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
+      },
+      "mindmap": {
+        "generatedAt": 1797928045966,
+        "outline": "# Claude 5.6 與 AI 發展\n- 新模型發布\n  - Sonnet 5.6\n  - Opus 5.6\n  - 定價維持不變\n- AI 研究限制\n  - 預訓練研究\n    - 算力效率提升\n    - 自我改進風險\n  - 內外部權限差異\n  - 社群授權反制\n- 實際能力測試\n  - 機場變形機器人\n    - 動畫生成\n    - 物理重心\n  - AI 影片生成\n    - 工具能力差異\n    - 音訊視覺化\n  - SVG 生成\n    - 五種推理強度\n- 前沿模型競爭\n  - 免費 Sonnet 5.6\n  - 三大前沿模型\n  - DeepSeek 發布推測\n- 工具與開發趨勢\n  - Datasette 更新\n    - 權限追蹤\n    - 代理人資料處理\n    - 公開資料匯入\n    - 瀏覽器內執行\n    - 檔案儲存管理\n  - AI 設計流程\n    - 刪減多餘功能\n  - AI 價值認知差異\n  - 第三方模型評測",
+        "title": "Claude 5.6 與 AI 發展"
+      },
+      "readingDesk": {
+        "cards": [
+          {
+            "collapsed": false,
+            "id": "article-context",
+            "text": "",
+            "type": "context",
+            "x": 1341.47,
+            "y": 58.0547
+          }
+        ],
+        "updatedAt": 1797928149441,
+        "version": 1
+      }
+    },
+    {
       "url": "https://www.aboutamazon.com/amazon-ergo",
       "title": "Introducing Amazon Ergo: A fast, cost-effective open-weights model",
       "tags": [
@@ -5108,7 +5816,7 @@
     },
     {
       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "title": "克勞德作品5.6和克勞德十四行詩5.6介紹\\人本主義",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 \\ Anthropic",
       "tags": [
         "大型語言模型",
         "AI 代理人",
@@ -5618,7 +6326,7 @@
           "note": "AI：相同推理強度下，模型能力提升且執行成本下降。\n=> 模型升級不一定需要增加運算預算。",
           "range": {
             "anchors": {
-              "createdAt": 1797921384515,
+              "createdAt": 1797932059096,
               "end": {
                 "css": "div#_R_72t5fiv9kcnnb_-panel-0 > div.PA4F1q_media-column > figure._3ia3wq_frame > div._3ia3wq_footnote.JQQKta_rich:nth-of-type(2)",
                 "textOffset": 84

@@ -1,7 +1,7 @@
 {
   "type": "highlight-keeper-bulk",
   "version": 2,
-  "exportedAt": 1797927641878,
+  "exportedAt": 1797995519320,
   "pages": [
     {
       "url": "http://10.166.57.21:47194/workflow",
@@ -18287,26 +18287,26 @@
           "note": "傳統 embedding 通常是：\n\nchunk → embedding → 存進向量庫\n\n問題是每個 chunk 都被「單獨編碼」\n模型不知道它前後發生了什麼\n\n尤其是對話的搜尋:\n早上：會議在 3 點\n下午：會議改到 5 點\n使用者問：會議幾點？",
           "range": {
             "anchors": {
-              "createdAt": 1782886723241,
+              "createdAt": 1797931657120,
               "end": {
-                "css": "div#abstract1 > p.ltx_p",
+                "css": "p#abstract2\\.1",
                 "textOffset": 142
               },
               "quote": {
                 "exact": "encode text segments in isolation, ignoring their surrounding context and temporal order",
-                "prefix": "t  摘要\nExisting embedding models are inherently static: they ",
+                "prefix": "\n    \nExisting embedding models are inherently static: they ",
                 "suffix": ".\nThis paper introduces EvoEmbedding, a novel embedding mode"
               },
               "start": {
-                "css": "div#abstract1 > p.ltx_p",
+                "css": "p#abstract2\\.1",
                 "textOffset": 54
               },
               "version": 1
             },
-            "endOffset": 6,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[5]",
-            "startOffset": 7,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[3]",
+            "endOffset": 142,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[3]/p[1]/text()[1]",
+            "startOffset": 54,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[3]/p[1]/text()[1]",
             "text": "encode text segments in isolation, ignoring their surrounding context and temporal order"
           },
           "text": "encode text segments in isolation, ignoring their surrounding context and temporal order",
@@ -18319,9 +18319,9 @@
           "note": "作者做了一個專門訓練這種能力的資料集\n叫 EvoTrain-180K\n\n它包含：\n\nweb text\n多輪 dialogue\nmemory 類資料\ncoreference resolution\ntemporal understanding\nreasoning-based query\n\n最後產出 184,137 筆高品質樣本",
           "range": {
             "anchors": {
-              "createdAt": 1782886989712,
+              "createdAt": 1797931657125,
               "end": {
-                "css": "div#abstract1 > p.ltx_p > span.ltx_text.ltx_font_bold:nth-of-type(3)",
+                "css": "span#abstract2\\.1\\.3",
                 "textOffset": 13
               },
               "quote": {
@@ -18330,15 +18330,15 @@
                 "suffix": ", a diverse dataset for the joint optimization of latent mem"
               },
               "start": {
-                "css": "div#abstract1 > p.ltx_p > span.ltx_text.ltx_font_bold:nth-of-type(3)",
-                "textOffset": 0
+                "css": "p#abstract2\\.1",
+                "textOffset": 805
               },
               "version": 1
             },
             "endOffset": 13,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/span[3]/text()[1]",
-            "startOffset": 0,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/span[3]/text()[1]",
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[3]/p[1]/span[3]/text()[1]",
+            "startOffset": 577,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[3]/p[1]/text()[4]",
             "text": "EvoTrain-180K"
           },
           "text": "EvoTrain-180K",
@@ -18383,7 +18383,7 @@
           "note": "AI：EvoEmbedding 從 static semantic search 推進到 context-aware matching",
           "range": {
             "anchors": {
-              "createdAt": 1782887847584,
+              "createdAt": 1797931657125,
               "end": {
                 "css": "p#S6\\.p1\\.1",
                 "textOffset": 381
@@ -18399,10 +18399,10 @@
               },
               "version": 1
             },
-            "endOffset": 60,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[6]/div[1]/p[1]/text()[4]",
-            "startOffset": 118,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[6]/div[1]/p[1]/text()[3]",
+            "endOffset": 381,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[6]/div[1]/p[1]/text()[1]",
+            "startOffset": 289,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[6]/div[1]/p[1]/text()[1]",
             "text": "EvoEmbedding moves beyond static semantic search to achieve precise, context-aware matching."
           },
           "text": "EvoEmbedding moves beyond static semantic search to achieve precise, context-aware matching.",
@@ -18415,7 +18415,7 @@
           "note": "AI：目前 EvoEmbedding 尚未原生支援 multimodal retrieval",
           "range": {
             "anchors": {
-              "createdAt": 1782887847585,
+              "createdAt": 1797931657126,
               "end": {
                 "css": "p#S5\\.p4\\.1",
                 "textOffset": 323
@@ -18431,10 +18431,10 @@
               },
               "version": 1
             },
-            "endOffset": 99,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/div[4]/p[1]/text()[2]",
-            "startOffset": 10,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/div[4]/p[1]/text()[2]",
+            "endOffset": 311,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/div[4]/p[1]/text()[1]",
+            "startOffset": 222,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/div[4]/p[1]/text()[1]",
             "text": "the current implementation of EvoEmbedding lacks native support for multimodal retrieval."
           },
           "text": "the current implementation of EvoEmbedding lacks native support for multimodal retrieval.",
@@ -18447,7 +18447,7 @@
           "note": "AI：受限於訓練資料與計算資源，EvoEmbedding 在 out-of-domain 場景可能退化",
           "range": {
             "anchors": {
-              "createdAt": 1782887847586,
+              "createdAt": 1797931657126,
               "end": {
                 "css": "p#S5\\.p4\\.1",
                 "textOffset": 225
@@ -18463,8 +18463,8 @@
               },
               "version": 1
             },
-            "endOffset": 1,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/div[4]/p[1]/text()[2]",
+            "endOffset": 213,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/div[4]/p[1]/text()[1]",
             "startOffset": 127,
             "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/div[4]/p[1]/text()[1]",
             "text": "EvoEmbedding may exhibit degraded performance when applied to out-of-domain scenarios."
@@ -18575,7 +18575,7 @@
           "note": "AI：latent memory 的目的不是記住所有內容，而是學會如何查詢過去事件",
           "range": {
             "anchors": {
-              "createdAt": 1782887847588,
+              "createdAt": 1797931657127,
               "end": {
                 "css": "p#S5\\.p1\\.1",
                 "textOffset": 471
@@ -18591,10 +18591,10 @@
               },
               "version": 1
             },
-            "endOffset": 341,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/div[1]/p[1]/text()[3]",
-            "startOffset": 241,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/div[1]/p[1]/text()[3]",
+            "endOffset": 454,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/div[1]/p[1]/text()[1]",
+            "startOffset": 354,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/div[1]/p[1]/text()[1]",
             "text": "This does not require the model to memorize everything, but rather to know how to query past events."
           },
           "text": "This does not require the model to memorize everything, but rather to know how to query past events.",
@@ -18607,14 +18607,14 @@
           "note": "AI：缺乏全局上下文的 retrieval 本質上不夠理想",
           "range": {
             "anchors": {
-              "createdAt": 1782887847589,
+              "createdAt": 1797931657127,
               "end": {
                 "css": "p#S5\\.p1\\.1",
                 "textOffset": 65
               },
               "quote": {
                 "exact": "Retrieval without global context is suboptimal.",
-                "prefix": "ance.\n\n\n\n\n\n5 Discussion and Limitations\n\n\nWhy EvoEmbedding?\n",
+                "prefix": "mance.\n\n\n\n\n5 Discussion and Limitations\n\n\nWhy EvoEmbedding?\n",
                 "suffix": "\nIt is trivial to construct adversarial cases that deceive s"
               },
               "start": {
@@ -18624,9 +18624,9 @@
               "version": 1
             },
             "endOffset": 48,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/div[1]/p[1]/text()[2]",
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/div[1]/p[1]/text()[1]",
             "startOffset": 1,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/div[1]/p[1]/text()[2]",
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/div[1]/p[1]/text()[1]",
             "text": "Retrieval without global context is suboptimal."
           },
           "text": "Retrieval without global context is suboptimal.",
@@ -18639,7 +18639,7 @@
           "note": "AI：EvoEmbedding 犧牲 context encoding speed 來換取更低記憶體消耗",
           "range": {
             "anchors": {
-              "createdAt": 1782887847589,
+              "createdAt": 1797931657128,
               "end": {
                 "css": "p#S4\\.SS4\\.p1\\.1",
                 "textOffset": 894
@@ -18647,7 +18647,7 @@
               "quote": {
                 "exact": "Although it requires more time to encode the context, its compact latent memory state substantially lowers memory consumption",
                 "prefix": "ed for improved accuracy and reduced peak GPU memory usage. ",
-                "suffix": " and leads to the best retrieval performance.\n\n\n\n\n\n5 Discuss"
+                "suffix": " and leads to the best retrieval performance.\n\n\n\n\n5 Discussi"
               },
               "start": {
                 "css": "p#S4\\.SS4\\.p1\\.1",
@@ -18656,9 +18656,9 @@
               "version": 1
             },
             "endOffset": 231,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[4]/section[4]/div[1]/p[1]/text()[4]",
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[4]/section[4]/div[1]/p[1]/text()[2]",
             "startOffset": 106,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[4]/section[4]/div[1]/p[1]/text()[4]",
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[4]/section[4]/div[1]/p[1]/text()[2]",
             "text": "Although it requires more time to encode the context, its compact latent memory state substantially lowers memory consumption"
           },
           "text": "Although it requires more time to encode the context, its compact latent memory state substantially lowers memory consumption",
@@ -18703,15 +18703,15 @@
           "note": "AI：即使訓練資料量較少，EvoEmbedding 仍展現良好擴展性與泛化能力",
           "range": {
             "anchors": {
-              "createdAt": 1782887847590,
+              "createdAt": 1797931657128,
               "end": {
                 "css": "p#S3\\.SS3\\.p2\\.1",
                 "textOffset": 576
               },
               "quote": {
                 "exact": "EvoEmbedding demonstrates exceptional scalability and robust generalization.",
-                "prefix": "os (Wu et al., 2026; Zhao et al., 2026b; Nie et al., 2026), ",
-                "suffix": "\nFurther details are provided in Appendix A.\n\n\nTable 1: Retr"
+                "prefix": "os (Wu et al., 2026; Zhao et al., 2026b; Nie et al., 2026), ",
+                "suffix": "\nFurther details are provided in Appendix A.\n\n\nTable 1: Retr"
               },
               "start": {
                 "css": "p#S3\\.SS3\\.p2\\.1",
@@ -18720,9 +18720,9 @@
               "version": 1
             },
             "endOffset": 78,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[3]/section[3]/div[2]/p[1]/text()[4]",
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[3]/section[3]/div[2]/p[1]/text()[3]",
             "startOffset": 2,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[3]/section[3]/div[2]/p[1]/text()[4]",
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[3]/section[3]/div[2]/p[1]/text()[3]",
             "text": "EvoEmbedding demonstrates exceptional scalability and robust generalization."
           },
           "text": "EvoEmbedding demonstrates exceptional scalability and robust generalization.",
@@ -18831,9 +18831,9 @@
           "note": "AI：模型能根據 firstly、lastly 等時間詞準確對應到歷史階段",
           "range": {
             "anchors": {
-              "createdAt": 1782887847592,
+              "createdAt": 1797931657132,
               "end": {
-                "css": "p#S1\\.p5\\.2",
+                "css": "p#S1\\.p5\\.1",
                 "textOffset": 1564
               },
               "quote": {
@@ -18842,15 +18842,15 @@
                 "suffix": ", successfully decoupling temporal intents from coarse textu"
               },
               "start": {
-                "css": "p#S1\\.p5\\.2",
+                "css": "p#S1\\.p5\\.1",
                 "textOffset": 1414
               },
               "version": 1
             },
             "endOffset": 83,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[20]",
-            "startOffset": 6,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[17]",
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[15]",
+            "startOffset": 59,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[13]",
             "text": "When confronted with temporal keywords such as ‘firstly’ or ‘lastly’, the query-context similarities peak distinctly at the targeted historical stages"
           },
           "text": "When confronted with temporal keywords such as ‘firstly’ or ‘lastly’, the query-context similarities peak distinctly at the targeted historical stages",
@@ -18863,26 +18863,26 @@
           "note": "AI：EvoEmbedding 可以作為 plug-and-play 模組提升既有 agentic memory 系統",
           "range": {
             "anchors": {
-              "createdAt": 1782887847592,
+              "createdAt": 1797931657134,
               "end": {
-                "css": "p#S1\\.p5\\.2",
+                "css": "p#S1\\.p5\\.1",
                 "textOffset": 1148
               },
               "quote": {
                 "exact": "EvoEmbedding seamlessly integrates into existing agentic memory systems and delivers substantial gains",
-                "prefix": "t al., 2026a).\n(iii) Enhancement of agentic memory systems.\n",
+                "prefix": "t al., 2026a).\n(iii) Enhancement of agentic memory systems.\n",
                 "suffix": " (e.g., +19.2% for A-MEM and +13.5% for LightMem), consisten"
               },
               "start": {
-                "css": "p#S1\\.p5\\.2",
+                "css": "p#S1\\.p5\\.1",
                 "textOffset": 1046
               },
               "version": 1
             },
-            "endOffset": 18,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[14]",
+            "endOffset": 104,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[12]",
             "startOffset": 2,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[13]",
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[12]",
             "text": "EvoEmbedding seamlessly integrates into existing agentic memory systems and delivers substantial gains"
           },
           "text": "EvoEmbedding seamlessly integrates into existing agentic memory systems and delivers substantial gains",
@@ -18895,26 +18895,26 @@
           "note": "AI：EvoEmbedding-4B 讓簡單 RAG 在 LongMemEval-s 上以較低 token 消耗取得最高準確率",
           "range": {
             "anchors": {
-              "createdAt": 1782887847593,
+              "createdAt": 1797931657137,
               "end": {
-                "css": "p#S1\\.p5\\.2",
+                "css": "p#S1\\.p5\\.1",
                 "textOffset": 846
               },
               "quote": {
                 "exact": "naive RAG with EvoEmbedding-4B achieves the highest accuracy with minimal token consumption on LongMemEval-s",
-                "prefix": "ength of 1.2K).\nFurthermore, as depicted in Fig. 2 (Right), ",
-                "suffix": " (Wu et al., 2026), substantially outperforming memory-based"
+                "prefix": "ength of 1.2K).\nFurthermore, as depicted in Fig. 2 (Right), ",
+                "suffix": " (Wu et al., 2026), substantially outperforming memory-based"
               },
               "start": {
-                "css": "p#S1\\.p5\\.2",
+                "css": "p#S1\\.p5\\.1",
                 "textOffset": 738
               },
               "version": 1
             },
             "endOffset": 118,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[10]",
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[9]",
             "startOffset": 10,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[10]",
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[9]",
             "text": "naive RAG with EvoEmbedding-4B achieves the highest accuracy with minimal token consumption on LongMemEval-s"
           },
           "text": "naive RAG with EvoEmbedding-4B achieves the highest accuracy with minimal token consumption on LongMemEval-s",
@@ -18927,9 +18927,9 @@
           "note": "AI：EvoEmbedding 能泛化到 128K context 的理解與個人化任務",
           "range": {
             "anchors": {
-              "createdAt": 1782887847593,
+              "createdAt": 1797931657140,
               "end": {
-                "css": "p#S1\\.p5\\.2",
+                "css": "p#S1\\.p5\\.1",
                 "textOffset": 601
               },
               "quote": {
@@ -18938,15 +18938,15 @@
                 "suffix": " (10×\\times its maximum training window, and >100×\\times its"
               },
               "start": {
-                "css": "p#S1\\.p5\\.2",
+                "css": "p#S1\\.p5\\.1",
                 "textOffset": 474
               },
               "version": 1
             },
             "endOffset": 129,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[7]",
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[6]",
             "startOffset": 2,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[7]",
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[6]",
             "text": "EvoEmbedding generalizes to downstream long-context understanding and personalization tasks, effectively handling 128K contexts"
           },
           "text": "EvoEmbedding generalizes to downstream long-context understanding and personalization tasks, effectively handling 128K contexts",
@@ -18959,26 +18959,26 @@
           "note": "AI：EvoEmbedding 在八個 long-context retrieval benchmark 上取得最高整體準確率",
           "range": {
             "anchors": {
-              "createdAt": 1782887847593,
+              "createdAt": 1797931657144,
               "end": {
-                "css": "p#S1\\.p5\\.2",
+                "css": "p#S1\\.p5\\.1",
                 "textOffset": 295
               },
               "quote": {
                 "exact": "EvoEmbedding yields the highest overall accuracy across eight long-context benchmarks.",
-                "prefix": "of-the-art retrieval performance.\nAs illustrated in Fig. 1, ",
-                "suffix": "\nIt surpasses generalist KaLM-Embedding-Gemma3-12B (Zhao et "
+                "prefix": "of-the-art retrieval performance.\nAs illustrated in Fig. 1, ",
+                "suffix": "\nIt surpasses generalist KaLM-Embedding-Gemma3-12B (Zhao et "
               },
               "start": {
-                "css": "p#S1\\.p5\\.2",
+                "css": "p#S1\\.p5\\.1",
                 "textOffset": 209
               },
               "version": 1
             },
             "endOffset": 88,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[4]",
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[3]",
             "startOffset": 2,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[4]",
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[3]",
             "text": "EvoEmbedding yields the highest overall accuracy across eight long-context benchmarks."
           },
           "text": "EvoEmbedding yields the highest overall accuracy across eight long-context benchmarks.",
@@ -18991,7 +18991,7 @@
           "note": "AI：模型能把時間動態與跨段關聯壓縮進 embedding 表示中",
           "range": {
             "anchors": {
-              "createdAt": 1782887847594,
+              "createdAt": 1797931657144,
               "end": {
                 "css": "p#S1\\.p4\\.1",
                 "textOffset": 574
@@ -19007,10 +19007,10 @@
               },
               "version": 1
             },
-            "endOffset": 26,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[4]/p[1]/text()[6]",
+            "endOffset": 431,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[4]/p[1]/text()[3]",
             "startOffset": 268,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[4]/p[1]/text()[4]",
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[4]/p[1]/text()[3]",
             "text": "This design allows EvoEmbedding to recurrently compress ongoing contexts, injecting rich temporal dynamics and cross-segment associations into the representations."
           },
           "text": "This design allows EvoEmbedding to recurrently compress ongoing contexts, injecting rich temporal dynamics and cross-segment associations into the representations.",
@@ -19023,14 +19023,14 @@
           "note": "AI：現有 RAG 優化方法雖能改善問題，但會增加計算成本與推論延遲",
           "range": {
             "anchors": {
-              "createdAt": 1782887847594,
+              "createdAt": 1797931657144,
               "end": {
                 "css": "p#S1\\.p3\\.1",
                 "textOffset": 1222
               },
               "quote": {
                 "exact": "Although these approaches alleviate certain issues, they incur substantial computational overhead, increase inference latency, and remain suboptimal.",
-                "prefix": "orkflow orchestration (Nie et al., 2026; Liu et al., 2026).\n",
+                "prefix": "orkflow orchestration (Nie et al., 2026; Liu et al., 2026).\n",
                 "suffix": "\n\n\nThis paper introduces EvoEmbedding, which overcomes the f"
               },
               "start": {
@@ -19040,9 +19040,9 @@
               "version": 1
             },
             "endOffset": 151,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[3]/p[1]/text()[9]",
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[3]/p[1]/text()[8]",
             "startOffset": 2,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[3]/p[1]/text()[9]",
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[3]/p[1]/text()[8]",
             "text": "Although these approaches alleviate certain issues, they incur substantial computational overhead, increase inference latency, and remain suboptimal."
           },
           "text": "Although these approaches alleviate certain issues, they incur substantial computational overhead, increase inference latency, and remain suboptimal.",
@@ -19055,7 +19055,7 @@
           "note": "AI：static embedding 對指代消解與時間推理等任務能力不足",
           "range": {
             "anchors": {
-              "createdAt": 1782887847594,
+              "createdAt": 1797931657145,
               "end": {
                 "css": "p#S1\\.p2\\.1",
                 "textOffset": 688
@@ -19063,7 +19063,7 @@
               "quote": {
                 "exact": "rendering them ill-equipped for complex contextual understanding, such as coreference resolution and temporal reasoning",
                 "prefix": "apability to the mere discrimination of semantic relevance, ",
-                "suffix": " (Guo et al., 2024; Weller et al., 2025).\nAs illustrated in "
+                "suffix": " (Guo et al., 2024; Weller et al., 2025).\nAs illustrated in "
               },
               "start": {
                 "css": "p#S1\\.p2\\.1",
@@ -19071,10 +19071,10 @@
               },
               "version": 1
             },
-            "endOffset": 10,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[2]/p[1]/text()[10]",
-            "startOffset": 68,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[2]/p[1]/text()[9]",
+            "endOffset": 203,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[2]/p[1]/text()[3]",
+            "startOffset": 84,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[2]/p[1]/text()[3]",
             "text": "rendering them ill-equipped for complex contextual understanding, such as coreference resolution and temporal reasoning"
           },
           "text": "rendering them ill-equipped for complex contextual understanding, such as coreference resolution and temporal reasoning",
@@ -19087,14 +19087,14 @@
           "note": "AI：傳統 embedding 訓練偏向語意相似度判斷，難處理深層上下文理解",
           "range": {
             "anchors": {
-              "createdAt": 1782887847594,
+              "createdAt": 1797931657145,
               "end": {
                 "css": "p#S1\\.p2\\.1",
                 "textOffset": 567
               },
               "quote": {
                 "exact": "This restricts their capability to the mere discrimination of semantic relevance",
-                "prefix": "(Chen et al., 2024; Zhang et al., 2025; Zhao et al., 2025). ",
+                "prefix": "(Chen et al., 2024; Zhang et al., 2025; Zhao et al., 2025). ",
                 "suffix": ", rendering them ill-equipped for complex contextual underst"
               },
               "start": {
@@ -19103,10 +19103,10 @@
               },
               "version": 1
             },
-            "endOffset": 66,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[2]/p[1]/text()[9]",
+            "endOffset": 82,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[2]/p[1]/text()[3]",
             "startOffset": 2,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[2]/p[1]/text()[8]",
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[2]/p[1]/text()[3]",
             "text": "This restricts their capability to the mere discrimination of semantic relevance"
           },
           "text": "This restricts their capability to the mere discrimination of semantic relevance",
@@ -19119,7 +19119,7 @@
           "note": "AI：現有方法常把文字切段後各自編碼，導致跨段脈絡被切斷",
           "range": {
             "anchors": {
-              "createdAt": 1782887847595,
+              "createdAt": 1797931657145,
               "end": {
                 "css": "p#S1\\.p2\\.1",
                 "textOffset": 167
@@ -19127,7 +19127,7 @@
               "quote": {
                 "exact": "existing methods typically extract and encode text segments in isolation",
                 "prefix": "ies in two key flaws of current retrieval pipelines. First, ",
-                "suffix": " (Gao et al., 2023; Sarthi et al., 2024), a process that inh"
+                "suffix": " (Gao et al., 2023; Sarthi et al., 2024), a process that inh"
               },
               "start": {
                 "css": "p#S1\\.p2\\.1",
@@ -19135,8 +19135,8 @@
               },
               "version": 1
             },
-            "endOffset": 9,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[2]/p[1]/xt-mark[1]/text()[1]",
+            "endOffset": 167,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[2]/p[1]/text()[1]",
             "startOffset": 95,
             "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[2]/p[1]/text()[1]",
             "text": "existing methods typically extract and encode text segments in isolation"
@@ -19151,15 +19151,15 @@
           "note": "AI：錯誤或不精準的 retrieval 會把雜訊帶入生成流程",
           "range": {
             "anchors": {
-              "createdAt": 1782887847595,
+              "createdAt": 1797931657145,
               "end": {
                 "css": "p#S1\\.p1\\.1",
                 "textOffset": 795
               },
               "quote": {
                 "exact": "often introduce noise into the generation process",
-                "prefix": "formation (Maharana et al., 2024; Weller et al., 2025), and ",
-                "suffix": " (Liu et al., 2024).\n\n\nThe root cause of this limitation lie"
+                "prefix": "formation (Maharana et al., 2024; Weller et al., 2025), and ",
+                "suffix": " (Liu et al., 2024).\n\n\nThe root cause of this limitation lie"
               },
               "start": {
                 "css": "p#S1\\.p1\\.1",
@@ -19168,9 +19168,9 @@
               "version": 1
             },
             "endOffset": 55,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[1]/p[1]/text()[13]",
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[1]/p[1]/text()[5]",
             "startOffset": 6,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[1]/p[1]/text()[13]",
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[1]/p[1]/text()[5]",
             "text": "often introduce noise into the generation process"
           },
           "text": "often introduce noise into the generation process",
@@ -19183,7 +19183,7 @@
           "note": "AI：依賴 static representation 的 retrieval 系統在 long-context 中容易找不到真正目標資訊",
           "range": {
             "anchors": {
-              "createdAt": 1782887847595,
+              "createdAt": 1797931657145,
               "end": {
                 "css": "p#S1\\.p1\\.1",
                 "textOffset": 695
@@ -19191,7 +19191,7 @@
               "quote": {
                 "exact": "existing retrieval systems, which predominantly rely on static representations, frequently fail to retrieve the desired target information",
                 "prefix": "ynamic, sequential, and requires continuous state tracking, ",
-                "suffix": " (Maharana et al., 2024; Weller et al., 2025), and often int"
+                "suffix": " (Maharana et al., 2024; Weller et al., 2025), and often int"
               },
               "start": {
                 "css": "p#S1\\.p1\\.1",
@@ -19199,10 +19199,10 @@
               },
               "version": 1
             },
-            "endOffset": 76,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[1]/p[1]/text()[12]",
-            "startOffset": 83,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[1]/p[1]/text()[11]",
+            "endOffset": 275,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[1]/p[1]/text()[4]",
+            "startOffset": 137,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[1]/p[1]/text()[4]",
             "text": "existing retrieval systems, which predominantly rely on static representations, frequently fail to retrieve the desired target information"
           },
           "text": "existing retrieval systems, which predominantly rely on static representations, frequently fail to retrieve the desired target information",
@@ -19215,9 +19215,9 @@
           "note": "AI：segment-batching 能處理長度差異並把訓練加速 3.8 倍",
           "range": {
             "anchors": {
-              "createdAt": 1782887847596,
+              "createdAt": 1797931657148,
               "end": {
-                "css": "div#abstract1 > p.ltx_p > math.ltx_Math",
+                "css": "math#abstract2\\.m1",
                 "textOffset": 1
               },
               "quote": {
@@ -19226,15 +19226,15 @@
                 "suffix": "\\times.\nExtensive experiments show that our model not only o"
               },
               "start": {
-                "css": "div#abstract1 > p.ltx_p",
+                "css": "p#abstract2\\.1",
                 "textOffset": 1010
               },
               "version": 1
             },
             "endOffset": 1,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/math[1]/semantics[1]/mo[1]/text()[1]",
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[3]/p[1]/math[1]/semantics[1]/mo[1]/text()[1]",
             "startOffset": 192,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[12]",
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[3]/p[1]/text()[5]",
             "text": "segment-batching techniques that tackle significant length variance and accelerate training by 3.8×"
           },
           "text": "segment-batching techniques that tackle significant length variance and accelerate training by 3.8×",
@@ -19247,9 +19247,9 @@
           "note": "AI：memory queue 可避免 recurrent encoding 造成 representation collapse",
           "range": {
             "anchors": {
-              "createdAt": 1782887847596,
+              "createdAt": 1797931657151,
               "end": {
-                "css": "div#abstract1 > p.ltx_p",
+                "css": "p#abstract2\\.1",
                 "textOffset": 998
               },
               "quote": {
@@ -19258,15 +19258,15 @@
                 "suffix": ", alongside segment-batching techniques that tackle signific"
               },
               "start": {
-                "css": "div#abstract1 > p.ltx_p",
+                "css": "p#abstract2\\.1",
                 "textOffset": 910
               },
               "version": 1
             },
             "endOffset": 180,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[12]",
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[3]/p[1]/text()[5]",
             "startOffset": 92,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[12]",
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[3]/p[1]/text()[5]",
             "text": "we introduce a memory queue to prevent representation collapse during recurrent encoding"
           },
           "text": "we introduce a memory queue to prevent representation collapse during recurrent encoding",
@@ -19279,9 +19279,9 @@
           "note": "AI：同一個 query 可以根據不同上下文演化出不同 retrieval 目標",
           "range": {
             "anchors": {
-              "createdAt": 1782887847596,
+              "createdAt": 1797931657154,
               "end": {
-                "css": "div#abstract1 > p.ltx_p",
+                "css": "p#abstract2\\.1",
                 "textOffset": 712
               },
               "quote": {
@@ -19290,15 +19290,15 @@
                 "suffix": ", going beyond static semantic search.\nTo equip the model wi"
               },
               "start": {
-                "css": "div#abstract1 > p.ltx_p",
+                "css": "p#abstract2\\.1",
                 "textOffset": 598
               },
               "version": 1
             },
-            "endOffset": 38,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[10]",
-            "startOffset": 27,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[9]",
+            "endOffset": 484,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[3]/p[1]/text()[4]",
+            "startOffset": 370,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[3]/p[1]/text()[4]",
             "text": "for the same query, our model adapts its representation to retrieve distinct targets based on the evolving context"
           },
           "text": "for the same query, our model adapts its representation to retrieve distinct targets based on the evolving context",
@@ -19311,9 +19311,9 @@
           "note": "AI：模型透過持續更新的 latent memory 來保存上下文狀態",
           "range": {
             "anchors": {
-              "createdAt": 1782887847596,
+              "createdAt": 1797931657157,
               "end": {
-                "css": "div#abstract1 > p.ltx_p",
+                "css": "p#abstract2\\.1",
                 "textOffset": 502
               },
               "quote": {
@@ -19322,15 +19322,15 @@
                 "suffix": ", and uses it alongside the raw content to jointly generate "
               },
               "start": {
-                "css": "div#abstract1 > p.ltx_p",
+                "css": "p#abstract2\\.1",
                 "textOffset": 407
               },
               "version": 1
             },
-            "endOffset": 201,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[8]",
-            "startOffset": 106,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[8]",
+            "endOffset": 274,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[3]/p[1]/text()[4]",
+            "startOffset": 179,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[3]/p[1]/text()[4]",
             "text": "EvoEmbedding maintains a continuously updated latent memory as it sequentially processes inputs"
           },
           "text": "EvoEmbedding maintains a continuously updated latent memory as it sequentially processes inputs",
@@ -19343,9 +19343,9 @@
           "note": "AI：EvoEmbedding 專門處理資訊會變動、具順序性、需要追蹤狀態的 long-context 場景",
           "range": {
             "anchors": {
-              "createdAt": 1782887847597,
+              "createdAt": 1797931657160,
               "end": {
-                "css": "div#abstract1 > p.ltx_p",
+                "css": "p#abstract2\\.1",
                 "textOffset": 384
               },
               "quote": {
@@ -19354,15 +19354,15 @@
                 "suffix": "\nOur design is simple: EvoEmbedding maintains a continuously"
               },
               "start": {
-                "css": "div#abstract1 > p.ltx_p",
+                "css": "p#abstract2\\.1",
                 "textOffset": 260
               },
               "version": 1
             },
-            "endOffset": 83,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[8]",
+            "endOffset": 156,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[3]/p[1]/text()[4]",
             "startOffset": 32,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[6]",
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[3]/p[1]/text()[4]",
             "text": "It is tailored for long-context scenarios, where information is dynamic, sequential, and requires continuous state tracking."
           },
           "text": "It is tailored for long-context scenarios, where information is dynamic, sequential, and requires continuous state tracking.",
@@ -19375,9 +19375,9 @@
           "note": "AI：EvoEmbedding 的核心目標是產生可隨脈絡演化的 retrieval representation",
           "range": {
             "anchors": {
-              "createdAt": 1782887847597,
+              "createdAt": 1797931657162,
               "end": {
-                "css": "div#abstract1 > p.ltx_p",
+                "css": "p#abstract2\\.1",
                 "textOffset": 259
               },
               "quote": {
@@ -19386,15 +19386,15 @@
                 "suffix": "\nIt is tailored for long-context scenarios, where informatio"
               },
               "start": {
-                "css": "div#abstract1 > p.ltx_p",
+                "css": "p#abstract2\\.1",
                 "textOffset": 144
               },
               "version": 1
             },
             "endOffset": 31,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[6]",
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[3]/p[1]/text()[4]",
             "startOffset": 2,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[4]",
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[3]/p[1]/text()[2]",
             "text": "This paper introduces EvoEmbedding, a novel embedding model that generates evolvable representations for retrieval."
           },
           "text": "This paper introduces EvoEmbedding, a novel embedding model that generates evolvable representations for retrieval.",
@@ -19408,7 +19408,12 @@
         "provider": "chatgpt",
         "url": "https://arxiv.org/html/2606.21649"
       },
-      "mindmap": null
+      "mindmap": null,
+      "readingDesk": {
+        "cards": [],
+        "updatedAt": 1797931696963,
+        "version": 1
+      }
     },
     {
       "url": "https://arxiv.org/html/2607.02770v1",
@@ -47419,7 +47424,7 @@
     },
     {
       "url": "https://careers.qualcomm.com/careers/job/446722815661?hl=en",
-      "title": "專案分析師（助理）| 高通公司",
+      "title": "Project Analyst, Associate | Qualcomm",
       "tags": [],
       "entries": [
         {
@@ -52563,26 +52568,26 @@
           "note": "AI：目前 API 尚未提供手動清除提示詞快取的功能。",
           "range": {
             "anchors": {
-              "createdAt": 1783060039792,
+              "createdAt": 1797931649289,
               "end": {
-                "css": "article#mainContent",
-                "textOffset": 7105
+                "css": "div#expander-_r93R_0_",
+                "textOffset": 53
               },
               "quote": {
                 "exact": "Manual cache clearing is not currently available.",
-                "prefix": "ached prompt.\n\n\nIs there a way to manually clear the cache?\n",
-                "suffix": " Prompts that have not been encountered recently are automat"
+                "prefix": "oduce identical outputs.\nCan I manually clear the cache?No. ",
+                "suffix": " Cache entries expire according to the model’s cache lifetim"
               },
               "start": {
-                "css": "article#mainContent",
-                "textOffset": 7056
+                "css": "div#expander-_r93R_0_",
+                "textOffset": 4
               },
               "version": 1
             },
-            "endOffset": 49,
-            "endXPath": "/html[1]/body[1]/div[3]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/ol[3]/li[3]/p[2]/text()[1]",
-            "startOffset": 1,
-            "startXPath": "/html[1]/body[1]/div[3]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/ol[3]/li[3]/text()[2]",
+            "endOffset": 53,
+            "endXPath": "/html[1]/body[1]/div[5]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/astro-island[30]/div[1]/div[1]/astro-slot[1]/p[1]/text()[1]",
+            "startOffset": 4,
+            "startXPath": "/html[1]/body[1]/div[5]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/astro-island[30]/div[1]/div[1]/astro-slot[1]/p[1]/text()[1]",
             "text": "Manual cache clearing is not currently available."
           },
           "text": "Manual cache clearing is not currently available.",
@@ -113914,7 +113919,14 @@
     {
       "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided",
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "tags": [],
+      "tags": [
+        "大型語言模型",
+        "AI 安全",
+        "模型評測",
+        "多模態模型",
+        "AI 代理人",
+        "Anthropic"
+      ],
       "entries": [
         {
           "color": "#fff5b8",
@@ -113947,10 +113959,670 @@
           },
           "text": "RSI - Recursive Self-Improvement",
           "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797928045821,
+          "id": "hk-ai-preview-1797928045820-99609",
+          "kind": "passage",
+          "note": "AI：Opus 5.6 在第三方評測中超越前代模型。\n=> 外部評測提供模型能力提升的量化證據。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797928045819,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 16347
+              },
+              "quote": {
+                "exact": "Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5.",
+                "prefix": "e Index at less than half the Cost per Task versus Fable 5.2",
+                "suffix": " It is strong at every effort level: Opus 5.6 (low) scores h"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 16206
+              },
+              "version": 1
+            },
+            "endOffset": 141,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/blockquote[8]/p[2]/text()[1]",
+            "startOffset": 193,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/blockquote[8]/p[1]/text()[1]",
+            "text": "Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5."
+          },
+          "text": "Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5.",
+          "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1797928045821,
+          "id": "hk-ai-preview-1797928045821-21785",
+          "kind": "passage",
+          "note": "AI：透過瀏覽器直接執行資料探索工具。\n=> 降低資料應用的部署門檻。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797928045821,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 15019
+              },
+              "quote": {
+                "exact": "Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly",
+                "prefix": "he <datasette-lite> Web Component (Datasette Advent Day 20):",
+                "suffix": " - see this previous video for more on how that works.Until "
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 14931
+              },
+              "version": 1
+            },
+            "endOffset": 74,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[83]/span[1]/text()[1]",
+            "startOffset": 1,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[82]/span[2]/text()[1]",
+            "text": "Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly"
+          },
+          "text": "Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly",
+          "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797928045822,
+          "id": "hk-ai-preview-1797928045821-35400",
+          "kind": "passage",
+          "note": "AI：設計師可能從建立功能轉向刪除多餘功能。\n=> AI 生成過多內容可能反而增加設計工作。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797928045821,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 12174
+              },
+              "quote": {
+                "exact": "Designers ironically will become de-constructors instead of ‘builders’.",
+                "prefix": "sions on which features generated by the Al tool to remove. ",
+                "suffix": "Hang Xu, with the perfect illustration of working with codin"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 12103
+              },
+              "version": 1
+            },
+            "endOffset": 190,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/blockquote[6]/p[2]/text()[1]",
+            "startOffset": 119,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/blockquote[6]/p[2]/text()[1]",
+            "text": "Designers ironically will become de-constructors instead of ‘builders’."
+          },
+          "text": "Designers ironically will become de-constructors instead of ‘builders’.",
+          "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1797928045822,
+          "id": "hk-ai-preview-1797928045822-18171",
+          "kind": "term",
+          "note": "AI：讓編譯後的程式能在瀏覽器中執行的技術。\n在本文：支援 Datasette Lite 在瀏覽器內執行。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797928045822,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 8752
+              },
+              "quote": {
+                "exact": "WebAssembly",
+                "prefix": "most every platform, but was missing the Emscripten/Pyodide/",
+                "suffix": " build.I shipped my own wheel to PyPI under the name re2-pyo"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 8741
+              },
+              "version": 1
+            },
+            "endOffset": 78,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[44]/span[2]/text()[1]",
+            "startOffset": 67,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[44]/span[2]/text()[1]",
+            "text": "WebAssembly"
+          },
+          "text": "WebAssembly",
+          "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1797928045822,
+          "id": "hk-ai-preview-1797928045822-88663",
+          "kind": "passage",
+          "note": "AI：AI 代理人可以建議並設定資料轉換操作。\n=> AI 從回答問題逐漸融入實際資料工作流。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797928045822,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 8372
+              },
+              "quote": {
+                "exact": "The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data.",
+                "prefix": "like Geocoding or extracting data using regular expressions.",
+                "suffix": "Release: re2-pyodide v1.1.20261208Google’s re2 library provi"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 8230
+              },
+              "version": 1
+            },
+            "endOffset": 142,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[41]/text()[1]",
+            "startOffset": 156,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[40]/text()[1]",
+            "text": "The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data."
+          },
+          "text": "The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data.",
+          "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1797928045823,
+          "id": "hk-ai-preview-1797928045823-5121",
+          "kind": "passage",
+          "note": "AI：作者認為 Sonnet 5.6 可能是最強免費模型。\n=> 前沿模型能力的取得門檻正在降低。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797928045822,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 5520
+              },
+              "quote": {
+                "exact": "I believe that means that Sonnet 5.6 now represents the frontier in terms of freely available models.",
+                "prefix": " as the free tier for their consumer-facing Claude product. ",
+                "suffix": "Is the frontier December model generation complete?December "
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 5419
+              },
+              "version": 1
+            },
+            "endOffset": 271,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[23]/text()[1]",
+            "startOffset": 170,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[23]/text()[1]",
+            "text": "I believe that means that Sonnet 5.6 now represents the frontier in terms of freely available models."
+          },
+          "text": "I believe that means that Sonnet 5.6 now represents the frontier in terms of freely available models.",
+          "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1797928045823,
+          "id": "hk-ai-preview-1797928045823-23180",
+          "kind": "passage",
+          "note": "AI：使用相同提示詞測試不同模型與推理強度。\n=> 透過實際產物觀察模型的生成表現。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797928045823,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 4811
+              },
+              "quote": {
+                "exact": "I ran “Generate an SVG of a pelican riding a bicycle” against both Sonnet 5.6 and Opus 5.6 at all five of their effort levels - low, medium, high, xhigh, max.",
+                "prefix": "name Gary!And some pelicans riding bicycles for good measure",
+                "suffix": " Here are the max pelicans for Sonnet and for Opus:Meanwhile"
+              },
+              "start": {
+                "css": "article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup > h4.header-anchor-post:nth-of-type(3)",
+                "textOffset": 50
+              },
+              "version": 1
+            },
+            "endOffset": 68,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[18]/span[3]/text()[1]",
+            "startOffset": 50,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/h4[3]/text()[1]",
+            "text": "I ran “Generate an SVG of a pelican riding a bicycle” against both Sonnet 5.6 and Opus 5.6 at all five of their effort levels - low, medium, high, xhigh, max."
+          },
+          "text": "I ran “Generate an SVG of a pelican riding a bicycle” against both Sonnet 5.6 and Opus 5.6 at all five of their effort levels - low, medium, high, xhigh, max.",
+          "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1797928045823,
+          "id": "hk-ai-preview-1797928045823-41031",
+          "kind": "passage",
+          "note": "AI：模型將音訊轉為圖像，利用視覺能力檢查。\n=> 展現面對工具限制時的自主解題能力。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797928045823,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 4392
+              },
+              "quote": {
+                "exact": "At one point I caught Opus 5.6 rendering out the sound as an image so it could use vision input to estimate if the levels were correct!",
+                "prefix": " it.This generation of models are creative problem-solvers. ",
+                "suffix": "Claude added a bunch of AI in-jokes and, like Astra before i"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 4257
+              },
+              "version": 1
+            },
+            "endOffset": 191,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[16]/text()[1]",
+            "startOffset": 56,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[16]/text()[1]",
+            "text": "At one point I caught Opus 5.6 rendering out the sound as an image so it could use vision input to estimate if the levels were correct!"
+          },
+          "text": "At one point I caught Opus 5.6 rendering out the sound as an image so it could use vision input to estimate if the levels were correct!",
+          "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1797928045824,
+          "id": "hk-ai-preview-1797928045823-11805",
+          "kind": "passage",
+          "note": "AI：兩個模型能使用的內容生成工具不同。\n=> 任務成果不完全取決於模型本身的能力。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797928045823,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 4053
+              },
+              "quote": {
+                "exact": "Astra had access to ChatGPT’s image generation model to create assets; Claude had to generate everything entirely with code.",
+                "prefix": "dvantage against GPT-6.3 Astra here for a couple of reasons:",
+                "suffix": "Astra has audio input now, and can evaluate its sound work d"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 3929
+              },
+              "version": 1
+            },
+            "endOffset": 124,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/ul[2]/li[1]/p[1]/text()[1]",
+            "startOffset": 80,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[15]/text()[1]",
+            "text": "Astra had access to ChatGPT’s image generation model to create assets; Claude had to generate everything entirely with code."
+          },
+          "text": "Astra had access to ChatGPT’s image generation model to create assets; Claude had to generate everything entirely with code.",
+          "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1797928045824,
+          "id": "hk-ai-preview-1797928045824-80044",
+          "kind": "passage",
+          "note": "AI：模型主動加入物理重心的視覺化功能。\n=> 展現理解抽象要求並轉化為具體功能的能力。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797928045824,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 3613
+              },
+              "quote": {
+                "exact": "It took “make sure the physics of the animation are credible” very seriously, adding a mode to the animation that illustrates the center of mass.",
+                "prefix": "vaScript animation, which I recorded as the following video:",
+                "suffix": "AI slop video generationI ramped the effort level up to Max "
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 3468
+              },
+              "version": 1
+            },
+            "endOffset": 79,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[12]/span[2]/text()[1]",
+            "startOffset": 42,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[11]/span[3]/text()[1]",
+            "text": "It took “make sure the physics of the animation are credible” very seriously, adding a mode to the animation that illustrates the center of mass."
+          },
+          "text": "It took “make sure the physics of the animation are credible” very seriously, adding a mode to the animation that illustrates the center of mass.",
+          "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
+        },
+        {
+          "color": "#ece3fa",
+          "createdAt": 1797928045824,
+          "id": "hk-ai-preview-1797928045824-79140",
+          "kind": "passage",
+          "note": "AI：社群透過排除 Anthropic 的授權條款表達反對。\n=> 顯示研究限制已引發開發者社群反彈。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797928045824,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 2504
+              },
+              "quote": {
+                "exact": "A new source-available (not Open Source) license called MITNC-1.0 for “MIT + NO CLAUDE” has started circulating that provides software on permissive terms for everyone except Anthropic, and has apparently shown up in 11,000 repos already.",
+                "prefix": "catch up.This new policy has gone down like a lead balloon. ",
+                "suffix": "Given the comparative strength of GPT-6.3 Astra and Gemini 4"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 2266
+              },
+              "version": 1
+            },
+            "endOffset": 9,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[7]/span[4]/text()[1]",
+            "startOffset": 51,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[7]/span[1]/text()[1]",
+            "text": "A new source-available (not Open Source) license called MITNC-1.0 for “MIT + NO CLAUDE” has started circulating that provides software on permissive terms for everyone except Anthropic, and has apparently shown up in 11,000 repos already."
+          },
+          "text": "A new source-available (not Open Source) license called MITNC-1.0 for “MIT + NO CLAUDE” has started circulating that provides software on permissive terms for everyone except Anthropic, and has apparently shown up in 11,000 repos already.",
+          "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1797928045824,
+          "id": "hk-ai-preview-1797928045824-70275",
+          "kind": "passage",
+          "note": "AI：Anthropic 內部研究模型不受相同限制。\n=> 形成內外部研究者之間的能力取得差異。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797928045824,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 1689
+              },
+              "quote": {
+                "exact": "Our own research models don’t have these limits.",
+                "prefix": "horitarian governments close the gap with democracies. [...]",
+                "suffix": " The same risks apply to us, but when our models help us fin"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 1641
+              },
+              "version": 1
+            },
+            "endOffset": 48,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/blockquote[1]/p[4]/text()[1]",
+            "startOffset": 383,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/blockquote[1]/p[3]/text()[1]",
+            "text": "Our own research models don’t have these limits."
+          },
+          "text": "Our own research models don’t have these limits.",
+          "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1797928045825,
+          "id": "hk-ai-preview-1797928045824-77995",
+          "kind": "term",
+          "note": "AI：讓相同運算資源產生更強模型的演算法。\n例子：改善訓練效率，在相同算力下提升模型能力。\n在本文：被 Anthropic 視為限制研究的主要原因。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797928045824,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 1156
+              },
+              "quote": {
+                "exact": "compute multipliers",
+                "prefix": "lar, models are getting increasingly capable at discovering ",
+                "suffix": ": algorithms that allow developers to build even more powerf"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 1137
+              },
+              "version": 1
+            },
+            "endOffset": 89,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/blockquote[1]/p[2]/text()[1]",
+            "startOffset": 70,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/blockquote[1]/p[2]/text()[1]",
+            "text": "compute multipliers"
+          },
+          "text": "compute multipliers",
+          "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1797928045825,
+          "id": "hk-ai-preview-1797928045825-23208",
+          "kind": "passage",
+          "note": "AI：Anthropic 開始限制模型協助預訓練研究。\n=> 模型使用權限成為研究成本之外的新限制。",
+          "range": {
+            "anchors": {
+              "createdAt": 1797928045825,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 1061
+              },
+              "quote": {
+                "exact": "Starting with our next Opus model, we’ll block research on LLM pretraining.",
+                "prefix": "ressed in this tweet by Anthropic co-founder Sam McCandlish:",
+                "suffix": " [...]In particular, models are getting increasingly capable"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 986
+              },
+              "version": 1
+            },
+            "endOffset": 75,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/blockquote[1]/p[1]/text()[1]",
+            "startOffset": 40,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[5]/span[3]/text()[1]",
+            "text": "Starting with our next Opus model, we’ll block research on LLM pretraining."
+          },
+          "text": "Starting with our next Opus model, we’ll block research on LLM pretraining.",
+          "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
         }
       ],
-      "note": null,
-      "mindmap": null
+      "note": {
+        "context": "核心觀點：Claude 5.6 展現更強的自主解題能力，但 Anthropic 對外部 AI 研究的新限制，引發安全治理與技術壟斷的爭議。\n\n1. 模型能力提升，研究權限卻受到限制\nSonnet 5.6 與 Opus 5.6 維持前代定價，能力進一步提升。\n\nAnthropic 開始限制外部研究者使用新版 Opus 進行 LLM 預訓練研究，但內部研究模型不受相同限制。\n\n官方認為 AI 加速模型研發可能帶來安全風險，作者則質疑這是否也構成競爭壁壘。\n\n2. 從生成內容到自主解決問題\n作者透過機場變形機器人、影片生成、SVG 繪圖測試模型能力。\n\nOpus 不只生成動畫，還加入物理重心的視覺化功能。\n\n在無法直接聆聽音訊的情況下，模型甚至將音訊轉為圖像進行檢查。\n\n3. 前沿模型競爭\nSonnet 5.6 已開放給免費使用者，作者認為它可能是目前最強的免費模型。\n\n根據 Artificial Analysis，Opus 5.6 的 Intelligence Index 達到 65 分，超越 Fable 5.2，且單項任務成本不到其一半。\n\n4. AI 工具與開發工作流\n電子報後半段介紹 Datasette 的資料處理代理人、瀏覽器部署及相關工具更新。\n\n另外也討論 AI 如何改變軟體設計流程，以及不同職業對 AI 價值的認知差異。",
+        "formatVersion": 2,
+        "generatedAt": 1797928045889,
+        "guideHighlights": [
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "Anthropic 開始限制模型協助預訓練研究。\n=> 模型使用權限成為研究成本之外的新限制。",
+            "source": "",
+            "text": "Starting with our next Opus model, we’ll block research on LLM pretraining.",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "Anthropic 內部研究模型不受相同限制。\n=> 形成內外部研究者之間的能力取得差異。",
+            "source": "",
+            "text": "Our own research models don’t have these limits.",
+            "unavailable": false
+          },
+          {
+            "color": "#ece3fa",
+            "extra": "",
+            "kind": "passage",
+            "reason": "社群透過排除 Anthropic 的授權條款表達反對。\n=> 顯示研究限制已引發開發者社群反彈。",
+            "source": "",
+            "text": "A new source-available (not Open Source) license called MITNC-1.0 for “MIT + NO CLAUDE” has started circulating that provides software on permissive terms for everyone except Anthropic, and has apparently shown up in 11,000 repos already.",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "模型主動加入物理重心的視覺化功能。\n=> 展現理解抽象要求並轉化為具體功能的能力。",
+            "source": "",
+            "text": "It took “make sure the physics of the animation are credible” very seriously, adding a mode to the animation that illustrates the center of mass.",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "兩個模型能使用的內容生成工具不同。\n=> 任務成果不完全取決於模型本身的能力。",
+            "source": "",
+            "text": "Astra had access to ChatGPT’s image generation model to create assets; Claude had to generate everything entirely with code.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "模型將音訊轉為圖像，利用視覺能力檢查。\n=> 展現面對工具限制時的自主解題能力。",
+            "source": "",
+            "text": "At one point I caught Opus 5.6 rendering out the sound as an image so it could use vision input to estimate if the levels were correct!",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "使用相同提示詞測試不同模型與推理強度。\n=> 透過實際產物觀察模型的生成表現。",
+            "source": "",
+            "text": "I ran “Generate an SVG of a pelican riding a bicycle” against both Sonnet 5.6 and Opus 5.6 at all five of their effort levels - low, medium, high, xhigh, max.",
+            "unavailable": false
+          },
+          {
+            "color": "#fff5b8",
+            "extra": "",
+            "kind": "passage",
+            "reason": "作者認為 Sonnet 5.6 可能是最強免費模型。\n=> 前沿模型能力的取得門檻正在降低。",
+            "source": "",
+            "text": "I believe that means that Sonnet 5.6 now represents the frontier in terms of freely available models.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "AI 代理人可以建議並設定資料轉換操作。\n=> AI 從回答問題逐漸融入實際資料工作流。",
+            "source": "",
+            "text": "The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data.",
+            "unavailable": false
+          },
+          {
+            "color": "#fff5b8",
+            "extra": "",
+            "kind": "passage",
+            "reason": "設計師可能從建立功能轉向刪除多餘功能。\n=> AI 生成過多內容可能反而增加設計工作。",
+            "source": "",
+            "text": "Designers ironically will become de-constructors instead of ‘builders’.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "透過瀏覽器直接執行資料探索工具。\n=> 降低資料應用的部署門檻。",
+            "source": "",
+            "text": "Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly",
+            "unavailable": false
+          },
+          {
+            "color": "#fff5b8",
+            "extra": "",
+            "kind": "passage",
+            "reason": "Opus 5.6 在第三方評測中超越前代模型。\n=> 外部評測提供模型能力提升的量化證據。",
+            "source": "",
+            "text": "Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5.",
+            "unavailable": false
+          }
+        ],
+        "guideTerms": [
+          {
+            "color": "#dfeefc",
+            "explanation": "讓相同運算資源產生更強模型的演算法。\n例子：改善訓練效率，在相同算力下提升模型能力。\n在本文：被 Anthropic 視為限制研究的主要原因。",
+            "kind": "term",
+            "reason": "讓相同運算資源產生更強模型的演算法。\n例子：改善訓練效率，在相同算力下提升模型能力。\n在本文：被 Anthropic 視為限制研究的主要原因。",
+            "text": "compute multipliers",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "covered": true,
+            "explanation": "使用大量資料訓練語言模型基礎能力的階段。\n在本文：新版 Opus 將限制協助外部進行此類研究。",
+            "kind": "term",
+            "reason": "使用大量資料訓練語言模型基礎能力的階段。\n在本文：新版 Opus 將限制協助外部進行此類研究。",
+            "text": "LLM pretraining",
+            "unavailable": true
+          },
+          {
+            "color": "#dfeefc",
+            "covered": true,
+            "explanation": "原始碼公開，但使用權可能受到額外限制。\n例子：允許閱讀程式碼，卻禁止特定企業使用。\n在本文：MITNC-1.0 屬於此類授權。",
+            "kind": "term",
+            "reason": "原始碼公開，但使用權可能受到額外限制。\n例子：允許閱讀程式碼，卻禁止特定企業使用。\n在本文：MITNC-1.0 屬於此類授權。",
+            "text": "source-available",
+            "unavailable": true
+          },
+          {
+            "color": "#dfeefc",
+            "covered": true,
+            "explanation": "控制模型投入多少推理運算的強度設定。\n在本文：作者使用五種強度測試 SVG 生成能力。",
+            "kind": "term",
+            "reason": "控制模型投入多少推理運算的強度設定。\n在本文：作者使用五種強度測試 SVG 生成能力。",
+            "text": "effort levels",
+            "unavailable": true
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "讓編譯後的程式能在瀏覽器中執行的技術。\n在本文：支援 Datasette Lite 在瀏覽器內執行。",
+            "kind": "term",
+            "reason": "讓編譯後的程式能在瀏覽器中執行的技術。\n在本文：支援 Datasette Lite 在瀏覽器內執行。",
+            "text": "WebAssembly",
+            "unavailable": false
+          }
+        ],
+        "model": "chatgpt-web",
+        "provider": "chatgpt",
+        "unlocatedHighlights": [],
+        "unlocatedTerms": [
+          {
+            "explanation": "原始碼公開，但使用權可能受到額外限制。\n例子：允許閱讀程式碼，卻禁止特定企業使用。\n在本文：MITNC-1.0 屬於此類授權。",
+            "text": "source-available",
+            "unavailable": true
+          },
+          {
+            "explanation": "使用大量資料訓練語言模型基礎能力的階段。\n在本文：新版 Opus 將限制協助外部進行此類研究。",
+            "text": "LLM pretraining",
+            "unavailable": true
+          },
+          {
+            "explanation": "控制模型投入多少推理運算的強度設定。\n在本文：作者使用五種強度測試 SVG 生成能力。",
+            "text": "effort levels",
+            "unavailable": true
+          }
+        ],
+        "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
+      },
+      "mindmap": {
+        "generatedAt": 1797928045966,
+        "outline": "# Claude 5.6 與 AI 發展\n- 新模型發布\n  - Sonnet 5.6\n  - Opus 5.6\n  - 定價維持不變\n- AI 研究限制\n  - 預訓練研究\n    - 算力效率提升\n    - 自我改進風險\n  - 內外部權限差異\n  - 社群授權反制\n- 實際能力測試\n  - 機場變形機器人\n    - 動畫生成\n    - 物理重心\n  - AI 影片生成\n    - 工具能力差異\n    - 音訊視覺化\n  - SVG 生成\n    - 五種推理強度\n- 前沿模型競爭\n  - 免費 Sonnet 5.6\n  - 三大前沿模型\n  - DeepSeek 發布推測\n- 工具與開發趨勢\n  - Datasette 更新\n    - 權限追蹤\n    - 代理人資料處理\n    - 公開資料匯入\n    - 瀏覽器內執行\n    - 檔案儲存管理\n  - AI 設計流程\n    - 刪減多餘功能\n  - AI 價值認知差異\n  - 第三方模型評測",
+        "title": "Claude 5.6 與 AI 發展"
+      },
+      "readingDesk": {
+        "cards": [
+          {
+            "collapsed": false,
+            "id": "article-context",
+            "text": "",
+            "type": "context",
+            "x": 1341.47,
+            "y": 58.0547
+          }
+        ],
+        "updatedAt": 1797928149441,
+        "version": 1
+      }
     },
     {
       "url": "https://superuser.com/questions/1559170/how-can-i-reduce-the-consumption-of-the-vmmem-process",
@@ -126468,7 +127140,7 @@
     },
     {
       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "title": "克勞德作品5.6和克勞德十四行詩5.6介紹\\人本主義",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 \\ Anthropic",
       "tags": [
         "大型語言模型",
         "AI 代理人",
@@ -126978,7 +127650,7 @@
           "note": "AI：相同推理強度下，模型能力提升且執行成本下降。\n=> 模型升級不一定需要增加運算預算。",
           "range": {
             "anchors": {
-              "createdAt": 1797921384515,
+              "createdAt": 1797932059096,
               "end": {
                 "css": "div#_R_72t5fiv9kcnnb_-panel-0 > div.PA4F1q_media-column > figure._3ia3wq_frame > div._3ia3wq_footnote.JQQKta_rich:nth-of-type(2)",
                 "textOffset": 84

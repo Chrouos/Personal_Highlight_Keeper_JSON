@@ -53,26 +53,26 @@
           "note": "AI：目前 API 尚未提供手動清除提示詞快取的功能。",
           "range": {
             "anchors": {
-              "createdAt": 1783060039792,
+              "createdAt": 1797931649289,
               "end": {
-                "css": "article#mainContent",
-                "textOffset": 7105
+                "css": "div#expander-_r93R_0_",
+                "textOffset": 53
               },
               "quote": {
                 "exact": "Manual cache clearing is not currently available.",
-                "prefix": "ached prompt.\n\n\nIs there a way to manually clear the cache?\n",
-                "suffix": " Prompts that have not been encountered recently are automat"
+                "prefix": "oduce identical outputs.\nCan I manually clear the cache?No. ",
+                "suffix": " Cache entries expire according to the model’s cache lifetim"
               },
               "start": {
-                "css": "article#mainContent",
-                "textOffset": 7056
+                "css": "div#expander-_r93R_0_",
+                "textOffset": 4
               },
               "version": 1
             },
-            "endOffset": 49,
-            "endXPath": "/html[1]/body[1]/div[3]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/ol[3]/li[3]/p[2]/text()[1]",
-            "startOffset": 1,
-            "startXPath": "/html[1]/body[1]/div[3]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/ol[3]/li[3]/text()[2]",
+            "endOffset": 53,
+            "endXPath": "/html[1]/body[1]/div[5]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/astro-island[30]/div[1]/div[1]/astro-slot[1]/p[1]/text()[1]",
+            "startOffset": 4,
+            "startXPath": "/html[1]/body[1]/div[5]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/astro-island[30]/div[1]/div[1]/astro-slot[1]/p[1]/text()[1]",
             "text": "Manual cache clearing is not currently available."
           },
           "text": "Manual cache clearing is not currently available.",

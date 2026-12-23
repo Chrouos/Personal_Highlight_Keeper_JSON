@@ -1521,26 +1521,26 @@
           "note": "傳統 embedding 通常是：\n\nchunk → embedding → 存進向量庫\n\n問題是每個 chunk 都被「單獨編碼」\n模型不知道它前後發生了什麼\n\n尤其是對話的搜尋:\n早上：會議在 3 點\n下午：會議改到 5 點\n使用者問：會議幾點？",
           "range": {
             "anchors": {
-              "createdAt": 1782886723241,
+              "createdAt": 1797931657120,
               "end": {
-                "css": "div#abstract1 > p.ltx_p",
+                "css": "p#abstract2\\.1",
                 "textOffset": 142
               },
               "quote": {
                 "exact": "encode text segments in isolation, ignoring their surrounding context and temporal order",
-                "prefix": "t  摘要\nExisting embedding models are inherently static: they ",
+                "prefix": "\n    \nExisting embedding models are inherently static: they ",
                 "suffix": ".\nThis paper introduces EvoEmbedding, a novel embedding mode"
               },
               "start": {
-                "css": "div#abstract1 > p.ltx_p",
+                "css": "p#abstract2\\.1",
                 "textOffset": 54
               },
               "version": 1
             },
-            "endOffset": 6,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[5]",
-            "startOffset": 7,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[3]",
+            "endOffset": 142,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[3]/p[1]/text()[1]",
+            "startOffset": 54,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[3]/p[1]/text()[1]",
             "text": "encode text segments in isolation, ignoring their surrounding context and temporal order"
           },
           "text": "encode text segments in isolation, ignoring their surrounding context and temporal order",
@@ -1553,9 +1553,9 @@
           "note": "作者做了一個專門訓練這種能力的資料集\n叫 EvoTrain-180K\n\n它包含：\n\nweb text\n多輪 dialogue\nmemory 類資料\ncoreference resolution\ntemporal understanding\nreasoning-based query\n\n最後產出 184,137 筆高品質樣本",
           "range": {
             "anchors": {
-              "createdAt": 1782886989712,
+              "createdAt": 1797931657125,
               "end": {
-                "css": "div#abstract1 > p.ltx_p > span.ltx_text.ltx_font_bold:nth-of-type(3)",
+                "css": "span#abstract2\\.1\\.3",
                 "textOffset": 13
               },
               "quote": {
@@ -1564,15 +1564,15 @@
                 "suffix": ", a diverse dataset for the joint optimization of latent mem"
               },
               "start": {
-                "css": "div#abstract1 > p.ltx_p > span.ltx_text.ltx_font_bold:nth-of-type(3)",
-                "textOffset": 0
+                "css": "p#abstract2\\.1",
+                "textOffset": 805
               },
               "version": 1
             },
             "endOffset": 13,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/span[3]/text()[1]",
-            "startOffset": 0,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/span[3]/text()[1]",
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[3]/p[1]/span[3]/text()[1]",
+            "startOffset": 577,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[3]/p[1]/text()[4]",
             "text": "EvoTrain-180K"
           },
           "text": "EvoTrain-180K",
@@ -1617,7 +1617,7 @@
           "note": "AI：EvoEmbedding 從 static semantic search 推進到 context-aware matching",
           "range": {
             "anchors": {
-              "createdAt": 1782887847584,
+              "createdAt": 1797931657125,
               "end": {
                 "css": "p#S6\\.p1\\.1",
                 "textOffset": 381
@@ -1633,10 +1633,10 @@
               },
               "version": 1
             },
-            "endOffset": 60,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[6]/div[1]/p[1]/text()[4]",
-            "startOffset": 118,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[6]/div[1]/p[1]/text()[3]",
+            "endOffset": 381,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[6]/div[1]/p[1]/text()[1]",
+            "startOffset": 289,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[6]/div[1]/p[1]/text()[1]",
             "text": "EvoEmbedding moves beyond static semantic search to achieve precise, context-aware matching."
           },
           "text": "EvoEmbedding moves beyond static semantic search to achieve precise, context-aware matching.",
@@ -1649,7 +1649,7 @@
           "note": "AI：目前 EvoEmbedding 尚未原生支援 multimodal retrieval",
           "range": {
             "anchors": {
-              "createdAt": 1782887847585,
+              "createdAt": 1797931657126,
               "end": {
                 "css": "p#S5\\.p4\\.1",
                 "textOffset": 323
@@ -1665,10 +1665,10 @@
               },
               "version": 1
             },
-            "endOffset": 99,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/div[4]/p[1]/text()[2]",
-            "startOffset": 10,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/div[4]/p[1]/text()[2]",
+            "endOffset": 311,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/div[4]/p[1]/text()[1]",
+            "startOffset": 222,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/div[4]/p[1]/text()[1]",
             "text": "the current implementation of EvoEmbedding lacks native support for multimodal retrieval."
           },
           "text": "the current implementation of EvoEmbedding lacks native support for multimodal retrieval.",
@@ -1681,7 +1681,7 @@
           "note": "AI：受限於訓練資料與計算資源，EvoEmbedding 在 out-of-domain 場景可能退化",
           "range": {
             "anchors": {
-              "createdAt": 1782887847586,
+              "createdAt": 1797931657126,
               "end": {
                 "css": "p#S5\\.p4\\.1",
                 "textOffset": 225
@@ -1697,8 +1697,8 @@
               },
               "version": 1
             },
-            "endOffset": 1,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/div[4]/p[1]/text()[2]",
+            "endOffset": 213,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/div[4]/p[1]/text()[1]",
             "startOffset": 127,
             "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/div[4]/p[1]/text()[1]",
             "text": "EvoEmbedding may exhibit degraded performance when applied to out-of-domain scenarios."
@@ -1809,7 +1809,7 @@
           "note": "AI：latent memory 的目的不是記住所有內容，而是學會如何查詢過去事件",
           "range": {
             "anchors": {
-              "createdAt": 1782887847588,
+              "createdAt": 1797931657127,
               "end": {
                 "css": "p#S5\\.p1\\.1",
                 "textOffset": 471
@@ -1825,10 +1825,10 @@
               },
               "version": 1
             },
-            "endOffset": 341,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/div[1]/p[1]/text()[3]",
-            "startOffset": 241,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/div[1]/p[1]/text()[3]",
+            "endOffset": 454,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/div[1]/p[1]/text()[1]",
+            "startOffset": 354,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/div[1]/p[1]/text()[1]",
             "text": "This does not require the model to memorize everything, but rather to know how to query past events."
           },
           "text": "This does not require the model to memorize everything, but rather to know how to query past events.",
@@ -1841,14 +1841,14 @@
           "note": "AI：缺乏全局上下文的 retrieval 本質上不夠理想",
           "range": {
             "anchors": {
-              "createdAt": 1782887847589,
+              "createdAt": 1797931657127,
               "end": {
                 "css": "p#S5\\.p1\\.1",
                 "textOffset": 65
               },
               "quote": {
                 "exact": "Retrieval without global context is suboptimal.",
-                "prefix": "ance.\n\n\n\n\n\n5 Discussion and Limitations\n\n\nWhy EvoEmbedding?\n",
+                "prefix": "mance.\n\n\n\n\n5 Discussion and Limitations\n\n\nWhy EvoEmbedding?\n",
                 "suffix": "\nIt is trivial to construct adversarial cases that deceive s"
               },
               "start": {
@@ -1858,9 +1858,9 @@
               "version": 1
             },
             "endOffset": 48,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/div[1]/p[1]/text()[2]",
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/div[1]/p[1]/text()[1]",
             "startOffset": 1,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/div[1]/p[1]/text()[2]",
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/div[1]/p[1]/text()[1]",
             "text": "Retrieval without global context is suboptimal."
           },
           "text": "Retrieval without global context is suboptimal.",
@@ -1873,7 +1873,7 @@
           "note": "AI：EvoEmbedding 犧牲 context encoding speed 來換取更低記憶體消耗",
           "range": {
             "anchors": {
-              "createdAt": 1782887847589,
+              "createdAt": 1797931657128,
               "end": {
                 "css": "p#S4\\.SS4\\.p1\\.1",
                 "textOffset": 894
@@ -1881,7 +1881,7 @@
               "quote": {
                 "exact": "Although it requires more time to encode the context, its compact latent memory state substantially lowers memory consumption",
                 "prefix": "ed for improved accuracy and reduced peak GPU memory usage. ",
-                "suffix": " and leads to the best retrieval performance.\n\n\n\n\n\n5 Discuss"
+                "suffix": " and leads to the best retrieval performance.\n\n\n\n\n5 Discussi"
               },
               "start": {
                 "css": "p#S4\\.SS4\\.p1\\.1",
@@ -1890,9 +1890,9 @@
               "version": 1
             },
             "endOffset": 231,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[4]/section[4]/div[1]/p[1]/text()[4]",
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[4]/section[4]/div[1]/p[1]/text()[2]",
             "startOffset": 106,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[4]/section[4]/div[1]/p[1]/text()[4]",
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[4]/section[4]/div[1]/p[1]/text()[2]",
             "text": "Although it requires more time to encode the context, its compact latent memory state substantially lowers memory consumption"
           },
           "text": "Although it requires more time to encode the context, its compact latent memory state substantially lowers memory consumption",
@@ -1937,15 +1937,15 @@
           "note": "AI：即使訓練資料量較少，EvoEmbedding 仍展現良好擴展性與泛化能力",
           "range": {
             "anchors": {
-              "createdAt": 1782887847590,
+              "createdAt": 1797931657128,
               "end": {
                 "css": "p#S3\\.SS3\\.p2\\.1",
                 "textOffset": 576
               },
               "quote": {
                 "exact": "EvoEmbedding demonstrates exceptional scalability and robust generalization.",
-                "prefix": "os (Wu et al., 2026; Zhao et al., 2026b; Nie et al., 2026), ",
-                "suffix": "\nFurther details are provided in Appendix A.\n\n\nTable 1: Retr"
+                "prefix": "os (Wu et al., 2026; Zhao et al., 2026b; Nie et al., 2026), ",
+                "suffix": "\nFurther details are provided in Appendix A.\n\n\nTable 1: Retr"
               },
               "start": {
                 "css": "p#S3\\.SS3\\.p2\\.1",
@@ -1954,9 +1954,9 @@
               "version": 1
             },
             "endOffset": 78,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[3]/section[3]/div[2]/p[1]/text()[4]",
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[3]/section[3]/div[2]/p[1]/text()[3]",
             "startOffset": 2,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[3]/section[3]/div[2]/p[1]/text()[4]",
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[3]/section[3]/div[2]/p[1]/text()[3]",
             "text": "EvoEmbedding demonstrates exceptional scalability and robust generalization."
           },
           "text": "EvoEmbedding demonstrates exceptional scalability and robust generalization.",
@@ -2065,9 +2065,9 @@
           "note": "AI：模型能根據 firstly、lastly 等時間詞準確對應到歷史階段",
           "range": {
             "anchors": {
-              "createdAt": 1782887847592,
+              "createdAt": 1797931657132,
               "end": {
-                "css": "p#S1\\.p5\\.2",
+                "css": "p#S1\\.p5\\.1",
                 "textOffset": 1564
               },
               "quote": {
@@ -2076,15 +2076,15 @@
                 "suffix": ", successfully decoupling temporal intents from coarse textu"
               },
               "start": {
-                "css": "p#S1\\.p5\\.2",
+                "css": "p#S1\\.p5\\.1",
                 "textOffset": 1414
               },
               "version": 1
             },
             "endOffset": 83,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[20]",
-            "startOffset": 6,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[17]",
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[15]",
+            "startOffset": 59,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[13]",
             "text": "When confronted with temporal keywords such as ‘firstly’ or ‘lastly’, the query-context similarities peak distinctly at the targeted historical stages"
           },
           "text": "When confronted with temporal keywords such as ‘firstly’ or ‘lastly’, the query-context similarities peak distinctly at the targeted historical stages",
@@ -2097,26 +2097,26 @@
           "note": "AI：EvoEmbedding 可以作為 plug-and-play 模組提升既有 agentic memory 系統",
           "range": {
             "anchors": {
-              "createdAt": 1782887847592,
+              "createdAt": 1797931657134,
               "end": {
-                "css": "p#S1\\.p5\\.2",
+                "css": "p#S1\\.p5\\.1",
                 "textOffset": 1148
               },
               "quote": {
                 "exact": "EvoEmbedding seamlessly integrates into existing agentic memory systems and delivers substantial gains",
-                "prefix": "t al., 2026a).\n(iii) Enhancement of agentic memory systems.\n",
+                "prefix": "t al., 2026a).\n(iii) Enhancement of agentic memory systems.\n",
                 "suffix": " (e.g., +19.2% for A-MEM and +13.5% for LightMem), consisten"
               },
               "start": {
-                "css": "p#S1\\.p5\\.2",
+                "css": "p#S1\\.p5\\.1",
                 "textOffset": 1046
               },
               "version": 1
             },
-            "endOffset": 18,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[14]",
+            "endOffset": 104,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[12]",
             "startOffset": 2,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[13]",
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[12]",
             "text": "EvoEmbedding seamlessly integrates into existing agentic memory systems and delivers substantial gains"
           },
           "text": "EvoEmbedding seamlessly integrates into existing agentic memory systems and delivers substantial gains",
@@ -2129,26 +2129,26 @@
           "note": "AI：EvoEmbedding-4B 讓簡單 RAG 在 LongMemEval-s 上以較低 token 消耗取得最高準確率",
           "range": {
             "anchors": {
-              "createdAt": 1782887847593,
+              "createdAt": 1797931657137,
               "end": {
-                "css": "p#S1\\.p5\\.2",
+                "css": "p#S1\\.p5\\.1",
                 "textOffset": 846
               },
               "quote": {
                 "exact": "naive RAG with EvoEmbedding-4B achieves the highest accuracy with minimal token consumption on LongMemEval-s",
-                "prefix": "ength of 1.2K).\nFurthermore, as depicted in Fig. 2 (Right), ",
-                "suffix": " (Wu et al., 2026), substantially outperforming memory-based"
+                "prefix": "ength of 1.2K).\nFurthermore, as depicted in Fig. 2 (Right), ",
+                "suffix": " (Wu et al., 2026), substantially outperforming memory-based"
               },
               "start": {
-                "css": "p#S1\\.p5\\.2",
+                "css": "p#S1\\.p5\\.1",
                 "textOffset": 738
               },
               "version": 1
             },
             "endOffset": 118,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[10]",
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[9]",
             "startOffset": 10,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[10]",
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[9]",
             "text": "naive RAG with EvoEmbedding-4B achieves the highest accuracy with minimal token consumption on LongMemEval-s"
           },
           "text": "naive RAG with EvoEmbedding-4B achieves the highest accuracy with minimal token consumption on LongMemEval-s",
@@ -2161,9 +2161,9 @@
           "note": "AI：EvoEmbedding 能泛化到 128K context 的理解與個人化任務",
           "range": {
             "anchors": {
-              "createdAt": 1782887847593,
+              "createdAt": 1797931657140,
               "end": {
-                "css": "p#S1\\.p5\\.2",
+                "css": "p#S1\\.p5\\.1",
                 "textOffset": 601
               },
               "quote": {
@@ -2172,15 +2172,15 @@
                 "suffix": " (10×\\times its maximum training window, and >100×\\times its"
               },
               "start": {
-                "css": "p#S1\\.p5\\.2",
+                "css": "p#S1\\.p5\\.1",
                 "textOffset": 474
               },
               "version": 1
             },
             "endOffset": 129,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[7]",
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[6]",
             "startOffset": 2,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[7]",
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[6]",
             "text": "EvoEmbedding generalizes to downstream long-context understanding and personalization tasks, effectively handling 128K contexts"
           },
           "text": "EvoEmbedding generalizes to downstream long-context understanding and personalization tasks, effectively handling 128K contexts",
@@ -2193,26 +2193,26 @@
           "note": "AI：EvoEmbedding 在八個 long-context retrieval benchmark 上取得最高整體準確率",
           "range": {
             "anchors": {
-              "createdAt": 1782887847593,
+              "createdAt": 1797931657144,
               "end": {
-                "css": "p#S1\\.p5\\.2",
+                "css": "p#S1\\.p5\\.1",
                 "textOffset": 295
               },
               "quote": {
                 "exact": "EvoEmbedding yields the highest overall accuracy across eight long-context benchmarks.",
-                "prefix": "of-the-art retrieval performance.\nAs illustrated in Fig. 1, ",
-                "suffix": "\nIt surpasses generalist KaLM-Embedding-Gemma3-12B (Zhao et "
+                "prefix": "of-the-art retrieval performance.\nAs illustrated in Fig. 1, ",
+                "suffix": "\nIt surpasses generalist KaLM-Embedding-Gemma3-12B (Zhao et "
               },
               "start": {
-                "css": "p#S1\\.p5\\.2",
+                "css": "p#S1\\.p5\\.1",
                 "textOffset": 209
               },
               "version": 1
             },
             "endOffset": 88,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[4]",
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[3]",
             "startOffset": 2,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[4]",
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[5]/p[1]/text()[3]",
             "text": "EvoEmbedding yields the highest overall accuracy across eight long-context benchmarks."
           },
           "text": "EvoEmbedding yields the highest overall accuracy across eight long-context benchmarks.",
@@ -2225,7 +2225,7 @@
           "note": "AI：模型能把時間動態與跨段關聯壓縮進 embedding 表示中",
           "range": {
             "anchors": {
-              "createdAt": 1782887847594,
+              "createdAt": 1797931657144,
               "end": {
                 "css": "p#S1\\.p4\\.1",
                 "textOffset": 574
@@ -2241,10 +2241,10 @@
               },
               "version": 1
             },
-            "endOffset": 26,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[4]/p[1]/text()[6]",
+            "endOffset": 431,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[4]/p[1]/text()[3]",
             "startOffset": 268,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[4]/p[1]/text()[4]",
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[4]/p[1]/text()[3]",
             "text": "This design allows EvoEmbedding to recurrently compress ongoing contexts, injecting rich temporal dynamics and cross-segment associations into the representations."
           },
           "text": "This design allows EvoEmbedding to recurrently compress ongoing contexts, injecting rich temporal dynamics and cross-segment associations into the representations.",
@@ -2257,14 +2257,14 @@
           "note": "AI：現有 RAG 優化方法雖能改善問題，但會增加計算成本與推論延遲",
           "range": {
             "anchors": {
-              "createdAt": 1782887847594,
+              "createdAt": 1797931657144,
               "end": {
                 "css": "p#S1\\.p3\\.1",
                 "textOffset": 1222
               },
               "quote": {
                 "exact": "Although these approaches alleviate certain issues, they incur substantial computational overhead, increase inference latency, and remain suboptimal.",
-                "prefix": "orkflow orchestration (Nie et al., 2026; Liu et al., 2026).\n",
+                "prefix": "orkflow orchestration (Nie et al., 2026; Liu et al., 2026).\n",
                 "suffix": "\n\n\nThis paper introduces EvoEmbedding, which overcomes the f"
               },
               "start": {
@@ -2274,9 +2274,9 @@
               "version": 1
             },
             "endOffset": 151,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[3]/p[1]/text()[9]",
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[3]/p[1]/text()[8]",
             "startOffset": 2,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[3]/p[1]/text()[9]",
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[3]/p[1]/text()[8]",
             "text": "Although these approaches alleviate certain issues, they incur substantial computational overhead, increase inference latency, and remain suboptimal."
           },
           "text": "Although these approaches alleviate certain issues, they incur substantial computational overhead, increase inference latency, and remain suboptimal.",
@@ -2289,7 +2289,7 @@
           "note": "AI：static embedding 對指代消解與時間推理等任務能力不足",
           "range": {
             "anchors": {
-              "createdAt": 1782887847594,
+              "createdAt": 1797931657145,
               "end": {
                 "css": "p#S1\\.p2\\.1",
                 "textOffset": 688
@@ -2297,7 +2297,7 @@
               "quote": {
                 "exact": "rendering them ill-equipped for complex contextual understanding, such as coreference resolution and temporal reasoning",
                 "prefix": "apability to the mere discrimination of semantic relevance, ",
-                "suffix": " (Guo et al., 2024; Weller et al., 2025).\nAs illustrated in "
+                "suffix": " (Guo et al., 2024; Weller et al., 2025).\nAs illustrated in "
               },
               "start": {
                 "css": "p#S1\\.p2\\.1",
@@ -2305,10 +2305,10 @@
               },
               "version": 1
             },
-            "endOffset": 10,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[2]/p[1]/text()[10]",
-            "startOffset": 68,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[2]/p[1]/text()[9]",
+            "endOffset": 203,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[2]/p[1]/text()[3]",
+            "startOffset": 84,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[2]/p[1]/text()[3]",
             "text": "rendering them ill-equipped for complex contextual understanding, such as coreference resolution and temporal reasoning"
           },
           "text": "rendering them ill-equipped for complex contextual understanding, such as coreference resolution and temporal reasoning",
@@ -2321,14 +2321,14 @@
           "note": "AI：傳統 embedding 訓練偏向語意相似度判斷，難處理深層上下文理解",
           "range": {
             "anchors": {
-              "createdAt": 1782887847594,
+              "createdAt": 1797931657145,
               "end": {
                 "css": "p#S1\\.p2\\.1",
                 "textOffset": 567
               },
               "quote": {
                 "exact": "This restricts their capability to the mere discrimination of semantic relevance",
-                "prefix": "(Chen et al., 2024; Zhang et al., 2025; Zhao et al., 2025). ",
+                "prefix": "(Chen et al., 2024; Zhang et al., 2025; Zhao et al., 2025). ",
                 "suffix": ", rendering them ill-equipped for complex contextual underst"
               },
               "start": {
@@ -2337,10 +2337,10 @@
               },
               "version": 1
             },
-            "endOffset": 66,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[2]/p[1]/text()[9]",
+            "endOffset": 82,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[2]/p[1]/text()[3]",
             "startOffset": 2,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[2]/p[1]/text()[8]",
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[2]/p[1]/text()[3]",
             "text": "This restricts their capability to the mere discrimination of semantic relevance"
           },
           "text": "This restricts their capability to the mere discrimination of semantic relevance",
@@ -2353,7 +2353,7 @@
           "note": "AI：現有方法常把文字切段後各自編碼，導致跨段脈絡被切斷",
           "range": {
             "anchors": {
-              "createdAt": 1782887847595,
+              "createdAt": 1797931657145,
               "end": {
                 "css": "p#S1\\.p2\\.1",
                 "textOffset": 167
@@ -2361,7 +2361,7 @@
               "quote": {
                 "exact": "existing methods typically extract and encode text segments in isolation",
                 "prefix": "ies in two key flaws of current retrieval pipelines. First, ",
-                "suffix": " (Gao et al., 2023; Sarthi et al., 2024), a process that inh"
+                "suffix": " (Gao et al., 2023; Sarthi et al., 2024), a process that inh"
               },
               "start": {
                 "css": "p#S1\\.p2\\.1",
@@ -2369,8 +2369,8 @@
               },
               "version": 1
             },
-            "endOffset": 9,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[2]/p[1]/xt-mark[1]/text()[1]",
+            "endOffset": 167,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[2]/p[1]/text()[1]",
             "startOffset": 95,
             "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[2]/p[1]/text()[1]",
             "text": "existing methods typically extract and encode text segments in isolation"
@@ -2385,15 +2385,15 @@
           "note": "AI：錯誤或不精準的 retrieval 會把雜訊帶入生成流程",
           "range": {
             "anchors": {
-              "createdAt": 1782887847595,
+              "createdAt": 1797931657145,
               "end": {
                 "css": "p#S1\\.p1\\.1",
                 "textOffset": 795
               },
               "quote": {
                 "exact": "often introduce noise into the generation process",
-                "prefix": "formation (Maharana et al., 2024; Weller et al., 2025), and ",
-                "suffix": " (Liu et al., 2024).\n\n\nThe root cause of this limitation lie"
+                "prefix": "formation (Maharana et al., 2024; Weller et al., 2025), and ",
+                "suffix": " (Liu et al., 2024).\n\n\nThe root cause of this limitation lie"
               },
               "start": {
                 "css": "p#S1\\.p1\\.1",
@@ -2402,9 +2402,9 @@
               "version": 1
             },
             "endOffset": 55,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[1]/p[1]/text()[13]",
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[1]/p[1]/text()[5]",
             "startOffset": 6,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[1]/p[1]/text()[13]",
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[1]/p[1]/text()[5]",
             "text": "often introduce noise into the generation process"
           },
           "text": "often introduce noise into the generation process",
@@ -2417,7 +2417,7 @@
           "note": "AI：依賴 static representation 的 retrieval 系統在 long-context 中容易找不到真正目標資訊",
           "range": {
             "anchors": {
-              "createdAt": 1782887847595,
+              "createdAt": 1797931657145,
               "end": {
                 "css": "p#S1\\.p1\\.1",
                 "textOffset": 695
@@ -2425,7 +2425,7 @@
               "quote": {
                 "exact": "existing retrieval systems, which predominantly rely on static representations, frequently fail to retrieve the desired target information",
                 "prefix": "ynamic, sequential, and requires continuous state tracking, ",
-                "suffix": " (Maharana et al., 2024; Weller et al., 2025), and often int"
+                "suffix": " (Maharana et al., 2024; Weller et al., 2025), and often int"
               },
               "start": {
                 "css": "p#S1\\.p1\\.1",
@@ -2433,10 +2433,10 @@
               },
               "version": 1
             },
-            "endOffset": 76,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[1]/p[1]/text()[12]",
-            "startOffset": 83,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[1]/p[1]/text()[11]",
+            "endOffset": 275,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[1]/p[1]/text()[4]",
+            "startOffset": 137,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[1]/p[1]/text()[4]",
             "text": "existing retrieval systems, which predominantly rely on static representations, frequently fail to retrieve the desired target information"
           },
           "text": "existing retrieval systems, which predominantly rely on static representations, frequently fail to retrieve the desired target information",
@@ -2449,9 +2449,9 @@
           "note": "AI：segment-batching 能處理長度差異並把訓練加速 3.8 倍",
           "range": {
             "anchors": {
-              "createdAt": 1782887847596,
+              "createdAt": 1797931657148,
               "end": {
-                "css": "div#abstract1 > p.ltx_p > math.ltx_Math",
+                "css": "math#abstract2\\.m1",
                 "textOffset": 1
               },
               "quote": {
@@ -2460,15 +2460,15 @@
                 "suffix": "\\times.\nExtensive experiments show that our model not only o"
               },
               "start": {
-                "css": "div#abstract1 > p.ltx_p",
+                "css": "p#abstract2\\.1",
                 "textOffset": 1010
               },
               "version": 1
             },
             "endOffset": 1,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/math[1]/semantics[1]/mo[1]/text()[1]",
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[3]/p[1]/math[1]/semantics[1]/mo[1]/text()[1]",
             "startOffset": 192,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[12]",
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[3]/p[1]/text()[5]",
             "text": "segment-batching techniques that tackle significant length variance and accelerate training by 3.8×"
           },
           "text": "segment-batching techniques that tackle significant length variance and accelerate training by 3.8×",
@@ -2481,9 +2481,9 @@
           "note": "AI：memory queue 可避免 recurrent encoding 造成 representation collapse",
           "range": {
             "anchors": {
-              "createdAt": 1782887847596,
+              "createdAt": 1797931657151,
               "end": {
-                "css": "div#abstract1 > p.ltx_p",
+                "css": "p#abstract2\\.1",
                 "textOffset": 998
               },
               "quote": {
@@ -2492,15 +2492,15 @@
                 "suffix": ", alongside segment-batching techniques that tackle signific"
               },
               "start": {
-                "css": "div#abstract1 > p.ltx_p",
+                "css": "p#abstract2\\.1",
                 "textOffset": 910
               },
               "version": 1
             },
             "endOffset": 180,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[12]",
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[3]/p[1]/text()[5]",
             "startOffset": 92,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[12]",
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[3]/p[1]/text()[5]",
             "text": "we introduce a memory queue to prevent representation collapse during recurrent encoding"
           },
           "text": "we introduce a memory queue to prevent representation collapse during recurrent encoding",
@@ -2513,9 +2513,9 @@
           "note": "AI：同一個 query 可以根據不同上下文演化出不同 retrieval 目標",
           "range": {
             "anchors": {
-              "createdAt": 1782887847596,
+              "createdAt": 1797931657154,
               "end": {
-                "css": "div#abstract1 > p.ltx_p",
+                "css": "p#abstract2\\.1",
                 "textOffset": 712
               },
               "quote": {
@@ -2524,15 +2524,15 @@
                 "suffix": ", going beyond static semantic search.\nTo equip the model wi"
               },
               "start": {
-                "css": "div#abstract1 > p.ltx_p",
+                "css": "p#abstract2\\.1",
                 "textOffset": 598
               },
               "version": 1
             },
-            "endOffset": 38,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[10]",
-            "startOffset": 27,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[9]",
+            "endOffset": 484,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[3]/p[1]/text()[4]",
+            "startOffset": 370,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[3]/p[1]/text()[4]",
             "text": "for the same query, our model adapts its representation to retrieve distinct targets based on the evolving context"
           },
           "text": "for the same query, our model adapts its representation to retrieve distinct targets based on the evolving context",
@@ -2545,9 +2545,9 @@
           "note": "AI：模型透過持續更新的 latent memory 來保存上下文狀態",
           "range": {
             "anchors": {
-              "createdAt": 1782887847596,
+              "createdAt": 1797931657157,
               "end": {
-                "css": "div#abstract1 > p.ltx_p",
+                "css": "p#abstract2\\.1",
                 "textOffset": 502
               },
               "quote": {
@@ -2556,15 +2556,15 @@
                 "suffix": ", and uses it alongside the raw content to jointly generate "
               },
               "start": {
-                "css": "div#abstract1 > p.ltx_p",
+                "css": "p#abstract2\\.1",
                 "textOffset": 407
               },
               "version": 1
             },
-            "endOffset": 201,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[8]",
-            "startOffset": 106,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[8]",
+            "endOffset": 274,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[3]/p[1]/text()[4]",
+            "startOffset": 179,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[3]/p[1]/text()[4]",
             "text": "EvoEmbedding maintains a continuously updated latent memory as it sequentially processes inputs"
           },
           "text": "EvoEmbedding maintains a continuously updated latent memory as it sequentially processes inputs",
@@ -2577,9 +2577,9 @@
           "note": "AI：EvoEmbedding 專門處理資訊會變動、具順序性、需要追蹤狀態的 long-context 場景",
           "range": {
             "anchors": {
-              "createdAt": 1782887847597,
+              "createdAt": 1797931657160,
               "end": {
-                "css": "div#abstract1 > p.ltx_p",
+                "css": "p#abstract2\\.1",
                 "textOffset": 384
               },
               "quote": {
@@ -2588,15 +2588,15 @@
                 "suffix": "\nOur design is simple: EvoEmbedding maintains a continuously"
               },
               "start": {
-                "css": "div#abstract1 > p.ltx_p",
+                "css": "p#abstract2\\.1",
                 "textOffset": 260
               },
               "version": 1
             },
-            "endOffset": 83,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[8]",
+            "endOffset": 156,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[3]/p[1]/text()[4]",
             "startOffset": 32,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[6]",
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[3]/p[1]/text()[4]",
             "text": "It is tailored for long-context scenarios, where information is dynamic, sequential, and requires continuous state tracking."
           },
           "text": "It is tailored for long-context scenarios, where information is dynamic, sequential, and requires continuous state tracking.",
@@ -2609,9 +2609,9 @@
           "note": "AI：EvoEmbedding 的核心目標是產生可隨脈絡演化的 retrieval representation",
           "range": {
             "anchors": {
-              "createdAt": 1782887847597,
+              "createdAt": 1797931657162,
               "end": {
-                "css": "div#abstract1 > p.ltx_p",
+                "css": "p#abstract2\\.1",
                 "textOffset": 259
               },
               "quote": {
@@ -2620,15 +2620,15 @@
                 "suffix": "\nIt is tailored for long-context scenarios, where informatio"
               },
               "start": {
-                "css": "div#abstract1 > p.ltx_p",
+                "css": "p#abstract2\\.1",
                 "textOffset": 144
               },
               "version": 1
             },
             "endOffset": 31,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[6]",
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[3]/p[1]/text()[4]",
             "startOffset": 2,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[4]",
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[3]/p[1]/text()[2]",
             "text": "This paper introduces EvoEmbedding, a novel embedding model that generates evolvable representations for retrieval."
           },
           "text": "This paper introduces EvoEmbedding, a novel embedding model that generates evolvable representations for retrieval.",
@@ -2642,7 +2642,12 @@
         "provider": "chatgpt",
         "url": "https://arxiv.org/html/2606.21649"
       },
-      "mindmap": null
+      "mindmap": null,
+      "readingDesk": {
+        "cards": [],
+        "updatedAt": 1797931696963,
+        "version": 1
+      }
     },
     {
       "url": "https://blog.bytebytego.com/p/ep220-rag-vs-graph-rag-vs-agentic",

@@ -36947,7 +36947,7 @@
     },
     {
       "url": "https://careers.qualcomm.com/careers/job/446722815661?hl=en",
-      "title": "專案分析師（助理）| 高通公司",
+      "title": "Project Analyst, Associate | Qualcomm",
       "tags": [],
       "entries": [
         {
@@ -94644,47 +94644,6 @@
           },
           "text": "E-HUB供應鏈平台服務",
           "url": "https://services.tradevan.com.tw/e-commerce/e-hub/"
-        }
-      ],
-      "note": null,
-      "mindmap": null
-    },
-    {
-      "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided",
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "tags": [],
-      "entries": [
-        {
-          "color": "#fff5b8",
-          "createdAt": 1797927285571,
-          "id": "hk-1797927285554-6567",
-          "note": "",
-          "range": {
-            "anchors": {
-              "createdAt": 1797927285554,
-              "end": {
-                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
-                "textOffset": 1920
-              },
-              "quote": {
-                "exact": "RSI - Recursive Self-Improvement",
-                "prefix": " and slow down when we need to.This appears to be all about ",
-                "suffix": ". Anthropic are already experiencing significant boosts to t"
-              },
-              "start": {
-                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
-                "textOffset": 1888
-              },
-              "version": 1
-            },
-            "endOffset": 61,
-            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[6]/text()[1]",
-            "startOffset": 29,
-            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[6]/text()[1]",
-            "text": "RSI - Recursive Self-Improvement"
-          },
-          "text": "RSI - Recursive Self-Improvement",
-          "url": "https://simonw.substack.com/p/claude-56-sonnet-and-opus-provided"
         }
       ],
       "note": null,

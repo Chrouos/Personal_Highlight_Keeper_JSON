@@ -8,7 +8,7 @@
       "tag": null,
       "untagged": true,
       "file": "categories/_untagged.json",
-      "pageCount": 698
+      "pageCount": 697
     },
     {
       "tag": "人工智慧",
@@ -18,7 +18,12 @@
     {
       "tag": "大型語言模型",
       "file": "categories/大型語言模型.json",
-      "pageCount": 17
+      "pageCount": 18
+    },
+    {
+      "tag": "多模態模型",
+      "file": "categories/多模態模型.json",
+      "pageCount": 15
     },
     {
       "tag": "成本控制",
@@ -26,23 +31,23 @@
       "pageCount": 15
     },
     {
-      "tag": "多模態模型",
-      "file": "categories/多模態模型.json",
-      "pageCount": 14
-    },
-    {
       "tag": "機器學習",
       "file": "categories/機器學習.json",
       "pageCount": 13
     },
     {
-      "tag": "延遲優化",
-      "file": "categories/延遲優化.json",
+      "tag": "模型評測",
+      "file": "categories/模型評測.json",
+      "pageCount": 11
+    },
+    {
+      "tag": "AI 代理人",
+      "file": "categories/AI 代理人.json",
       "pageCount": 10
     },
     {
-      "tag": "模型評測",
-      "file": "categories/模型評測.json",
+      "tag": "延遲優化",
+      "file": "categories/延遲優化.json",
       "pageCount": 10
     },
     {
@@ -54,11 +59,6 @@
       "tag": "開源模型",
       "file": "categories/開源模型.json",
       "pageCount": 10
-    },
-    {
-      "tag": "AI 代理人",
-      "file": "categories/AI 代理人.json",
-      "pageCount": 9
     },
     {
       "tag": "人工智慧對齊",
@@ -76,14 +76,14 @@
       "pageCount": 7
     },
     {
-      "tag": "多智能體系統",
-      "file": "categories/多智能體系統.json",
+      "tag": "AI 安全",
+      "file": "categories/AI 安全.json",
       "pageCount": 6
     },
     {
-      "tag": "AI 安全",
-      "file": "categories/AI 安全.json",
-      "pageCount": 5
+      "tag": "多智能體系統",
+      "file": "categories/多智能體系統.json",
+      "pageCount": 6
     },
     {
       "tag": "RAG",
@@ -148,6 +148,11 @@
     {
       "tag": "64位元運算",
       "file": "categories/64位元運算.json",
+      "pageCount": 1
+    },
+    {
+      "tag": "Anthropic",
+      "file": "categories/Anthropic.json",
       "pageCount": 1
     },
     {
