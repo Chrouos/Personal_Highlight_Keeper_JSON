@@ -3230,9 +3230,9 @@
           "note": "AI：相同推理強度下，模型能力提升且執行成本下降。\n=> 模型升級不一定需要增加運算預算。",
           "range": {
             "anchors": {
-              "createdAt": 1797932059096,
+              "createdAt": 1798462179970,
               "end": {
-                "css": "div#_R_72t5fiv9kcnnb_-panel-0 > div.PA4F1q_media-column > figure._3ia3wq_frame > div._3ia3wq_footnote.JQQKta_rich:nth-of-type(2)",
+                "css": "div#_r_c_-panel-0 > div.PA4F1q_media-column > figure._3ia3wq_frame > div._3ia3wq_footnote.JQQKta_rich:nth-of-type(2)",
                 "textOffset": 84
               },
               "quote": {
