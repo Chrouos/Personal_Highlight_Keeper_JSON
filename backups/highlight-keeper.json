@@ -1,7 +1,7 @@
 {
   "type": "highlight-keeper-bulk",
   "version": 2,
-  "exportedAt": 1797995519320,
+  "exportedAt": 1798433855795,
   "pages": [
     {
       "url": "http://10.166.57.21:47194/workflow",
@@ -47457,6 +47457,198 @@
             "text": "Power Automate"
           },
           "text": "Power Automate",
+          "url": "https://careers.qualcomm.com/careers/job/446722815661?hl=en"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1798433200140,
+          "id": "hk-1798433200137-73221",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1798433200136,
+              "end": {
+                "css": "div#job-description-container > div.container-3Gm1a",
+                "textOffset": 487
+              },
+              "quote": {
+                "exact": "AI tools",
+                "prefix": "es for workflow optimization and implement automation using ",
+                "suffix": ", Python, Power Automate, and other digital solutions.Projec"
+              },
+              "start": {
+                "css": "div#job-description-container > div.container-3Gm1a",
+                "textOffset": 479
+              },
+              "version": 1
+            },
+            "endOffset": 89,
+            "endXPath": "/html[1]/body[1]/div[4]/div[1]/main[1]/div[2]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/ul[1]/li[2]/text()[1]",
+            "startOffset": 81,
+            "startXPath": "/html[1]/body[1]/div[4]/div[1]/main[1]/div[2]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/ul[1]/li[2]/text()[1]",
+            "text": "AI tools"
+          },
+          "text": "AI tools",
+          "url": "https://careers.qualcomm.com/careers/job/446722815661?hl=en"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1798433291309,
+          "id": "hk-1798433291307-95870",
+          "note": "本身支援 GPT、Claude 等模型，但企業管理員可以限制使用範圍",
+          "range": {
+            "anchors": {
+              "createdAt": 1798433291306,
+              "end": {
+                "css": "div#job-description-container > div.container-3Gm1a",
+                "textOffset": 277
+              },
+              "quote": {
+                "exact": "AI agents and Microsoft Copilot solutions",
+                "prefix": "litiesAI & Copilot Enablement: Explore, develop, and deploy ",
+                "suffix": " to streamline business operations, automate repetitive task"
+              },
+              "start": {
+                "css": "div#job-description-container > div.container-3Gm1a",
+                "textOffset": 236
+              },
+              "version": 1
+            },
+            "endOffset": 71,
+            "endXPath": "/html[1]/body[1]/div[4]/div[1]/main[1]/div[2]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/ul[1]/li[1]/text()[1]",
+            "startOffset": 30,
+            "startXPath": "/html[1]/body[1]/div[4]/div[1]/main[1]/div[2]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/ul[1]/li[1]/text()[1]",
+            "text": "AI agents and Microsoft Copilot solutions"
+          },
+          "text": "AI agents and Microsoft Copilot solutions",
+          "url": "https://careers.qualcomm.com/careers/job/446722815661?hl=en"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1798433684798,
+          "id": "hk-1798433684794-92663",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1798433684794,
+              "end": {
+                "css": "div#job-description-container > div.container-3Gm1a",
+                "textOffset": 1016
+              },
+              "quote": {
+                "exact": "Cross-Functional Collaboration",
+                "prefix": "urchase orders, invoice tracking, and vendor communications.",
+                "suffix": ": Work closely with engineering, finance, procurement, and e"
+              },
+              "start": {
+                "css": "div#job-description-container > div.container-3Gm1a",
+                "textOffset": 986
+              },
+              "version": 1
+            },
+            "endOffset": 30,
+            "endXPath": "/html[1]/body[1]/div[4]/div[1]/main[1]/div[2]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/ul[1]/li[6]/text()[1]",
+            "startOffset": 0,
+            "startXPath": "/html[1]/body[1]/div[4]/div[1]/main[1]/div[2]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/ul[1]/li[6]/text()[1]",
+            "text": "Cross-Functional Collaboration"
+          },
+          "text": "Cross-Functional Collaboration",
+          "url": "https://careers.qualcomm.com/careers/job/446722815661?hl=en"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1798433728206,
+          "id": "hk-1798433728203-75473",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1798433728202,
+              "end": {
+                "css": "div#job-description-container > div.container-3Gm1a",
+                "textOffset": 1368
+              },
+              "quote": {
+                "exact": "Experience or strong interest in AI agents, Microsoft Copilot, and business process automation.",
+                "prefix": "ation, Engineering, Information Systems, or a related field.",
+                "suffix": "Proficiency in Excel, Power BI, and data analysis; exposure "
+              },
+              "start": {
+                "css": "div#job-description-container > div.container-3Gm1a",
+                "textOffset": 1273
+              },
+              "version": 1
+            },
+            "endOffset": 0,
+            "endXPath": "/html[1]/body[1]/div[4]/div[1]/main[1]/div[2]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/ul[2]/li[3]",
+            "startOffset": 0,
+            "startXPath": "/html[1]/body[1]/div[4]/div[1]/main[1]/div[2]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/ul[2]/li[2]/text()[1]",
+            "text": "Experience or strong interest in AI agents, Microsoft Copilot, and business process automation."
+          },
+          "text": "Experience or strong interest in AI agents, Microsoft Copilot, and business process automation.",
+          "url": "https://careers.qualcomm.com/careers/job/446722815661?hl=en"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1798433730030,
+          "id": "hk-1798433730027-59263",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1798433730027,
+              "end": {
+                "css": "div#job-description-container > div.container-3Gm1a",
+                "textOffset": 1437
+              },
+              "quote": {
+                "exact": "Python",
+                "prefix": "ficiency in Excel, Power BI, and data analysis; exposure to ",
+                "suffix": " or automation tools is preferred.Strong project management,"
+              },
+              "start": {
+                "css": "div#job-description-container > div.container-3Gm1a",
+                "textOffset": 1431
+              },
+              "version": 1
+            },
+            "endOffset": 69,
+            "endXPath": "/html[1]/body[1]/div[4]/div[1]/main[1]/div[2]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/ul[2]/li[3]/text()[1]",
+            "startOffset": 63,
+            "startXPath": "/html[1]/body[1]/div[4]/div[1]/main[1]/div[2]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/ul[2]/li[3]/text()[1]",
+            "text": "Python"
+          },
+          "text": "Python",
+          "url": "https://careers.qualcomm.com/careers/job/446722815661?hl=en"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1798433734065,
+          "id": "hk-1798433734061-6859",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1798433734061,
+              "end": {
+                "css": "div#job-description-container > div.container-3Gm1a",
+                "textOffset": 1417
+              },
+              "quote": {
+                "exact": "Excel, Power BI, and data analysis",
+                "prefix": "oft Copilot, and business process automation.Proficiency in ",
+                "suffix": "; exposure to Python or automation tools is preferred.Strong"
+              },
+              "start": {
+                "css": "div#job-description-container > div.container-3Gm1a",
+                "textOffset": 1383
+              },
+              "version": 1
+            },
+            "endOffset": 49,
+            "endXPath": "/html[1]/body[1]/div[4]/div[1]/main[1]/div[2]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/ul[2]/li[3]/text()[1]",
+            "startOffset": 15,
+            "startXPath": "/html[1]/body[1]/div[4]/div[1]/main[1]/div[2]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/ul[2]/li[3]/text()[1]",
+            "text": "Excel, Power BI, and data analysis"
+          },
+          "text": "Excel, Power BI, and data analysis",
           "url": "https://careers.qualcomm.com/careers/job/446722815661?hl=en"
         }
       ],
