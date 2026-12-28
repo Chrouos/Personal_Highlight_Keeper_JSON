@@ -36954,7 +36954,7 @@
           "color": "#ece3fa",
           "createdAt": 1797926256735,
           "id": "hk-1797926256732-71536",
-          "note": "",
+          "note": "Power Automate 是微軟推出的低程式碼工作流程自動化平台，能把「收信存檔、通知同事、送簽核、整理報表」等重複動作串成自動流程",
           "range": {
             "anchors": {
               "createdAt": 1797926256731,
@@ -37015,10 +37015,10 @@
           "url": "https://careers.qualcomm.com/careers/job/446722815661?hl=en"
         },
         {
-          "color": "#fff5b8",
+          "color": "#ece3fa",
           "createdAt": 1798433291309,
           "id": "hk-1798433291307-95870",
-          "note": "本身支援 GPT、Claude 等模型，但企業管理員可以限制使用範圍",
+          "note": "只能用 Microsoft Copilot 幫忙嗎還是？\n因為我知道本身支援 GPT, Claude 而且也可以限制使用範圍，保護資料",
           "range": {
             "anchors": {
               "createdAt": 1798433291306,
@@ -37143,7 +37143,7 @@
           "url": "https://careers.qualcomm.com/careers/job/446722815661?hl=en"
         },
         {
-          "color": "#ffe6cc",
+          "color": "#ece3fa",
           "createdAt": 1798433734065,
           "id": "hk-1798433734061-6859",
           "note": "",
@@ -37176,7 +37176,12 @@
         }
       ],
       "note": null,
-      "mindmap": null
+      "mindmap": null,
+      "readingDesk": {
+        "cards": [],
+        "updatedAt": 1798435161681,
+        "version": 1
+      }
     },
     {
       "url": "https://careers.tsmc.com/zh_TW/careers/JobDetail?jobId=517&source=104",
