@@ -1,7 +1,7 @@
 {
   "type": "highlight-keeper-bulk",
   "version": 2,
-  "exportedAt": 1798462655723,
+  "exportedAt": 1798534619289,
   "pages": [
     {
       "url": "http://10.166.57.21:47194/workflow",
@@ -34538,6 +34538,668 @@
       ],
       "note": null,
       "mindmap": null
+    },
+    {
+      "url": "https://blog.bytebytego.com/p/the-different-database-shapes-and",
+      "title": "The Different Database Shapes and Why They Exist",
+      "tags": [
+        "資料庫",
+        "系統設計",
+        "分散式系統",
+        "資訊檢索",
+        "Embedding",
+        "軟體工程"
+      ],
+      "entries": [
+        {
+          "color": "#dfeefc",
+          "createdAt": 1798534446011,
+          "id": "hk-ai-preview-1798534446011-41171",
+          "kind": "passage",
+          "note": "AI：將資料變更與待同步事件原子化儲存。\n=> 降低跨資料庫同步時遺失更新的風險。",
+          "range": {
+            "anchors": {
+              "createdAt": 1798534446010,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 14848
+              },
+              "quote": {
+                "exact": "In this pattern, you can save the change and a record of the update we need to send in the same transaction. A background worker delivers pending updates and retries failures.",
+                "prefix": " solution to this is using the transactional outbox pattern.",
+                "suffix": " If you number each change to a vacancy, the worker can tell"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 14673
+              },
+              "version": 1
+            },
+            "endOffset": 175,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[64]/text()[1]",
+            "startOffset": 63,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[63]/text()[1]",
+            "text": "In this pattern, you can save the change and a record of the update we need to send in the same transaction. A background worker delivers pending updates and retries failures."
+          },
+          "text": "In this pattern, you can save the change and a record of the update we need to send in the same transaction. A background worker delivers pending updates and retries failures.",
+          "url": "https://blog.bytebytego.com/p/the-different-database-shapes-and"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1798534446012,
+          "id": "hk-ai-preview-1798534446012-36219",
+          "kind": "term",
+          "note": "AI：在同一交易中儲存資料變更與待發送事件。\n例子：關閉職缺時，同時記錄搜尋索引更新事件。\n在本文：作為避免跨系統更新遺失的解決方案。",
+          "range": {
+            "anchors": {
+              "createdAt": 1798534446011,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 14672
+              },
+              "quote": {
+                "exact": "transactional outbox pattern",
+                "prefix": "arch results indefinitely.One solution to this is using the ",
+                "suffix": ".In this pattern, you can save the change and a record of th"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 14644
+              },
+              "version": 1
+            },
+            "endOffset": 62,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[63]/text()[1]",
+            "startOffset": 34,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[63]/text()[1]",
+            "text": "transactional outbox pattern"
+          },
+          "text": "transactional outbox pattern",
+          "url": "https://blog.bytebytego.com/p/the-different-database-shapes-and"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1798534446012,
+          "id": "hk-ai-preview-1798534446012-40029",
+          "kind": "passage",
+          "note": "AI：新增資料庫會帶來額外的系統維運成本。\n=> 多資料庫架構必須具備足夠的實際效益。",
+          "range": {
+            "anchors": {
+              "createdAt": 1798534446012,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 13684
+              },
+              "quote": {
+                "exact": "However, each extra database system adds work, from monitoring and upgrades to failure recovery processes. This is why a few invoices with optional fields hardly justify maintaining a separate document database.",
+                "prefix": "nologies in one application is called polyglot persistence. ",
+                "suffix": "Imagine a job site where employers publish vacancies and app"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 13473
+              },
+              "version": 1
+            },
+            "endOffset": 345,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[57]/text()[1]",
+            "startOffset": 134,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[57]/text()[1]",
+            "text": "However, each extra database system adds work, from monitoring and upgrades to failure recovery processes. This is why a few invoices with optional fields hardly justify maintaining a separate document database."
+          },
+          "text": "However, each extra database system adds work, from monitoring and upgrades to failure recovery processes. This is why a few invoices with optional fields hardly justify maintaining a separate document database.",
+          "url": "https://blog.bytebytego.com/p/the-different-database-shapes-and"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1798534446013,
+          "id": "hk-ai-preview-1798534446012-60642",
+          "kind": "term",
+          "note": "AI：在同一應用程式使用多種資料庫技術。\n例子：PostgreSQL 儲存訂單，搜尋引擎負責檢索。\n在本文：說明專用資料庫的效益與維運成本。",
+          "range": {
+            "anchors": {
+              "createdAt": 1798534446012,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 13471
+              },
+              "quote": {
+                "exact": "polyglot persistence",
+                "prefix": "g several storage technologies in one application is called ",
+                "suffix": ". However, each extra database system adds work, from monito"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 13451
+              },
+              "version": 1
+            },
+            "endOffset": 132,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[57]/text()[1]",
+            "startOffset": 112,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[57]/text()[1]",
+            "text": "polyglot persistence"
+          },
+          "text": "polyglot persistence",
+          "url": "https://blog.bytebytego.com/p/the-different-database-shapes-and"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1798534446013,
+          "id": "hk-ai-preview-1798534446013-35266",
+          "kind": "passage",
+          "note": "AI：近似向量搜尋需要衡量速度與召回率。\n=> 向量索引的效能提升可能伴隨檢索品質損失。",
+          "range": {
+            "anchors": {
+              "createdAt": 1798534446013,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 13164
+              },
+              "quote": {
+                "exact": "A fully current vector index can still miss a close match if it uses approximate search to save time. You can measure that trade-off by comparing its top ten results with the ten closest results from an exact search.",
+                "prefix": "me you edit the article, you also need to update its vector.",
+                "suffix": " Eight matches give us 80% recall at 10 for that query. Chec"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 12948
+              },
+              "version": 1
+            },
+            "endOffset": 216,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[56]/text()[1]",
+            "startOffset": 394,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[55]/text()[1]",
+            "text": "A fully current vector index can still miss a close match if it uses approximate search to save time. You can measure that trade-off by comparing its top ten results with the ten closest results from an exact search."
+          },
+          "text": "A fully current vector index can still miss a close match if it uses approximate search to save time. You can measure that trade-off by comparing its top ten results with the ten closest results from an exact search.",
+          "url": "https://blog.bytebytego.com/p/the-different-database-shapes-and"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1798534446013,
+          "id": "hk-ai-preview-1798534446013-80020",
+          "kind": "passage",
+          "note": "AI：全文搜尋透過倒排索引定位包含詞彙的文件。\n=> 將最初的反向查詢概念應用於資訊檢索。",
+          "range": {
+            "anchors": {
+              "createdAt": 1798534446013,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 12228
+              },
+              "quote": {
+                "exact": "A full-text search engine processes articles into searchable terms and builds an inverted index. For each term, the index lists the articles containing it.",
+                "prefix": "ng intermittent Bluetooth audio”.Search engines match words.",
+                "suffix": " This is the same idea as looking up playlists by song.If yo"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 12073
+              },
+              "version": 1
+            },
+            "endOffset": 155,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[52]/text()[1]",
+            "startOffset": 27,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[51]/text()[1]",
+            "text": "A full-text search engine processes articles into searchable terms and builds an inverted index. For each term, the index lists the articles containing it."
+          },
+          "text": "A full-text search engine processes articles into searchable terms and builds an inverted index. For each term, the index lists the articles containing it.",
+          "url": "https://blog.bytebytego.com/p/the-different-database-shapes-and"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1798534446013,
+          "id": "hk-ai-preview-1798534446013-74575",
+          "kind": "passage",
+          "note": "AI：圖形資料庫適合頻繁探索多層資料關係。\n=> 專用資料庫的價值來自特定查詢需求。",
+          "range": {
+            "anchors": {
+              "createdAt": 1798534446013,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 11573
+              },
+              "quote": {
+                "exact": "Relational databases can follow these chains with recursive queries that repeatedly join parts to their parent assemblies. A graph becomes a better choice when exploring paths is routine.",
+                "prefix": "h also tells us why each product appears on the recall list.",
+                "suffix": "Query design is the key to making things efficient. For exam"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 11386
+              },
+              "version": 1
+            },
+            "endOffset": 187,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[48]/text()[1]",
+            "startOffset": 299,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[47]/text()[1]",
+            "text": "Relational databases can follow these chains with recursive queries that repeatedly join parts to their parent assemblies. A graph becomes a better choice when exploring paths is routine."
+          },
+          "text": "Relational databases can follow these chains with recursive queries that repeatedly join parts to their parent assemblies. A graph becomes a better choice when exploring paths is routine.",
+          "url": "https://blog.bytebytego.com/p/the-different-database-shapes-and"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1798534446014,
+          "id": "hk-ai-preview-1798534446014-95226",
+          "kind": "passage",
+          "note": "AI：資料聚合可能掩蓋重要的瞬間異常。\n=> 時間序列壓縮需要考慮資訊保留需求。",
+          "range": {
+            "anchors": {
+              "createdAt": 1798534446014,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 9844
+              },
+              "quote": {
+                "exact": "If you keep only the average, you lose the very event the engineer was looking to investigate. Keeping the maximum as well would preserve evidence of the spike, though we’d still lose its exact timing.",
+                "prefix": "°C for one second. The average for that minute is just 21°C.",
+                "suffix": "There’s also a difference between when a reading was taken a"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 9643
+              },
+              "version": 1
+            },
+            "endOffset": 201,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[39]/text()[1]",
+            "startOffset": 113,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[38]/text()[1]",
+            "text": "If you keep only the average, you lose the very event the engineer was looking to investigate. Keeping the maximum as well would preserve evidence of the spike, though we’d still lose its exact timing."
+          },
+          "text": "If you keep only the average, you lose the very event the engineer was looking to investigate. Keeping the maximum as well would preserve evidence of the spike, though we’d still lose its exact timing.",
+          "url": "https://blog.bytebytego.com/p/the-different-database-shapes-and"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1798534446015,
+          "id": "hk-ai-preview-1798534446015-10149",
+          "kind": "passage",
+          "note": "AI：透過讀寫副本集合的重疊降低讀到舊值的風險。\n=> 說明分散式資料庫的一致性設計。",
+          "range": {
+            "anchors": {
+              "createdAt": 1798534446014,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 8355
+              },
+              "quote": {
+                "exact": "Waiting for two replies on both reads and writes ensures that at least one machine that accepted the write participates in the read. This majority is called a quorum.",
+                "prefix": "ne response. A read from another replica might then miss it.",
+                "suffix": " If only one replica is reachable, these requests can no lon"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 8189
+              },
+              "version": 1
+            },
+            "endOffset": 166,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[31]/text()[1]",
+            "startOffset": 220,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[30]/text()[1]",
+            "text": "Waiting for two replies on both reads and writes ensures that at least one machine that accepted the write participates in the read. This majority is called a quorum."
+          },
+          "text": "Waiting for two replies on both reads and writes ensures that at least one machine that accepted the write participates in the read. This majority is called a quorum.",
+          "url": "https://blog.bytebytego.com/p/the-different-database-shapes-and"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1798534446015,
+          "id": "hk-ai-preview-1798534446015-48586",
+          "kind": "passage",
+          "note": "AI：分區鍵決定資料分布，叢集欄位決定排序。\n=> 說明 Wide-Column Database 如何支援區間查詢。",
+          "range": {
+            "anchors": {
+              "createdAt": 1798534446015,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 7628
+              },
+              "quote": {
+                "exact": "For example, you might get a partition key that determines which rows belong together and which machines store them. Clustering columns determine the order of rows inside that partition.",
+                "prefix": "up no space in a row.Some databases give specific controls. ",
+                "suffix": "A busy channel can still overload the machines serving its n"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 7442
+              },
+              "version": 1
+            },
+            "endOffset": 225,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[27]/text()[1]",
+            "startOffset": 39,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[27]/text()[1]",
+            "text": "For example, you might get a partition key that determines which rows belong together and which machines store them. Clustering columns determine the order of rows inside that partition."
+          },
+          "text": "For example, you might get a partition key that determines which rows belong together and which machines store them. Clustering columns determine the order of rows inside that partition.",
+          "url": "https://blog.bytebytego.com/p/the-different-database-shapes-and"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1798534446016,
+          "id": "hk-ai-preview-1798534446015-9359",
+          "kind": "passage",
+          "note": "AI：均勻分散 Key 不代表請求負載也會均勻。\n=> 揭示 Key-Value Database 的熱門鍵問題。",
+          "range": {
+            "anchors": {
+              "createdAt": 1798534446015,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 5511
+              },
+              "quote": {
+                "exact": "Evenly distributing a million keys does little to spread the traffic for one exceptionally popular key.",
+                "prefix": ". In contrast, a viral link can create a different problem. ",
+                "suffix": "Let’s assume that the owner corrects a destination and click"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 5408
+              },
+              "version": 1
+            },
+            "endOffset": 371,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[20]/text()[1]",
+            "startOffset": 268,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[20]/text()[1]",
+            "text": "Evenly distributing a million keys does little to spread the traffic for one exceptionally popular key."
+          },
+          "text": "Evenly distributing a million keys does little to spread the traffic for one exceptionally popular key.",
+          "url": "https://blog.bytebytego.com/p/the-different-database-shapes-and"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1798534446016,
+          "id": "hk-ai-preview-1798534446016-62797",
+          "kind": "passage",
+          "note": "AI：資料是否共同儲存，取決於它們如何變動。\n=> 關聯式與文件式設計並非只能擇一。",
+          "range": {
+            "anchors": {
+              "createdAt": 1798534446016,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 4717
+              },
+              "quote": {
+                "exact": "To be clear, you can preserve an invoice address in a relational table as well. The design question is whether two values that happen to be equal today should always change together.",
+                "prefix": "ce and having to correct hundreds of copies when it changes.",
+                "suffix": "When is a Key EnoughSometimes you have a clear idea about ex"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 4535
+              },
+              "version": 1
+            },
+            "endOffset": 182,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[17]/text()[1]",
+            "startOffset": 342,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[16]/text()[1]",
+            "text": "To be clear, you can preserve an invoice address in a relational table as well. The design question is whether two values that happen to be equal today should always change together."
+          },
+          "text": "To be clear, you can preserve an invoice address in a relational table as well. The design question is whether two values that happen to be equal today should always change together.",
+          "url": "https://blog.bytebytego.com/p/the-different-database-shapes-and"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1798534446017,
+          "id": "hk-ai-preview-1798534446017-38964",
+          "kind": "passage",
+          "note": "AI：資料庫設計取決於實際的資料存取需求。\n=> 建立選擇資料庫的共同判斷基準。",
+          "range": {
+            "anchors": {
+              "createdAt": 1798534446016,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 2039
+              },
+              "quote": {
+                "exact": "An access pattern talks about what we know when a request arrives, what we need as a response, how often the request is made and how long you can wait for the response.",
+                "prefix": "want that index to be ready whenever someone opens the page.",
+                "suffix": " The frequency of writes is also quite important. Thousands "
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 1871
+              },
+              "version": 1
+            },
+            "endOffset": 168,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[7]/text()[1]",
+            "startOffset": 237,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[6]/text()[1]",
+            "text": "An access pattern talks about what we know when a request arrives, what we need as a response, how often the request is made and how long you can wait for the response."
+          },
+          "text": "An access pattern talks about what we know when a request arrives, what we need as a response, how often the request is made and how long you can wait for the response.",
+          "url": "https://blog.bytebytego.com/p/the-different-database-shapes-and"
+        },
+        {
+          "color": "#ece3fa",
+          "createdAt": 1798534446017,
+          "id": "hk-ai-preview-1798534446017-13790",
+          "kind": "passage",
+          "note": "AI：索引以額外的寫入成本換取查詢效率。\n=> 引出全文的資料結構與效能取捨。",
+          "range": {
+            "anchors": {
+              "createdAt": 1798534446017,
+              "end": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 802
+              },
+              "quote": {
+                "exact": "This reverse lookup is an example of an index. It saves a lot of work when you read data, but it comes at the cost of extra work when you are writing data to the database.",
+                "prefix": "ould go straight from the song ID to the relevant playlists.",
+                "suffix": " The index also occupies storage space, and the database has"
+              },
+              "start": {
+                "css": "div.pencraft.pc-display-contents > article.typography.newsletter-post > div:nth-of-type(3) > div.dt-post-body > div.available-content > div.body.markup",
+                "textOffset": 631
+              },
+              "version": 1
+            },
+            "endOffset": 171,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[4]/text()[1]",
+            "startOffset": 215,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/p[3]/text()[1]",
+            "text": "This reverse lookup is an example of an index. It saves a lot of work when you read data, but it comes at the cost of extra work when you are writing data to the database."
+          },
+          "text": "This reverse lookup is an example of an index. It saves a lot of work when you read data, but it comes at the cost of extra work when you are writing data to the database.",
+          "url": "https://blog.bytebytego.com/p/the-different-database-shapes-and"
+        }
+      ],
+      "note": {
+        "context": "核心觀點：資料庫的選擇應由 Access Pattern（資料存取模式）決定，不同資料庫的儲存結構，是為了解決不同的查詢需求與效能瓶頸。\n\n1. 從存取模式決定資料結構\nIndex 能減少查詢成本，但會增加寫入成本與儲存空間。\n因此，應先了解查詢條件、請求頻率、寫入頻率與延遲要求，再決定資料如何組織。\n\n- Relational Database：透過資料表、Join 與約束維護資料關係及一致性。\n- Document Database：將經常一起存取的資料集中在同一份文件，例如保留發票當時的地址。\n\n2. 大規模資料的儲存與查詢\n- Key-Value Database：已知 Key 時，可直接定位資料。\n- Object Storage：透過 Key 存取大型檔案。\n- Wide-Column Database：透過 Partition Key 分散資料，再依指定順序讀取部分資料。\n- Time-Series Database：針對時間區間進行查詢、統計與歷史資料保留。\n\n分散式儲存還需要考慮熱門分區、資料一致性與可用性之間的取捨。\n時間序列的資料聚合也可能遺失重要資訊，例如平均值掩蓋瞬間異常。\n\n3. 從固定查詢轉向探索式查詢\n- Object Database：保留程式物件及其引用關係。\n- Graph Database：探索未知深度的資料關係，例如追蹤瑕疵零件影響的產品。\n- Full-Text Search Engine：透過倒排索引搜尋文字。\n- Vector Database：透過 Embedding 搜尋語意相似的內容。\n\n作者以 Recall@10 說明近似向量搜尋的取捨：增加候選搜尋範圍可能提高召回率，但也可能增加延遲。\n\n4. 多資料庫架構的必要性\nPolyglot Persistence 允許不同資料庫分別處理各自擅長的工作。\n\n但額外的資料庫會增加維運、故障復原與資料同步成本。\n作者以 Transactional Outbox Pattern 說明如何降低跨系統更新遺失的風險。\n\n只有當第二套資料庫帶來的效益足以抵銷額外成本時，才值得引入。",
+        "formatVersion": 2,
+        "generatedAt": 1798534446162,
+        "guideHighlights": [
+          {
+            "color": "#ece3fa",
+            "extra": "",
+            "kind": "passage",
+            "reason": "索引以額外的寫入成本換取查詢效率。\n=> 引出全文的資料結構與效能取捨。",
+            "source": "",
+            "text": "This reverse lookup is an example of an index. It saves a lot of work when you read data, but it comes at the cost of extra work when you are writing data to the database.",
+            "unavailable": false
+          },
+          {
+            "color": "#fff5b8",
+            "extra": "",
+            "kind": "passage",
+            "reason": "資料庫設計取決於實際的資料存取需求。\n=> 建立選擇資料庫的共同判斷基準。",
+            "source": "",
+            "text": "An access pattern talks about what we know when a request arrives, what we need as a response, how often the request is made and how long you can wait for the response.",
+            "unavailable": false
+          },
+          {
+            "color": "#fff5b8",
+            "extra": "",
+            "kind": "passage",
+            "reason": "資料是否共同儲存，取決於它們如何變動。\n=> 關聯式與文件式設計並非只能擇一。",
+            "source": "",
+            "text": "To be clear, you can preserve an invoice address in a relational table as well. The design question is whether two values that happen to be equal today should always change together.",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "均勻分散 Key 不代表請求負載也會均勻。\n=> 揭示 Key-Value Database 的熱門鍵問題。",
+            "source": "",
+            "text": "Evenly distributing a million keys does little to spread the traffic for one exceptionally popular key.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "分區鍵決定資料分布，叢集欄位決定排序。\n=> 說明 Wide-Column Database 如何支援區間查詢。",
+            "source": "",
+            "text": "For example, you might get a partition key that determines which rows belong together and which machines store them. Clustering columns determine the order of rows inside that partition.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "透過讀寫副本集合的重疊降低讀到舊值的風險。\n=> 說明分散式資料庫的一致性設計。",
+            "source": "",
+            "text": "Waiting for two replies on both reads and writes ensures that at least one machine that accepted the write participates in the read. This majority is called a quorum.",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "資料聚合可能掩蓋重要的瞬間異常。\n=> 時間序列壓縮需要考慮資訊保留需求。",
+            "source": "",
+            "text": "If you keep only the average, you lose the very event the engineer was looking to investigate. Keeping the maximum as well would preserve evidence of the spike, though we’d still lose its exact timing.",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "圖形資料庫適合頻繁探索多層資料關係。\n=> 專用資料庫的價值來自特定查詢需求。",
+            "source": "",
+            "text": "Relational databases can follow these chains with recursive queries that repeatedly join parts to their parent assemblies. A graph becomes a better choice when exploring paths is routine.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "全文搜尋透過倒排索引定位包含詞彙的文件。\n=> 將最初的反向查詢概念應用於資訊檢索。",
+            "source": "",
+            "text": "A full-text search engine processes articles into searchable terms and builds an inverted index. For each term, the index lists the articles containing it.",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "近似向量搜尋需要衡量速度與召回率。\n=> 向量索引的效能提升可能伴隨檢索品質損失。",
+            "source": "",
+            "text": "A fully current vector index can still miss a close match if it uses approximate search to save time. You can measure that trade-off by comparing its top ten results with the ten closest results from an exact search.",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "新增資料庫會帶來額外的系統維運成本。\n=> 多資料庫架構必須具備足夠的實際效益。",
+            "source": "",
+            "text": "However, each extra database system adds work, from monitoring and upgrades to failure recovery processes. This is why a few invoices with optional fields hardly justify maintaining a separate document database.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "將資料變更與待同步事件原子化儲存。\n=> 降低跨資料庫同步時遺失更新的風險。",
+            "source": "",
+            "text": "In this pattern, you can save the change and a record of the update we need to send in the same transaction. A background worker delivers pending updates and retries failures.",
+            "unavailable": false
+          }
+        ],
+        "guideTerms": [
+          {
+            "color": "#dfeefc",
+            "covered": true,
+            "explanation": "應用程式讀取與寫入資料的方式及需求。\n例子：根據使用者 ID 查詢最近 50 筆訊息。\n在本文：是選擇資料庫與設計索引的核心依據。",
+            "kind": "term",
+            "reason": "應用程式讀取與寫入資料的方式及需求。\n例子：根據使用者 ID 查詢最近 50 筆訊息。\n在本文：是選擇資料庫與設計索引的核心依據。",
+            "text": "access pattern",
+            "unavailable": true
+          },
+          {
+            "color": "#dfeefc",
+            "covered": true,
+            "explanation": "分散式系統完成讀寫所需的法定回應數。\n例子：三個副本中，要求兩個副本回應。\n在本文：說明讀寫副本數量與可用性的取捨。",
+            "kind": "term",
+            "reason": "分散式系統完成讀寫所需的法定回應數。\n例子：三個副本中，要求兩個副本回應。\n在本文：說明讀寫副本數量與可用性的取捨。",
+            "text": "quorum",
+            "unavailable": true
+          },
+          {
+            "color": "#dfeefc",
+            "covered": true,
+            "explanation": "建立詞彙到包含該詞彙之文件的反向映射。\n例子：Bluetooth → 文件 A、文件 B。\n在本文：說明全文搜尋如何快速定位相關文件。",
+            "kind": "term",
+            "reason": "建立詞彙到包含該詞彙之文件的反向映射。\n例子：Bluetooth → 文件 A、文件 B。\n在本文：說明全文搜尋如何快速定位相關文件。",
+            "text": "inverted index",
+            "unavailable": true
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "在同一應用程式使用多種資料庫技術。\n例子：PostgreSQL 儲存訂單，搜尋引擎負責檢索。\n在本文：說明專用資料庫的效益與維運成本。",
+            "kind": "term",
+            "reason": "在同一應用程式使用多種資料庫技術。\n例子：PostgreSQL 儲存訂單，搜尋引擎負責檢索。\n在本文：說明專用資料庫的效益與維運成本。",
+            "text": "polyglot persistence",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "在同一交易中儲存資料變更與待發送事件。\n例子：關閉職缺時，同時記錄搜尋索引更新事件。\n在本文：作為避免跨系統更新遺失的解決方案。",
+            "kind": "term",
+            "reason": "在同一交易中儲存資料變更與待發送事件。\n例子：關閉職缺時，同時記錄搜尋索引更新事件。\n在本文：作為避免跨系統更新遺失的解決方案。",
+            "text": "transactional outbox pattern",
+            "unavailable": false
+          }
+        ],
+        "model": "chatgpt-web",
+        "provider": "chatgpt",
+        "unlocatedHighlights": [],
+        "unlocatedTerms": [
+          {
+            "explanation": "應用程式讀取與寫入資料的方式及需求。\n例子：根據使用者 ID 查詢最近 50 筆訊息。\n在本文：是選擇資料庫與設計索引的核心依據。",
+            "text": "access pattern",
+            "unavailable": true
+          },
+          {
+            "explanation": "建立詞彙到包含該詞彙之文件的反向映射。\n例子：Bluetooth → 文件 A、文件 B。\n在本文：說明全文搜尋如何快速定位相關文件。",
+            "text": "inverted index",
+            "unavailable": true
+          },
+          {
+            "explanation": "分散式系統完成讀寫所需的法定回應數。\n例子：三個副本中，要求兩個副本回應。\n在本文：說明讀寫副本數量與可用性的取捨。",
+            "text": "quorum",
+            "unavailable": true
+          }
+        ],
+        "url": "https://blog.bytebytego.com/p/the-different-database-shapes-and"
+      },
+      "mindmap": {
+        "generatedAt": 1798534446217,
+        "outline": "# 不同資料庫的設計與用途\n- 資料存取模式\n  - 索引\n    - 降低查詢成本\n    - 增加寫入成本\n    - 增加儲存空間\n  - 查詢與寫入頻率\n  - 回應時間需求\n- 資料組織方式\n  - 關聯式資料庫\n    - 資料表\n    - Join\n    - 外鍵與交易\n  - 文件資料庫\n    - 巢狀欄位\n    - 歷史資料保留\n    - 原子性更新\n- 鍵值與物件儲存\n  - 鍵值資料庫\n    - 唯一鍵定位\n    - 熱門鍵問題\n    - 讀取一致性\n  - 物件儲存\n    - 大型檔案\n    - 中繼資料\n    - 孤立檔案檢查\n- 大規模資料分區\n  - 寬欄式資料庫\n    - 分區鍵\n    - 叢集欄位\n    - 熱門分區\n  - 資料副本\n    - Quorum\n    - 一致性\n    - 可用性\n- 時間序列資料庫\n  - 時間區間查詢\n  - 資料聚合\n    - 平均值\n    - 最大值\n    - 異常資訊遺失\n  - 資料保留政策\n  - 延遲抵達的資料\n- 資料關係探索\n  - 物件資料庫\n    - 類別實例\n    - 物件引用\n  - 圖形資料庫\n    - 節點與關係\n    - 路徑查詢\n    - 瑕疵零件追蹤\n- 資訊檢索\n  - 全文搜尋\n    - 倒排索引\n    - 詞彙排序\n  - 向量資料庫\n    - Embedding\n    - 語意相似度\n    - 近似搜尋\n      - Recall@10\n      - 查詢延遲\n- 多資料庫架構\n  - 維運成本\n  - 資料同步\n    - 官方資料來源\n    - 交易式發件匣\n    - 背景工作與重試\n    - 版本控制\n  - 故障復原\n  - 效益與成本取捨",
+        "title": "不同資料庫的設計與用途"
+      }
     },
     {
       "url": "https://blog.bytebytego.com/p/the-llm-blindspot-why-models-forget",

@@ -1,7 +1,7 @@
 {
   "type": "highlight-keeper-index",
   "version": 1,
-  "totalPages": 742,
+  "totalPages": 743,
   "fullBackup": "highlight-keeper.json",
   "categories": [
     {
@@ -41,6 +41,11 @@
       "pageCount": 11
     },
     {
+      "tag": "系統設計",
+      "file": "categories/系統設計.json",
+      "pageCount": 11
+    },
+    {
       "tag": "AI 代理人",
       "file": "categories/AI 代理人.json",
       "pageCount": 10
@@ -48,11 +53,6 @@
     {
       "tag": "延遲優化",
       "file": "categories/延遲優化.json",
-      "pageCount": 10
-    },
-    {
-      "tag": "系統設計",
-      "file": "categories/系統設計.json",
       "pageCount": 10
     },
     {
@@ -73,7 +73,7 @@
     {
       "tag": "軟體工程",
       "file": "categories/軟體工程.json",
-      "pageCount": 7
+      "pageCount": 8
     },
     {
       "tag": "AI 安全",
@@ -84,6 +84,16 @@
       "tag": "多智能體系統",
       "file": "categories/多智能體系統.json",
       "pageCount": 6
+    },
+    {
+      "tag": "資訊檢索",
+      "file": "categories/資訊檢索.json",
+      "pageCount": 6
+    },
+    {
+      "tag": "Embedding",
+      "file": "categories/Embedding.json",
+      "pageCount": 5
     },
     {
       "tag": "RAG",
@@ -101,19 +111,9 @@
       "pageCount": 5
     },
     {
-      "tag": "資訊檢索",
-      "file": "categories/資訊檢索.json",
-      "pageCount": 5
-    },
-    {
       "tag": "開發者指南",
       "file": "categories/開發者指南.json",
       "pageCount": 5
-    },
-    {
-      "tag": "Embedding",
-      "file": "categories/Embedding.json",
-      "pageCount": 4
     },
     {
       "tag": "具身智能",
@@ -206,6 +206,11 @@
       "pageCount": 1
     },
     {
+      "tag": "分散式系統",
+      "file": "categories/分散式系統.json",
+      "pageCount": 1
+    },
+    {
       "tag": "圖表自動化",
       "file": "categories/圖表自動化.json",
       "pageCount": 1
@@ -258,6 +263,11 @@
     {
       "tag": "計算語言學",
       "file": "categories/計算語言學.json",
+      "pageCount": 1
+    },
+    {
+      "tag": "資料庫",
+      "file": "categories/資料庫.json",
       "pageCount": 1
     },
     {
