@@ -1,7 +1,7 @@
 {
   "type": "highlight-keeper-bulk",
   "version": 2,
-  "exportedAt": 1798594019230,
+  "exportedAt": 1798621019311,
   "pages": [
     {
       "url": "http://10.166.57.21:47194/workflow",
@@ -48704,6 +48704,62 @@
       ],
       "note": null,
       "mindmap": null
+    },
+    {
+      "url": "https://chrouos.github.io/pass-and-draw/",
+      "title": "路過就抽｜跨年酒精路跑",
+      "tags": [],
+      "entries": [
+        {
+          "color": "#fff5b8",
+          "createdAt": 1798618866069,
+          "id": "hk-1798618866068-31197",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1798618866068,
+              "end": {
+                "css": "main#app > div.body:nth-of-type(2) > div.grid > button.av.sad:nth-of-type(2)",
+                "textOffset": 1
+              },
+              "quote": {
+                "exact": "",
+                "prefix": "\n\n路過就抽｜跨年酒精路跑\n\n\n\n\n秘密任務換≡輪流說最近一次大哭或大笑是為了什麼？換一題中計或被抓包的人，直接點他12",
+                "suffix": "132 記一次復原發新任務，再傳一輪走到店了，結算跳過這段路音效回首頁關閉\n\n\n\n譯"
+              },
+              "start": {
+                "css": "main#app > div.body:nth-of-type(2) > div.grid > button.av.sad:nth-of-type(2)",
+                "textOffset": 1
+              },
+              "version": 1
+            },
+            "endOffset": 0,
+            "endXPath": "/html[1]/body[1]/main[1]/div[2]/div[1]/button[2]/em[1]",
+            "startOffset": 1,
+            "startXPath": "/html[1]/body[1]/main[1]/div[2]/div[1]/button[2]/span[2]/text()[1]",
+            "text": ""
+          },
+          "text": "",
+          "url": "https://chrouos.github.io/pass-and-draw/"
+        }
+      ],
+      "note": null,
+      "mindmap": null,
+      "readingDesk": {
+        "cards": [
+          {
+            "collapsed": false,
+            "highlightId": "hk-1798618866068-31197",
+            "id": "quote:hk-1798618866068-31197",
+            "text": "",
+            "type": "quote",
+            "x": 16,
+            "y": 70
+          }
+        ],
+        "updatedAt": 1798618866264,
+        "version": 1
+      }
     },
     {
       "url": "https://chtseng.wordpress.com/2017/11/11/data-augmentation-%E8%B3%87%E6%96%99%E5%A2%9E%E5%BC%B7/",
