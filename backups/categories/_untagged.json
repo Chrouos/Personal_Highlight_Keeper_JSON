@@ -94984,6 +94984,111 @@
       "mindmap": null
     },
     {
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "title": "Removing a fraud prevention test from Claude | Claude Help Center",
+      "tags": [],
+      "entries": [
+        {
+          "color": "#fff5b8",
+          "createdAt": 1798593769797,
+          "id": "hk-1798593769796-70261",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1798593769796,
+              "end": {
+                "css": "main#docs-main > div.DocsArticle_article__C1mpK > div.jsx-7b3ac4f8d5337043.article_body > article.jsx-7b3ac4f8d5337043.DocsArticleBody_body__BYuoi > div.intercom-interblocks-paragraph.no-margin",
+                "textOffset": 138
+              },
+              "quote": {
+                "exact": "We've updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts. ",
+                "prefix": "ud prevention test from Claude Updated yesterdayCopy for LLM",
+                "suffix": "We did not run this test on Team or Enterprise accounts. The"
+              },
+              "start": {
+                "css": "main#docs-main > div.DocsArticle_article__C1mpK > div.jsx-7b3ac4f8d5337043.article_body > article.jsx-7b3ac4f8d5337043.DocsArticleBody_body__BYuoi > div.intercom-interblocks-paragraph.no-margin",
+                "textOffset": 0
+              },
+              "version": 1
+            },
+            "endOffset": 138,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/main[1]/div[1]/div[1]/article[1]/div[1]/p[1]/text()[1]",
+            "startOffset": 0,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/main[1]/div[1]/div[1]/article[1]/div[1]/p[1]/text()[1]",
+            "text": "We've updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts. "
+          },
+          "text": "We've updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts. ",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1798593923147,
+          "id": "hk-1798593923146-72302",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1798593923146,
+              "end": {
+                "css": "main#docs-main > div.DocsArticle_article__C1mpK > div.jsx-7b3ac4f8d5337043.article_body > article.jsx-7b3ac4f8d5337043.DocsArticleBody_body__BYuoi > div.intercom-interblocks-paragraph.no-margin",
+                "textOffset": 339
+              },
+              "quote": {
+                "exact": "we are deleting the information collected as part of this test",
+                "prefix": "your chats, documents, or anything you typed. Additionally, ",
+                "suffix": ".  This test has been turned off for all users. Additionally"
+              },
+              "start": {
+                "css": "main#docs-main > div.DocsArticle_article__C1mpK > div.jsx-7b3ac4f8d5337043.article_body > article.jsx-7b3ac4f8d5337043.DocsArticleBody_body__BYuoi > div.intercom-interblocks-paragraph.no-margin",
+                "textOffset": 277
+              },
+              "version": 1
+            },
+            "endOffset": 202,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/main[1]/div[1]/div[1]/article[1]/div[1]/p[1]/text()[2]",
+            "startOffset": 140,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/main[1]/div[1]/div[1]/article[1]/div[1]/p[1]/text()[2]",
+            "text": "we are deleting the information collected as part of this test"
+          },
+          "text": "we are deleting the information collected as part of this test",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1798593932212,
+          "id": "hk-1798593932212-92378",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1798593932212,
+              "end": {
+                "css": "main#docs-main > div.DocsArticle_article__C1mpK > div.jsx-7b3ac4f8d5337043.article_body > article.jsx-7b3ac4f8d5337043.DocsArticleBody_body__BYuoi > div.intercom-interblocks-paragraph.no-margin:nth-of-type(3)",
+                "textOffset": 110
+              },
+              "quote": {
+                "exact": "update Claude Desktop ",
+                "prefix": "f for all users. Additionally, to remove the inactive code, ",
+                "suffix": "to the latest version.  Claude Desktop will automatically up"
+              },
+              "start": {
+                "css": "main#docs-main > div.DocsArticle_article__C1mpK > div.jsx-7b3ac4f8d5337043.article_body > article.jsx-7b3ac4f8d5337043.DocsArticleBody_body__BYuoi > div.intercom-interblocks-paragraph.no-margin:nth-of-type(3)",
+                "textOffset": 88
+              },
+              "version": 1
+            },
+            "endOffset": 110,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/main[1]/div[1]/div[1]/article[1]/div[3]/p[1]/text()[1]",
+            "startOffset": 88,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/main[1]/div[1]/div[1]/article[1]/div[3]/p[1]/text()[1]",
+            "text": "update Claude Desktop "
+          },
+          "text": "update Claude Desktop ",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+        }
+      ],
+      "note": null,
+      "mindmap": null
+    },
+    {
       "url": "https://support.google.com/flow/answer/16353333?hl=zh-Hant&co=GENIE.Platform%3DAndroid",
       "title": "開始使用 Google Flow - Android - Google Flow說明",
       "tags": [],
