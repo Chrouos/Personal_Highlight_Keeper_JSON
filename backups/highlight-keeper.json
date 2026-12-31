@@ -1,7 +1,7 @@
 {
   "type": "highlight-keeper-bulk",
   "version": 2,
-  "exportedAt": 1798629155733,
+  "exportedAt": 1798685819237,
   "pages": [
     {
       "url": "http://10.166.57.21:47194/workflow",
@@ -21526,6 +21526,47 @@
         "outline": "# You don’t need long context\n\n- 1. Introduction\n  - 長 Context 的成本\n    - Decode 延遲增加\n    - 記憶體需求增加\n    - 雲端成本增加\n  - 核心研究問題\n    - 長流程需要長歷史嗎\n    - 長輸入需要全讀嗎\n    - 每輪只能做一步嗎\n\n- 2. Methodology\n  - 定義 Context\n    - Input Context\n    - Output Context\n    - Context Window\n  - 評估任務\n    - Long-horizon\n    - Long-input\n  - Context 管理策略\n    - FHA：完整歷史\n    - EoCC：門檻壓縮\n    - SAC：每次動作壓縮\n  - Selective Input Reading\n    - 文件存入環境\n    - 使用 Bash 按需讀取\n  - 成本與延遲測量\n    - H100 雲端部署\n    - DGX Spark 本地測試\n\n- 3. Long-horizon Tasks\n  - 頻繁壓縮\n    - 多數準確率接近基準\n    - 估計成本下降\n  - 歷史資訊遺失\n    - 壓縮屬於有損\n    - 外部歷史按需讀取\n\n- 4. Long-input Tasks\n  - 選擇性讀取\n    - 避免一次輸入全文\n    - 必要時再壓縮\n  - 實驗結果\n    - 多數準確率維持或提升\n    - Context 長度受控制\n\n- 5. Single-Action Compaction\n  - 每輪執行一個 Action\n    - 讀取 Semantic State\n    - 執行並觀察結果\n    - 更新 Semantic State\n  - SAC 實驗\n    - Peak Context 7～9K\n    - 表現接近完整歷史\n  - SSSM\n    - 理解任務狀態\n    - 決定下一步 Action\n    - 更新自然語言狀態\n    - 未來 Post-training\n\n- 6. Conclusion\n  - 長任務不必然需要長 Context\n  - 保留必要資訊更重要\n  - 無法保證所有任務適用\n\n- Appendix\n  - A. 有效壓縮的條件\n    - 保留原始任務\n    - 保留進度與意圖\n    - 保留必要執行產物\n  - B. 成本估計方法\n  - C–F. 詳細實驗結果",
         "title": "You don’t need long context"
       }
+    },
+    {
+      "url": "https://arxiv.org/html/2612.43157v1",
+      "title": "Data Compression via Coding Agents",
+      "tags": [],
+      "entries": [
+        {
+          "color": "#fff5b8",
+          "createdAt": 1798685133662,
+          "id": "hk-1798685133624-33645",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1798685133624,
+              "end": {
+                "css": "p#abstract1\\.1",
+                "textOffset": 43
+              },
+              "quote": {
+                "exact": "data compression paradigm,",
+                "prefix": "mail: leviathan@google.com\n\n\nAbstract\n    \nWe present a new ",
+                "suffix": " where an autonomous coding agent synthesizes a self-contain"
+              },
+              "start": {
+                "css": "p#abstract1\\.1",
+                "textOffset": 17
+              },
+              "version": 1
+            },
+            "endOffset": 43,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[1]",
+            "startOffset": 17,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[1]",
+            "text": "data compression paradigm,"
+          },
+          "text": "data compression paradigm,",
+          "url": "https://arxiv.org/html/2612.43157v1"
+        }
+      ],
+      "note": null,
+      "mindmap": null
     },
     {
       "url": "https://aws.amazon.com/tw/compare/the-difference-between-machine-learning-supervised-and-unsupervised/",
