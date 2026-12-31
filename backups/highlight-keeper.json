@@ -1,7 +1,7 @@
 {
   "type": "highlight-keeper-bulk",
   "version": 2,
-  "exportedAt": 1798697684857,
+  "exportedAt": 1798698584961,
   "pages": [
     {
       "url": "http://10.166.57.21:47194/workflow",
@@ -109805,7 +109805,7 @@
     },
     {
       "url": "https://openai.com/zh-Hant/research/index/",
-      "title": "Dreaming: Better memory for a more helpful ChatGPT | OpenAI",
+      "title": "OpenAI 研究 | OpenAI",
       "tags": [],
       "entries": [
         {
