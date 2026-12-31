@@ -1249,15 +1249,15 @@
           "note": "",
           "range": {
             "anchors": {
-              "createdAt": 1797905779739,
+              "createdAt": 1798696792022,
               "end": {
                 "css": "section.group\\/component-group.\\@container > div.\\@container.w-full > div.col-span-full.grid > div.max-w-container.\\@container:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(2) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
                 "textOffset": 30
               },
               "quote": {
                 "exact": "透過 Voyager 提供的第一個模型是 GPT-Ada",
-                "prefix": "Voyager 以迭代部署的原則為基礎。我們會運用從這些合作中學到的經驗，盡可能快速、安全地改進向所有人提供的模型。我們",
-                "suffix": "。雖然我們仍在探索 GPT-Ada 的能力，但它已在 OpenAI 內部帶來重大轉變。令我們驚訝的是，即使軟體已經過高度"
+                "prefix": "oyager 以迭代部署的原則為基礎。 我們會運用從這些合作中學到的經驗，盡可能快速、安全地改進向所有人提供的模型。我們",
+                "suffix": "。 雖然我們仍在探索 GPT-Ada 的能力，但這個模型已在 OpenAI 內部帶來重大轉變。 令我們驚訝的是，即使軟體"
               },
               "start": {
                 "css": "section.group\\/component-group.\\@container > div.\\@container.w-full > div.col-span-full.grid > div.max-w-container.\\@container:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(2) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
@@ -1266,9 +1266,9 @@
               "version": 1
             },
             "endOffset": 7,
-            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[2]/p[1]/strong[1]/text()[1]",
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[2]/p[1]/strong[1]/text()[1]",
             "startOffset": 2,
-            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[2]/p[1]/text()[1]",
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[2]/p[1]/text()[1]",
             "text": "透過 Voyager 提供的第一個模型是 GPT-Ada"
           },
           "text": "透過 Voyager 提供的第一個模型是 GPT-Ada",
@@ -1281,7 +1281,7 @@
           "note": "",
           "range": {
             "anchors": {
-              "createdAt": 1797905792464,
+              "createdAt": 1798696792023,
               "end": {
                 "css": "section#chip-design > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(2) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
                 "textOffset": 28
@@ -1289,7 +1289,7 @@
               "quote": {
                 "exact": "晶片設計能力是提升 AI 系統速度與效率最重要的關鍵之一",
                 "prefix": "程式最佳化動畫與遊戲開發機器人技術實體工程預測軟體工程安全性開放使用資訊你將發現什麼？01晶片設計從零開始打造突破性設計",
-                "suffix": "。我們先前曾展示⁠，模型如何協助改善我們第一款客製化推論晶片 Jalapeño，以及 AMD 的旗艦 GPU 與 CPU"
+                "suffix": "。 我們先前曾展示⁠，模型如何協助改善我們第一款客製化推論晶片 Jalapeño，以及 AMD 的旗艦 GPU 與 CP"
               },
               "start": {
                 "css": "section#chip-design > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(2) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
@@ -1298,9 +1298,9 @@
               "version": 1
             },
             "endOffset": 28,
-            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[1]/div[2]/div[2]/p[1]/text()[1]",
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[1]/div[2]/div[2]/p[1]/text()[1]",
             "startOffset": 0,
-            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[1]/div[2]/div[2]/p[1]/text()[1]",
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[1]/div[2]/div[2]/p[1]/text()[1]",
             "text": "晶片設計能力是提升 AI 系統速度與效率最重要的關鍵之一"
           },
           "text": "晶片設計能力是提升 AI 系統速度與效率最重要的關鍵之一",
@@ -1380,26 +1380,26 @@
           "note": "AI：工程師負責設定架構、限制與驗收標準。\n=> 人類角色轉向規格制定與品質驗證。",
           "range": {
             "anchors": {
-              "createdAt": 1797905973350,
+              "createdAt": 1798696792026,
               "end": {
                 "css": "section#software-engineering > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(10) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
                 "textOffset": 50
               },
               "quote": {
                 "exact": "工程師制定了初始設計、選擇測試，並要求引擎只能使用安全 Rust，不得使用標準函式庫或外部相依套件。",
-                "prefix": "，以降低防範惡意 JS 的成本；二是在任意暫停點建立執行階段狀態的快照，並進行細粒度的版本管理，以免需要重新產生程式碼。",
-                "suffix": "智慧體使用 GPT-Ada 分工合作、建構引擎並執行測試，期間只需工程師偶爾提供引導。工程師僅以 88 則訊息、共 2,"
+                "prefix": "行程式碼，降低防範惡意 JS 的成本；二是在任意暫停點建立執行階段狀態的快照，並進行細緻的版本管理，避免重新產生程式碼。",
+                "suffix": " 智慧體使用 GPT-Ada 分工合作、建構引擎並執行測試，期間只需工程師偶爾提供引導。 工程師僅以 88 則訊息、共 "
               },
               "start": {
-                "css": "section#software-engineering > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(9) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
-                "textOffset": 100
+                "css": "section#software-engineering > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(10) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 0
               },
               "version": 1
             },
             "endOffset": 50,
-            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[7]/div[2]/div[10]/p[1]/text()[1]",
-            "startOffset": 100,
-            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[7]/div[2]/div[9]/p[1]/text()[1]",
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[7]/div[2]/div[10]/p[1]/text()[1]",
+            "startOffset": 0,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[7]/div[2]/div[10]/p[1]/text()[1]",
             "text": "工程師制定了初始設計、選擇測試，並要求引擎只能使用安全 Rust，不得使用標準函式庫或外部相依套件。"
           },
           "text": "工程師制定了初始設計、選擇測試，並要求引擎只能使用安全 Rust，不得使用標準函式庫或外部相依套件。",
@@ -1413,26 +1413,26 @@
           "note": "AI：讓模型透過撰寫程式來操作及組合工具。\n例子：使用 JavaScript 呼叫多個 API 並處理結果。\n在本文：自行開發 JavaScript 引擎的主要應用背景。",
           "range": {
             "anchors": {
-              "createdAt": 1797905973350,
+              "createdAt": 1798696792027,
               "end": {
                 "css": "section#software-engineering > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(5) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0 > a.transition.ease-curve-a",
                 "textOffset": 7
               },
               "quote": {
                 "exact": "程式化工具呼叫",
-                "prefix": "體，打造複雜系統。為何嘗試完全客製化的解決方案在我們的產品中，模型可以撰寫 JavaScript 來呼叫工具。這通常稱為",
-                "suffix": "⁠(在新視窗中開啟)或程式碼模式。我們自 3 月起提供這項功能，並從 GPT-5.6 起將其設為模型的預設模式。雖然這對"
+                "prefix": "，打造複雜系統。為何嘗試完全客製化的解決方案在我們的產品中，模型可以撰寫 JavaScript 來呼叫工具。 這通常稱為",
+                "suffix": "⁠(在新視窗中開啟)或程式碼模式。 我們自 3 月起提供這項功能，並從 GPT-5.6 起將這項功能設為模型的預設模式。"
               },
               "start": {
                 "css": "section#software-engineering > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(5) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
-                "textOffset": 37
+                "textOffset": 38
               },
               "version": 1
             },
             "endOffset": 7,
-            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[7]/div[2]/div[5]/p[1]/a[1]/text()[1]",
-            "startOffset": 37,
-            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[7]/div[2]/div[5]/p[1]/text()[1]",
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[7]/div[2]/div[5]/p[1]/a[1]/text()[1]",
+            "startOffset": 38,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[7]/div[2]/div[5]/p[1]/text()[1]",
             "text": "程式化工具呼叫"
           },
           "text": "程式化工具呼叫",
@@ -1446,14 +1446,14 @@
           "note": "AI：衡量預測機率與實際結果差異的指標。\n例子：預測下雨機率 90%，結果沒下雨，誤差較大。\n在本文：用於評估模型的事件機率預測能力。",
           "range": {
             "anchors": {
-              "createdAt": 1797905973351,
+              "createdAt": 1798696792027,
               "end": {
                 "css": "div.relative.mt-3 > div.flex.w-full > div.grow > div.text-copy-secondary.text-caption > div.prose.prose-caption > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
                 "textOffset": 13
               },
               "quote": {
                 "exact": "Brier 分數",
-                "prefix": "界使用者特別肯定 GPT-Ada 在開放式研究問題上的能力：它能自主提出新穎且具影響力的想法，並持續深入探索。我們使用 ",
+                "prefix": "使用者特別肯定 GPT-Ada 在開放式研究問題上的能力：模型能自主提出新穎且具影響力的想法，並持續深入探索。我們使用 ",
                 "suffix": "衡量預測誤差，將預測機率與實際結果相比，並對信心十足卻預測錯誤的情況給予更重的懲罰。07軟體工程協調智慧體，依規格打造宏"
               },
               "start": {
@@ -1463,9 +1463,9 @@
               "version": 1
             },
             "endOffset": 13,
-            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[6]/div[2]/figure[1]/div[1]/div[1]/figcaption[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]/text()[1]",
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[6]/div[2]/figure[1]/div[1]/div[1]/figcaption[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]/text()[1]",
             "startOffset": 5,
-            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[6]/div[2]/figure[1]/div[1]/div[1]/figcaption[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]/text()[1]",
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[6]/div[2]/figure[1]/div[1]/div[1]/figcaption[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]/text()[1]",
             "text": "Brier 分數"
           },
           "text": "Brier 分數",
@@ -1512,26 +1512,26 @@
           "note": "AI：AI 可結合設計與物理模擬探索工程改良方案。\n=> 顯示研發潛力，但尚非實車驗證結果。",
           "range": {
             "anchors": {
-              "createdAt": 1797905973351,
+              "createdAt": 1798696792028,
               "end": {
                 "css": "section#physical-engineering > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(4) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
-                "textOffset": 171
+                "textOffset": 172
               },
               "quote": {
                 "exact": "在與 Mazda 的合作中，Voyager 的一個候選模型找到了一項設計，讓 CX-5 在模擬中的風阻降低 9.3%。",
-                "prefix": "⁠中所強調的，我們的模型現在能結合工程設計、模擬與智慧體協調，同時探索數十個迭代版本，並確保變更符合真實世界的物理原理。",
+                "prefix": "中所強調的，我們的模型現在能結合工程設計、模擬與智慧體協調，同時探索數十個迭代版本，並確保變更符合真實世界的物理原理。 ",
                 "suffix": "Diode 的 PCB Gym 基準測試⁠(在新視窗中開啟)用於測試電路板元件配置與佈線；在其中最困難的問題上，GPT-"
               },
               "start": {
                 "css": "section#physical-engineering > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(4) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
-                "textOffset": 112
+                "textOffset": 113
               },
               "version": 1
             },
-            "endOffset": 118,
-            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[5]/div[2]/div[4]/p[1]/text()[2]",
-            "startOffset": 59,
-            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[5]/div[2]/div[4]/p[1]/text()[2]",
+            "endOffset": 119,
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[5]/div[2]/div[4]/p[1]/text()[2]",
+            "startOffset": 60,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[5]/div[2]/div[4]/p[1]/text()[2]",
             "text": "在與 Mazda 的合作中，Voyager 的一個候選模型找到了一項設計，讓 CX-5 在模擬中的風阻降低 9.3%。"
           },
           "text": "在與 Mazda 的合作中，Voyager 的一個候選模型找到了一項設計，讓 CX-5 在模擬中的風阻降低 9.3%。",
@@ -1611,26 +1611,26 @@
           "note": "AI：模型產出的不是只有影片，而是可修改的場景。\n=> 生成結果可以直接融入既有動畫製作流程。",
           "range": {
             "anchors": {
-              "createdAt": 1797905973352,
+              "createdAt": 1798696792030,
               "end": {
                 "css": "section#animation-and-game-development > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(6) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
                 "textOffset": 40
               },
               "quote": {
                 "exact": "而且，由於底層場景可完全編輯，動畫師可以改變車外天氣，同時保留場景其餘部分不變。",
-                "prefix": "在安全帽面罩上移動。全部 12 條音軌都完全由程式碼生成。雨滴打在擋風玻璃上的聲音，正是來自畫面中被雨刷掃開的那些水滴。",
+                "prefix": "全帽面罩上移動。 全部 12 條音軌都完全由程式碼生成。 雨滴打在擋風玻璃上的聲音，正是來自畫面中被雨刷掃開的那些水滴。",
                 "suffix": "比較駕駛沿賽道行駛時，拉力賽車駕駛艙的線框網格與最終算圖。網格最終算圖拉力賽車行駛於濕滑林間道路的 3D 線框模型與完成"
               },
               "start": {
                 "css": "section#animation-and-game-development > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(5) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
-                "textOffset": 97
+                "textOffset": 99
               },
               "version": 1
             },
             "endOffset": 40,
-            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[3]/div[2]/div[6]/p[1]/text()[1]",
-            "startOffset": 97,
-            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[3]/div[2]/div[5]/p[1]/text()[1]",
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[3]/div[2]/div[6]/p[1]/text()[1]",
+            "startOffset": 99,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[3]/div[2]/div[5]/p[1]/text()[1]",
             "text": "而且，由於底層場景可完全編輯，動畫師可以改變車外天氣，同時保留場景其餘部分不變。"
           },
           "text": "而且，由於底層場景可完全編輯，動畫師可以改變車外天氣，同時保留場景其餘部分不變。",
@@ -1644,26 +1644,26 @@
           "note": "AI：軟體最佳化可能大幅降低推論硬體成本。\n=> 最大潛在降幅為 72%，但取決於生成速度要求。",
           "range": {
             "anchors": {
-              "createdAt": 1797905973353,
+              "createdAt": 1798696792031,
               "end": {
                 "css": "section#kernel-optimization > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(5) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
                 "textOffset": 85
               },
               "quote": {
                 "exact": "經 SemiAnalysis 驗證的基準測試顯示，視目標生成速度而定，GPT-Ada 的軟體可能將處理相同流量所需的硬體支出，從 1 億美元降至最低 2,800 萬美元。",
-                "prefix": "程式碼的執行速度。模型接著協調一組智慧體平行進行實驗，重寫 GPU 核心程式，並改變它們在各個 GPU 之間的排程方式。",
-                "suffix": "資料來源：SemiAnalysis在 AMD GPU 上，我們模型撰寫的 MI355x 程式碼，以每美元效能衡量，優於外"
+                "prefix": "行速度。 模型接著協調一組智慧體平行進行實驗，重寫 GPU 核心程式，並改變這些核心程式在各個 GPU 之間的排程方式。",
+                "suffix": "資料來源：SemiAnalysis在 AMD GPU 上，若以每美元效能衡量，我們模型撰寫的 MI355x 程式碼優於外"
               },
               "start": {
                 "css": "section#kernel-optimization > div.pdrLoW_readingBody:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(4) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
-                "textOffset": 122
+                "textOffset": 133
               },
               "version": 1
             },
             "endOffset": 85,
-            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[2]/div[2]/div[5]/p[1]/text()[1]",
-            "startOffset": 122,
-            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[2]/div[2]/div[4]/p[1]/text()[1]",
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[2]/div[2]/div[5]/p[1]/text()[1]",
+            "startOffset": 133,
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[2]/div[2]/div[4]/p[1]/text()[1]",
             "text": "經 SemiAnalysis 驗證的基準測試顯示，視目標生成速度而定，GPT-Ada 的軟體可能將處理相同流量所需的硬體支出，從 1 億美元降至最低 2,800 萬美元。"
           },
           "text": "經 SemiAnalysis 驗證的基準測試顯示，視目標生成速度而定，GPT-Ada 的軟體可能將處理相同流量所需的硬體支出，從 1 億美元降至最低 2,800 萬美元。",
@@ -1743,15 +1743,15 @@
           "note": "AI：一種開放標準的處理器指令集架構。\n例子：工程師可依相同指令集設計不同 CPU。\n在本文：用於驗證 AI 自主設計 CPU 的能力。",
           "range": {
             "anchors": {
-              "createdAt": 1797905973354,
+              "createdAt": 1798696792032,
               "end": {
                 "css": "h3#designing-an-out-of-order-risc-v-cpu-core-from-scratch",
                 "textOffset": 18
               },
               "quote": {
                 "exact": "RISC-V",
-                "prefix": "們使用 GPT-Ada 取得的最新成果顯示，AI 從零開始設計日益複雜晶片的能力，已來到轉捩點。從零開始設計亂序執行的 ",
-                "suffix": " CPU 核心在複雜的專有晶片設計工作中，GPT-Ada 解決了早期模型能力所不及的問題。為了呈現這項進展，我們擴充了先"
+                "prefix": "我們使用 GPT-Ada 取得的最新成果顯示，AI 從零開始設計日益複雜晶片的能力已來到轉捩點。從零開始設計亂序執行的 ",
+                "suffix": " CPU 核心在複雜的專有晶片設計工作中，GPT-Ada 解決了早期模型能力所不及的問題。 為了呈現這項進展，我們擴大了"
               },
               "start": {
                 "css": "h3#designing-an-out-of-order-risc-v-cpu-core-from-scratch",
@@ -1760,9 +1760,9 @@
               "version": 1
             },
             "endOffset": 18,
-            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[1]/div[2]/div[3]/h3[1]/text()[1]",
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[1]/div[2]/div[3]/h3[1]/text()[1]",
             "startOffset": 12,
-            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[1]/div[2]/div[3]/h3[1]/text()[1]",
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/div[4]/section[1]/div[2]/div[3]/h3[1]/text()[1]",
             "text": "RISC-V"
           },
           "text": "RISC-V",
@@ -1776,7 +1776,7 @@
           "note": "AI：此處指交由 GPU 執行的運算程式（Kernel）。\n例子：神經網路中的矩陣乘法運算。\n在本文：GPT-Ada 透過改寫程式提升 GPU 效率。",
           "range": {
             "anchors": {
-              "createdAt": 1797905973354,
+              "createdAt": 1798696792033,
               "end": {
                 "css": "div#visual-tour-cards > ul.grid.grid-cols-2 > li.pdrLoW_card.\\@lg\\:col-span-4:nth-of-type(2) > div.px-3.pt-3 > h3.text-h5.\\@max-sm\\:text-base\\/5 > a.transition.ease-curve-a",
                 "textOffset": 4
@@ -1793,9 +1793,9 @@
               "version": 1
             },
             "endOffset": 4,
-            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/section[2]/div[3]/ul[1]/li[2]/div[1]/h3[1]/a[1]/text()[1]",
+            "endXPath": "/html[1]/body[1]/div[1]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/section[2]/div[3]/ul[1]/li[2]/div[1]/h3[1]/a[1]/text()[1]",
             "startOffset": 2,
-            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/section[2]/div[3]/ul[1]/li[2]/span[1]/span[1]/text()[1]",
+            "startXPath": "/html[1]/body[1]/div[1]/div[1]/main[1]/article[1]/div[2]/div[1]/div[1]/div[1]/section[2]/div[3]/ul[1]/li[2]/span[1]/span[1]/text()[1]",
             "text": "核心程式"
           },
           "text": "核心程式",

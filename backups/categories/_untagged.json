@@ -87731,26 +87731,26 @@
           "note": "",
           "range": {
             "anchors": {
-              "createdAt": 1797407043134,
+              "createdAt": 1798696839767,
               "end": {
-                "css": "main#main > article.flex.min-w-0 > div.max-w-container.\\@container:nth-of-type(2) > div.max-w-container.\\@container:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(2) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
-                "textOffset": 121
+                "css": "main#main > article.flex.min-w-0 > div.max-w-container.\\@container:nth-of-type(2) > div.max-w-container.\\@container:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(4) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 127
               },
               "quote": {
                 "exact": "你可以透過 macOS 版 ChatGPT 桌面應用程式使用 Skydive",
-                "prefix": "化為實際操作。只要說出或輸入你的需求，就能看著它即時完成，速度達到 ChatGPT 現有電腦操作功能的 10 倍以上⁠。",
-                "suffix": "。透過 Skydive，你可以查看螢幕內容，並在桌面上的應用程式中點擊、輸入及瀏覽。你可以觀看它的操作，隨時提供回饋並調"
+                "prefix": "。只要說出或輸入需求，就能看著 Skydive 即時執行，速度達到 ChatGPT 現有電腦操作功能的 10 倍以上⁠。",
+                "suffix": "。透過 Skydive，你可以查看螢幕內容，並在桌面上的應用程式中點擊、輸入及瀏覽。你可以觀看 Skydive 的操作，"
               },
               "start": {
-                "css": "main#main > article.flex.min-w-0 > div.max-w-container.\\@container:nth-of-type(2) > div.max-w-container.\\@container:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(2) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
-                "textOffset": 83
+                "css": "main#main > article.flex.min-w-0 > div.max-w-container.\\@container:nth-of-type(2) > div.max-w-container.\\@container:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(4) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 89
               },
               "version": 1
             },
             "endOffset": 39,
-            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[2]/div[2]/p[1]/span[2]/text()[1]",
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[2]/div[4]/p[1]/span[2]/text()[1]",
             "startOffset": 1,
-            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[2]/div[2]/p[1]/span[2]/text()[1]",
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[2]/div[4]/p[1]/span[2]/text()[1]",
             "text": "你可以透過 macOS 版 ChatGPT 桌面應用程式使用 Skydive"
           },
           "text": "你可以透過 macOS 版 ChatGPT 桌面應用程式使用 Skydive",
@@ -87763,26 +87763,26 @@
           "note": "",
           "range": {
             "anchors": {
-              "createdAt": 1797407053087,
+              "createdAt": 1798696839768,
               "end": {
-                "css": "main#main > article.flex.min-w-0 > div.max-w-container.\\@container:nth-of-type(2) > div.max-w-container.\\@container:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(4) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
-                "textOffset": 43
+                "css": "main#main > article.flex.min-w-0 > div.max-w-container.\\@container:nth-of-type(2) > div.max-w-container.\\@container:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(6) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 41
               },
               "quote": {
                 "exact": "你負責創意決策，Skydive 負責執行",
-                "prefix": "向。以語音使用 Skydive 時，你只要開口，就能在電腦上執行任何任務。Skydive 的速度，讓工作跟得上你的思緒。",
-                "suffix": "。看著想法逐漸成形時，你隨時可以介入引導、微調，或轉向全新的方向。Skydive 也能在螢幕上疊加圖文，告訴你它正在做什"
+                "prefix": "回饋並調整方向。使用語音模式時，你只要開口下達指令，就能在電腦上執行任何任務。Skydive 讓工作速度跟得上你的思緒。",
+                "suffix": "。看著想法逐漸成形時，你隨時可以介入引導、微調，或轉向全新的方向。Skydive 也能在螢幕上疊加圖文，說明正在進行的操"
               },
               "start": {
-                "css": "main#main > article.flex.min-w-0 > div.max-w-container.\\@container:nth-of-type(2) > div.max-w-container.\\@container:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(4) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
-                "textOffset": 23
+                "css": "main#main > article.flex.min-w-0 > div.max-w-container.\\@container:nth-of-type(2) > div.max-w-container.\\@container:nth-of-type(2) > div.col-span-full.toc-visible\\:\\@md\\:col-start-2:nth-of-type(6) > p.mb-\\(--prose-body-margin-bottom\\,--spacing\\(6\\)\\).last\\:mb-0",
+                "textOffset": 21
               },
               "version": 1
             },
-            "endOffset": 43,
-            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[2]/div[4]/p[1]/span[1]/text()[1]",
-            "startOffset": 23,
-            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[2]/div[4]/p[1]/span[1]/text()[1]",
+            "endOffset": 41,
+            "endXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[2]/div[6]/p[1]/span[1]/text()[1]",
+            "startOffset": 21,
+            "startXPath": "/html[1]/body[1]/div[2]/div[1]/main[1]/article[1]/div[2]/div[2]/div[6]/p[1]/span[1]/text()[1]",
             "text": "你負責創意決策，Skydive 負責執行"
           },
           "text": "你負責創意決策，Skydive 負責執行",
