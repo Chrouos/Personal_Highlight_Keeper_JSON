@@ -4,6 +4,794 @@
   "category": "模型評測",
   "pages": [
     {
+      "url": "https://arxiv.org/html/2612.43157v1",
+      "title": "Data Compression via Coding Agents",
+      "tags": [
+        "資料壓縮",
+        "AI 代理人",
+        "大型語言模型",
+        "程式合成",
+        "模型評測",
+        "資訊理論"
+      ],
+      "entries": [
+        {
+          "color": "#fff5b8",
+          "createdAt": 1798685133662,
+          "id": "hk-1798685133624-33645",
+          "note": "",
+          "range": {
+            "anchors": {
+              "createdAt": 1798685133624,
+              "end": {
+                "css": "p#abstract1\\.1",
+                "textOffset": 43
+              },
+              "quote": {
+                "exact": "data compression paradigm,",
+                "prefix": "mail: leviathan@google.com\n\n\nAbstract\n    \nWe present a new ",
+                "suffix": " where an autonomous coding agent synthesizes a self-contain"
+              },
+              "start": {
+                "css": "p#abstract1\\.1",
+                "textOffset": 17
+              },
+              "version": 1
+            },
+            "endOffset": 43,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[1]",
+            "startOffset": 17,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[1]",
+            "text": "data compression paradigm,"
+          },
+          "text": "data compression paradigm,",
+          "url": "https://arxiv.org/html/2612.43157v1"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1798686278367,
+          "id": "hk-ai-preview-1798686278366-47136",
+          "kind": "passage",
+          "note": "AI：生成一次演算法，重複用於同類型的新檔案。\n=> 附錄初步驗證7個新檔案中有6個優於基準。",
+          "range": {
+            "anchors": {
+              "createdAt": 1798686278366,
+              "end": {
+                "css": "p#S5\\.SS0\\.SSS0\\.Px2\\.p1\\.1",
+                "textOffset": 1453
+              },
+              "quote": {
+                "exact": "Synthesizing a standalone codec once on an exemplar file and running it zero-shot (with zero LLM calls) on unseen files from the same family amortizes compression cost to near zero.",
+                "prefix": "g practical direction.\n(5) Reusable LLM-free domain codecs: ",
+                "suffix": " Appendix E presents initial verified results across three d"
+              },
+              "start": {
+                "css": "p#S5\\.SS0\\.SSS0\\.Px2\\.p1\\.1",
+                "textOffset": 1272
+              },
+              "version": 1
+            },
+            "endOffset": 182,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/section[2]/div[1]/p[1]/text()[7]",
+            "startOffset": 1,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/section[2]/div[1]/p[1]/text()[7]",
+            "text": "Synthesizing a standalone codec once on an exemplar file and running it zero-shot (with zero LLM calls) on unseen files from the same family amortizes compression cost to near zero."
+          },
+          "text": "Synthesizing a standalone codec once on an exemplar file and running it zero-shot (with zero LLM calls) on unseen files from the same family amortizes compression cost to near zero.",
+          "url": "https://arxiv.org/html/2612.43157v1"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1798686278367,
+          "id": "hk-ai-preview-1798686278367-81810",
+          "kind": "passage",
+          "note": "AI：AI 壓縮實際消耗更多的整體運算資源。\n=> 壓縮率的優勢不代表運算效率或成本也較佳。",
+          "range": {
+            "anchors": {
+              "createdAt": 1798686278367,
+              "end": {
+                "css": "p#S5\\.SS0\\.SSS0\\.Px1\\.p1\\.1",
+                "textOffset": 568
+              },
+              "quote": {
+                "exact": "Although we cap local host memory and time for both systems, our compressor calls a remote frontier LLM and therefore uses far more total compression compute than the single-host oracle.",
+                "prefix": " network traffic).\n(2) Compression-side hardware asymmetry: ",
+                "suffix": " However, under our fixed 4-hour (14,400 s), 32 GB RAM decom"
+              },
+              "start": {
+                "css": "p#S5\\.SS0\\.SSS0\\.Px1\\.p1\\.1",
+                "textOffset": 382
+              },
+              "version": 1
+            },
+            "endOffset": 187,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/section[1]/div[1]/p[1]/text()[4]",
+            "startOffset": 1,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[5]/section[1]/div[1]/p[1]/text()[4]",
+            "text": "Although we cap local host memory and time for both systems, our compressor calls a remote frontier LLM and therefore uses far more total compression compute than the single-host oracle."
+          },
+          "text": "Although we cap local host memory and time for both systems, our compressor calls a remote frontier LLM and therefore uses far more total compression compute than the single-host oracle.",
+          "url": "https://arxiv.org/html/2612.43157v1"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1798686278368,
+          "id": "hk-ai-preview-1798686278367-19665",
+          "kind": "term",
+          "note": "AI：同時考量描述規律的成本與剩餘資料的成本。\n例子：儲存簡短公式，再記錄公式無法解釋的部分。\n在本文：同時最小化解壓縮程式與剩餘資料的大小。",
+          "range": {
+            "anchors": {
+              "createdAt": 1798686278367,
+              "end": {
+                "css": "p#S4\\.p1\\.1",
+                "textOffset": 360
+              },
+              "quote": {
+                "exact": "Minimum Description Length",
+                "prefix": "gth |P||P| and residual payload |D||D| follows the two-part ",
+                "suffix": " principle (Rissanen, 1978; Grünwald, 2007). Levin’s univers"
+              },
+              "start": {
+                "css": "p#S4\\.p1\\.1",
+                "textOffset": 334
+              },
+              "version": 1
+            },
+            "endOffset": 48,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[4]/div[1]/p[1]/text()[9]",
+            "startOffset": 22,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[4]/div[1]/p[1]/text()[9]",
+            "text": "Minimum Description Length"
+          },
+          "text": "Minimum Description Length",
+          "url": "https://arxiv.org/html/2612.43157v1"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1798686278368,
+          "id": "hk-ai-preview-1798686278368-74848",
+          "kind": "passage",
+          "note": "AI：必須同時考量程式長度與剩餘資料大小。\n=> 規則本身也有儲存成本，並非越複雜越好。",
+          "range": {
+            "anchors": {
+              "createdAt": 1798686278368,
+              "end": {
+                "css": "p#S4\\.p1\\.1",
+                "textOffset": 277
+              },
+              "quote": {
+                "exact": "Jointly minimizing program length",
+                "prefix": "xx relative to UU (Kolmogorov, 1965; Li and Vitányi, 2019). ",
+                "suffix": " |P||P| and residual payload |D||D| follows the two-part Min"
+              },
+              "start": {
+                "css": "p#S4\\.p1\\.1",
+                "textOffset": 244
+              },
+              "version": 1
+            },
+            "endOffset": 35,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[4]/div[1]/p[1]/text()[7]",
+            "startOffset": 2,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[4]/div[1]/p[1]/text()[7]",
+            "text": "Jointly minimizing program length"
+          },
+          "text": "Jointly minimizing program length",
+          "url": "https://arxiv.org/html/2612.43157v1"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1798686278369,
+          "id": "hk-ai-preview-1798686278368-40963",
+          "kind": "passage",
+          "note": "AI：增加推理時間可以改善整體壓縮效果。\n=> Test-Time Compute 也能用於演算法搜尋。",
+          "range": {
+            "anchors": {
+              "createdAt": 1798686278368,
+              "end": {
+                "css": "p#S3\\.SS5\\.SSS0\\.Px1\\.p1\\.1",
+                "textOffset": 400
+              },
+              "quote": {
+                "exact": "Corpus compression rate improves monotonically from 1.69 bpb at 10 min to 0.83 bpb at 4 h",
+                "prefix": "xed budgets: 10 min, 30 min, 1 h, and 4 h (Figure 1, left).\n",
+                "suffix": ", dropping below 1 bpb and already beating the 4 h oracle af"
+              },
+              "start": {
+                "css": "p#S3\\.SS5\\.SSS0\\.Px1\\.p1\\.1",
+                "textOffset": 311
+              },
+              "version": 1
+            },
+            "endOffset": 98,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[3]/section[5]/section[1]/div[1]/p[1]/text()[5]",
+            "startOffset": 9,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[3]/section[5]/section[1]/div[1]/p[1]/text()[5]",
+            "text": "Corpus compression rate improves monotonically from 1.69 bpb at 10 min to 0.83 bpb at 4 h"
+          },
+          "text": "Corpus compression rate improves monotonically from 1.69 bpb at 10 min to 0.83 bpb at 4 h",
+          "url": "https://arxiv.org/html/2612.43157v1"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1798686278369,
+          "id": "hk-ai-preview-1798686278369-71439",
+          "kind": "passage",
+          "note": "AI：利用數學規律、資料結構與重複表示進行壓縮。\n=> 例如 osdb 可直接透過生成程式還原整份資料。",
+          "range": {
+            "anchors": {
+              "createdAt": 1798686278369,
+              "end": {
+                "css": "p#S3\\.SS4\\.p1\\.1",
+                "textOffset": 317
+              },
+              "quote": {
+                "exact": "Rather than relying solely on fixed byte-level statistics, synthesized decoders often exploit broader structure in the input file.",
+                "prefix": "main parsers, structural transforms, or custom compressors.\n",
+                "suffix": "\nWe briefly analyze four case studies (see Appendix K):\n\n1. "
+              },
+              "start": {
+                "css": "p#S3\\.SS4\\.p1\\.1",
+                "textOffset": 187
+              },
+              "version": 1
+            },
+            "endOffset": 248,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[3]/section[4]/div[1]/p[1]/text()[2]",
+            "startOffset": 118,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[3]/section[4]/div[1]/p[1]/text()[2]",
+            "text": "Rather than relying solely on fixed byte-level statistics, synthesized decoders often exploit broader structure in the input file."
+          },
+          "text": "Rather than relying solely on fixed byte-level statistics, synthesized decoders often exploit broader structure in the input file.",
+          "url": "https://arxiv.org/html/2612.43157v1"
+        },
+        {
+          "color": "#fff5b8",
+          "createdAt": 1798686278370,
+          "id": "hk-ai-preview-1798686278369-46094",
+          "kind": "passage",
+          "note": "AI：成功案例皆生成了額外的資料處理或壓縮方法。\n=> 改善並非單純來自更換現有壓縮工具。",
+          "range": {
+            "anchors": {
+              "createdAt": 1798686278369,
+              "end": {
+                "css": "p#S3\\.SS4\\.p1\\.1",
+                "textOffset": 186
+              },
+              "quote": {
+                "exact": "An audit of all winning archives confirms that none of the 42 winners merely wraps any standard codec: every win synthesizes domain parsers, structural transforms, or custom compressors.",
+                "prefix": "ve Analysis: Where Program Synthesis Excels and Struggles\n\n\n",
+                "suffix": "\nRather than relying solely on fixed byte-level statistics, "
+              },
+              "start": {
+                "css": "div#S3\\.SS4\\.p1",
+                "textOffset": 1
+              },
+              "version": 1
+            },
+            "endOffset": 117,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[3]/section[4]/div[1]/p[1]/text()[2]",
+            "startOffset": 1,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[3]/section[4]/div[1]/text()[1]",
+            "text": "An audit of all winning archives confirms that none of the 42 winners merely wraps any standard codec: every win synthesizes domain parsers, structural transforms, or custom compressors."
+          },
+          "text": "An audit of all winning archives confirms that none of the 42 winners merely wraps any standard codec: every win synthesizes domain parsers, structural transforms, or custom compressors.",
+          "url": "https://arxiv.org/html/2612.43157v1"
+        },
+        {
+          "color": "#dff2e0",
+          "createdAt": 1798686278370,
+          "id": "hk-ai-preview-1798686278370-87568",
+          "kind": "passage",
+          "note": "AI：整體壓縮大小比最佳工具組合再減少23.7%。\n=> 顯示自動設計演算法具有額外的壓縮空間。",
+          "range": {
+            "anchors": {
+              "createdAt": 1798686278370,
+              "end": {
+                "css": "span#S3\\.SS3\\.SSS0\\.Px1\\.p1\\.1\\.3",
+                "textOffset": 5
+              },
+              "quote": {
+                "exact": "Aggregate compressed size drops by 23.7%",
+                "prefix": "les (85.7%), and on 42 / 45 (93.3%) of files ≥25\\geq 25 KB.\n",
+                "suffix": " (39.0 MB →\\to 29.7 MB), mean per-file compression rate impr"
+              },
+              "start": {
+                "css": "p#S3\\.SS3\\.SSS0\\.Px1\\.p1\\.1",
+                "textOffset": 147
+              },
+              "version": 1
+            },
+            "endOffset": 5,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[3]/section[3]/section[1]/div[1]/p[1]/span[3]/text()[1]",
+            "startOffset": 5,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[3]/section[3]/section[1]/div[1]/p[1]/text()[4]",
+            "text": "Aggregate compressed size drops by 23.7%"
+          },
+          "text": "Aggregate compressed size drops by 23.7%",
+          "url": "https://arxiv.org/html/2612.43157v1"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1798686278370,
+          "id": "hk-ai-preview-1798686278370-52419",
+          "kind": "passage",
+          "note": "AI：比較基準是多種先進壓縮工具的最佳結果。\n=> 避免只挑選表現較弱的單一工具進行比較。",
+          "range": {
+            "anchors": {
+              "createdAt": 1798686278370,
+              "end": {
+                "css": "p#S3\\.SS2\\.p1\\.1",
+                "textOffset": 128
+              },
+              "quote": {
+                "exact": "For every file, the oracle selects the minimum compressed byte count across 18 leading codec families (50+ flag configurations).",
+                "prefix": "ed in Appendix L.\n\n\n\n\n3.2 Strong Per-File Oracle Baseline\n\n\n",
+                "suffix": "\nUnder our fixed resource limits, our baseline is at least a"
+              },
+              "start": {
+                "css": "div#S3\\.SS2\\.p1",
+                "textOffset": 1
+              },
+              "version": 1
+            },
+            "endOffset": 1,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[3]/section[2]/div[1]/p[1]/text()[2]",
+            "startOffset": 1,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[3]/section[2]/div[1]/text()[1]",
+            "text": "For every file, the oracle selects the minimum compressed byte count across 18 leading codec families (50+ flag configurations)."
+          },
+          "text": "For every file, the oracle selects the minimum compressed byte count across 18 leading codec families (50+ flag configurations).",
+          "url": "https://arxiv.org/html/2612.43157v1"
+        },
+        {
+          "color": "#ffe6cc",
+          "createdAt": 1798686278371,
+          "id": "hk-ai-preview-1798686278370-72903",
+          "kind": "passage",
+          "note": "AI：解壓縮本質上是在執行 AI 生成的程式。\n=> 必須隔離執行環境並確保還原結果一致。",
+          "range": {
+            "anchors": {
+              "createdAt": 1798686278370,
+              "end": {
+                "css": "p#S2\\.SS0\\.SSS0\\.Px3\\.p1\\.1",
+                "textOffset": 394
+              },
+              "quote": {
+                "exact": "Because synthesized decompressors execute arbitrary code, decompression requires sandboxing and a bit-exact runtime.",
+                "prefix": " no additional external dictionaries or pretrained weights.\n",
+                "suffix": " A portable deterministic runtime (such as WebAssembly) woul"
+              },
+              "start": {
+                "css": "p#S2\\.SS0\\.SSS0\\.Px3\\.p1\\.1",
+                "textOffset": 278
+              },
+              "version": 1
+            },
+            "endOffset": 183,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[2]/section[3]/div[1]/p[1]/text()[13]",
+            "startOffset": 67,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[2]/section[3]/div[1]/p[1]/text()[13]",
+            "text": "Because synthesized decompressors execute arbitrary code, decompression requires sandboxing and a bit-exact runtime."
+          },
+          "text": "Because synthesized decompressors execute arbitrary code, decompression requires sandboxing and a bit-exact runtime.",
+          "url": "https://arxiv.org/html/2612.43157v1"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1798686278371,
+          "id": "hk-ai-preview-1798686278371-71441",
+          "kind": "passage",
+          "note": "AI：透過探索、實作、驗證與改善反覆縮小檔案。\n=> 壓縮大小與還原正確性提供明確的最佳化依據。",
+          "range": {
+            "anchors": {
+              "createdAt": 1798686278371,
+              "end": {
+                "css": "p#S2\\.SS0\\.SSS0\\.Px1\\.p1\\.1",
+                "textOffset": 972
+              },
+              "quote": {
+                "exact": "Within this budget, the agent runs in a closed explore-prototype-verify-refine loop: it inspects the target file locally, tests structural or statistical hypotheses, writes a standalone decoder, verifies bit-exact reconstruction, and always retains its smallest verified archive.",
+                "prefix": "udget (we experimented with values between 10 min and 4 h).\n",
+                "suffix": "\nThe complete system prompt is given in Appendix A.\n\n\n\nDecom"
+              },
+              "start": {
+                "css": "p#S2\\.SS0\\.SSS0\\.Px1\\.p1\\.1",
+                "textOffset": 693
+              },
+              "version": 1
+            },
+            "endOffset": 614,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[2]/section[1]/div[1]/p[1]/text()[7]",
+            "startOffset": 335,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[2]/section[1]/div[1]/p[1]/text()[7]",
+            "text": "Within this budget, the agent runs in a closed explore-prototype-verify-refine loop: it inspects the target file locally, tests structural or statistical hypotheses, writes a standalone decoder, verifies bit-exact reconstruction, and always retains its smallest verified archive."
+          },
+          "text": "Within this budget, the agent runs in a closed explore-prototype-verify-refine loop: it inspects the target file locally, tests structural or statistical hypotheses, writes a standalone decoder, verifies bit-exact reconstruction, and always retains its smallest verified archive.",
+          "url": "https://arxiv.org/html/2612.43157v1"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1798686278371,
+          "id": "hk-ai-preview-1798686278371-92405",
+          "kind": "passage",
+          "note": "AI：讓 AI 分析資料並生成專屬解壓縮程式。\n=> 將壓縮問題轉換成尋找資料生成程式的問題。",
+          "range": {
+            "anchors": {
+              "createdAt": 1798686278371,
+              "end": {
+                "css": "p#S1\\.p2\\.1",
+                "textOffset": 329
+              },
+              "quote": {
+                "exact": "given an input file, a frontier coding agent inspects the data locally and outputs a compact, standalone decoder program that reproduces the file bit-for-bit.",
+                "prefix": " frame lossless compression as automatic program synthesis: ",
+                "suffix": "\nThe compressed size is the full size of that standalone rep"
+              },
+              "start": {
+                "css": "p#S1\\.p2\\.1",
+                "textOffset": 171
+              },
+              "version": 1
+            },
+            "endOffset": 160,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[2]/p[1]/text()[3]",
+            "startOffset": 2,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[2]/p[1]/text()[3]",
+            "text": "given an input file, a frontier coding agent inspects the data locally and outputs a compact, standalone decoder program that reproduces the file bit-for-bit."
+          },
+          "text": "given an input file, a frontier coding agent inspects the data locally and outputs a compact, standalone decoder program that reproduces the file bit-for-bit.",
+          "url": "https://arxiv.org/html/2612.43157v1"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1798686278372,
+          "id": "hk-ai-preview-1798686278372-12514",
+          "kind": "term",
+          "note": "AI：根據目標與限制，自動生成符合需求的程式。\n例子：根據一組數列，自動寫出生成數列的函式。\n在本文：用來生成每個檔案專屬的解壓縮程式。",
+          "range": {
+            "anchors": {
+              "createdAt": 1798686278371,
+              "end": {
+                "css": "em#S1\\.p2\\.1\\.1",
+                "textOffset": 27
+              },
+              "quote": {
+                "exact": "program synthesis",
+                "prefix": " Vitányi, 2019), we frame lossless compression as automatic ",
+                "suffix": ": given an input file, a frontier coding agent inspects the "
+              },
+              "start": {
+                "css": "em#S1\\.p2\\.1\\.1",
+                "textOffset": 10
+              },
+              "version": 1
+            },
+            "endOffset": 27,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[2]/p[1]/em[1]/text()[1]",
+            "startOffset": 10,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[2]/p[1]/em[1]/text()[1]",
+            "text": "program synthesis"
+          },
+          "text": "program synthesis",
+          "url": "https://arxiv.org/html/2612.43157v1"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1798686278372,
+          "id": "hk-ai-preview-1798686278372-19461",
+          "kind": "term",
+          "note": "AI：壓縮後仍能完整還原原始資料的技術。\n例子：ZIP 解壓縮後的檔案與原始檔案完全相同。\n在本文：所有有效壓縮結果皆須通過精確還原驗證。",
+          "range": {
+            "anchors": {
+              "createdAt": 1798686278372,
+              "end": {
+                "css": "p#S1\\.p2\\.1",
+                "textOffset": 138
+              },
+              "quote": {
+                "exact": "lossless compression",
+                "prefix": "onoff, 1964; Chaitin, 1966; Li and Vitányi, 2019), we frame ",
+                "suffix": " as automatic program synthesis: given an input file, a fron"
+              },
+              "start": {
+                "css": "p#S1\\.p2\\.1",
+                "textOffset": 118
+              },
+              "version": 1
+            },
+            "endOffset": 31,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[2]/p[1]/text()[2]",
+            "startOffset": 11,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[2]/p[1]/text()[2]",
+            "text": "lossless compression"
+          },
+          "text": "lossless compression",
+          "url": "https://arxiv.org/html/2612.43157v1"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1798686278372,
+          "id": "hk-ai-preview-1798686278372-71696",
+          "kind": "term",
+          "note": "AI：能完整生成某份資料的最短程式長度。\n例子：用迴圈生成一萬個數字，而非逐一儲存。\n在本文：作為壓縮目標，但未證明找到理論最短程式。",
+          "range": {
+            "anchors": {
+              "createdAt": 1798686278372,
+              "end": {
+                "css": "p#S1\\.p2\\.1",
+                "textOffset": 33
+              },
+              "quote": {
+                "exact": "Kolmogorov complexity",
+                "prefix": "his specialization can be done automatically.\n\n\nInspired by ",
+                "suffix": " (Kolmogorov, 1965; Solomonoff, 1964; Chaitin, 1966; Li and "
+              },
+              "start": {
+                "css": "p#S1\\.p2\\.1",
+                "textOffset": 12
+              },
+              "version": 1
+            },
+            "endOffset": 33,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[2]/p[1]/text()[1]",
+            "startOffset": 12,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[2]/p[1]/text()[1]",
+            "text": "Kolmogorov complexity"
+          },
+          "text": "Kolmogorov complexity",
+          "url": "https://arxiv.org/html/2612.43157v1"
+        },
+        {
+          "color": "#ece3fa",
+          "createdAt": 1798686278373,
+          "id": "hk-ai-preview-1798686278373-61229",
+          "kind": "passage",
+          "note": "AI：傳統壓縮主要利用資料中的統計關係。\n=> 資料背後的生成規律可能尚未被充分利用。",
+          "range": {
+            "anchors": {
+              "createdAt": 1798686278372,
+              "end": {
+                "css": "p#S1\\.p1\\.1",
+                "textOffset": 350
+              },
+              "quote": {
+                "exact": "Most modern compression techniques rely on statistical models",
+                "prefix": " redundant headers and indices, and cross-file duplication.\n",
+                "suffix": " (Ziv and Lempel, 1977; Cleary and Witten, 1984; Mahoney, 20"
+              },
+              "start": {
+                "css": "p#S1\\.p1\\.1",
+                "textOffset": 289
+              },
+              "version": 1
+            },
+            "endOffset": 350,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[1]/p[1]/text()[1]",
+            "startOffset": 289,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/section[1]/div[1]/p[1]/text()[1]",
+            "text": "Most modern compression techniques rely on statistical models"
+          },
+          "text": "Most modern compression techniques rely on statistical models",
+          "url": "https://arxiv.org/html/2612.43157v1"
+        },
+        {
+          "color": "#dfeefc",
+          "createdAt": 1798686278373,
+          "id": "hk-ai-preview-1798686278373-63535",
+          "kind": "term",
+          "note": "AI：從多種候選方案中挑出最佳結果的比較基準。\n例子：對同一檔案嘗試多種工具，選最小的結果。\n在本文：從18種壓縮工具家族中逐檔挑選最佳結果。",
+          "range": {
+            "anchors": {
+              "createdAt": 1798686278373,
+              "end": {
+                "css": "p#abstract1\\.1",
+                "textOffset": 325
+              },
+              "quote": {
+                "exact": "oracle",
+                "prefix": "d media, and new late-2026 files, our method beats a strong ",
+                "suffix": " that selects the best of 18 general-purpose and domain-spec"
+              },
+              "start": {
+                "css": "p#abstract1\\.1",
+                "textOffset": 319
+              },
+              "version": 1
+            },
+            "endOffset": 282,
+            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[2]",
+            "startOffset": 276,
+            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[2]",
+            "text": "oracle"
+          },
+          "text": "oracle",
+          "url": "https://arxiv.org/html/2612.43157v1"
+        }
+      ],
+      "note": {
+        "context": "核心觀點：讓 Coding Agent 主動找出資料背後的生成規律，再撰寫專屬的解壓縮程式，可以突破傳統統計式壓縮的限制。\n\n1. 傳統壓縮的問題\n傳統壓縮擅長找出 Byte 或 Token 之間的統計關係，卻不一定能理解資料背後的生成規則。\n例如一份由數學公式產生的資料，直接儲存公式可能比儲存大量數值更有效率。\n\n2. 讓 AI 自己設計壓縮演算法\nCoding Agent 分析原始檔案、尋找規律、撰寫解壓縮程式、驗證還原結果，再反覆改善。\n最終儲存的是 Header、解壓縮程式與剩餘資料，而非單純壓縮後的資料。\n解壓縮時不需要 LLM，但需要指定的執行環境。\n\n3. 實驗結果與模型能力\n研究使用 50 個檔案，包含 49 個真實檔案與 1 個隨機資料對照組。\n相較於從 18 種壓縮工具中逐檔挑選最佳結果，本文方法：\n- 在 42/49 個真實檔案勝出。\n- 整體壓縮後的大小減少 23.7%。\n- 整體解壓縮速度提升至 5.1 倍。\n- 14 個新檔案中有 12 個勝出。\n\n實驗也顯示，模型能力越強、探索時間越長，整體壓縮效果越好。\n其中 osdb 資料庫檔案因為生成規則被成功找出，從 10.09 MB 壓縮至 584 B。\n\n4. 成本與適用情境\n壓縮需要數分鐘至數小時的 LLM 推理，且實際運算資源遠高於傳統方法。\n適合長期備份、公開資料集等一次壓縮、多次使用的場景。\n不適合即時串流、小型檔案或缺乏可利用規律的資料。\n研究也初步證明，生成的壓縮演算法可以重複用於同類型檔案。\n\n延伸解讀：LLM 在此不是直接執行壓縮的模型，而是負責尋找與設計壓縮演算法的研究者。\n\n資料範圍：提供的文章在附錄 H 中途截斷，本導覽涵蓋完整正文與可見附錄。",
+        "formatVersion": 2,
+        "generatedAt": 1798686278459,
+        "guideHighlights": [
+          {
+            "color": "#ece3fa",
+            "extra": "",
+            "kind": "passage",
+            "reason": "傳統壓縮主要利用資料中的統計關係。\n=> 資料背後的生成規律可能尚未被充分利用。",
+            "source": "",
+            "text": "Most modern compression techniques rely on statistical models",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "讓 AI 分析資料並生成專屬解壓縮程式。\n=> 將壓縮問題轉換成尋找資料生成程式的問題。",
+            "source": "",
+            "text": "given an input file, a frontier coding agent inspects the data locally and outputs a compact, standalone decoder program that reproduces the file bit-for-bit.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "透過探索、實作、驗證與改善反覆縮小檔案。\n=> 壓縮大小與還原正確性提供明確的最佳化依據。",
+            "source": "",
+            "text": "Within this budget, the agent runs in a closed explore-prototype-verify-refine loop: it inspects the target file locally, tests structural or statistical hypotheses, writes a standalone decoder, verifies bit-exact reconstruction, and always retains its smallest verified archive.",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "解壓縮本質上是在執行 AI 生成的程式。\n=> 必須隔離執行環境並確保還原結果一致。",
+            "source": "",
+            "text": "Because synthesized decompressors execute arbitrary code, decompression requires sandboxing and a bit-exact runtime.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "比較基準是多種先進壓縮工具的最佳結果。\n=> 避免只挑選表現較弱的單一工具進行比較。",
+            "source": "",
+            "text": "For every file, the oracle selects the minimum compressed byte count across 18 leading codec families (50+ flag configurations).",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "整體壓縮大小比最佳工具組合再減少23.7%。\n=> 顯示自動設計演算法具有額外的壓縮空間。",
+            "source": "",
+            "text": "Aggregate compressed size drops by 23.7%",
+            "unavailable": false
+          },
+          {
+            "color": "#fff5b8",
+            "extra": "",
+            "kind": "passage",
+            "reason": "成功案例皆生成了額外的資料處理或壓縮方法。\n=> 改善並非單純來自更換現有壓縮工具。",
+            "source": "",
+            "text": "An audit of all winning archives confirms that none of the 42 winners merely wraps any standard codec: every win synthesizes domain parsers, structural transforms, or custom compressors.",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "利用數學規律、資料結構與重複表示進行壓縮。\n=> 例如 osdb 可直接透過生成程式還原整份資料。",
+            "source": "",
+            "text": "Rather than relying solely on fixed byte-level statistics, synthesized decoders often exploit broader structure in the input file.",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "增加推理時間可以改善整體壓縮效果。\n=> Test-Time Compute 也能用於演算法搜尋。",
+            "source": "",
+            "text": "Corpus compression rate improves monotonically from 1.69 bpb at 10 min to 0.83 bpb at 4 h",
+            "unavailable": false
+          },
+          {
+            "color": "#fff5b8",
+            "extra": "",
+            "kind": "passage",
+            "reason": "必須同時考量程式長度與剩餘資料大小。\n=> 規則本身也有儲存成本，並非越複雜越好。",
+            "source": "",
+            "text": "Jointly minimizing program length",
+            "unavailable": false
+          },
+          {
+            "color": "#ffe6cc",
+            "extra": "",
+            "kind": "passage",
+            "reason": "AI 壓縮實際消耗更多的整體運算資源。\n=> 壓縮率的優勢不代表運算效率或成本也較佳。",
+            "source": "",
+            "text": "Although we cap local host memory and time for both systems, our compressor calls a remote frontier LLM and therefore uses far more total compression compute than the single-host oracle.",
+            "unavailable": false
+          },
+          {
+            "color": "#dff2e0",
+            "extra": "",
+            "kind": "passage",
+            "reason": "生成一次演算法，重複用於同類型的新檔案。\n=> 附錄初步驗證7個新檔案中有6個優於基準。",
+            "source": "",
+            "text": "Synthesizing a standalone codec once on an exemplar file and running it zero-shot (with zero LLM calls) on unseen files from the same family amortizes compression cost to near zero.",
+            "unavailable": false
+          }
+        ],
+        "guideTerms": [
+          {
+            "color": "#dfeefc",
+            "explanation": "能完整生成某份資料的最短程式長度。\n例子：用迴圈生成一萬個數字，而非逐一儲存。\n在本文：作為壓縮目標，但未證明找到理論最短程式。",
+            "kind": "term",
+            "reason": "能完整生成某份資料的最短程式長度。\n例子：用迴圈生成一萬個數字，而非逐一儲存。\n在本文：作為壓縮目標，但未證明找到理論最短程式。",
+            "text": "Kolmogorov complexity",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "壓縮後仍能完整還原原始資料的技術。\n例子：ZIP 解壓縮後的檔案與原始檔案完全相同。\n在本文：所有有效壓縮結果皆須通過精確還原驗證。",
+            "kind": "term",
+            "reason": "壓縮後仍能完整還原原始資料的技術。\n例子：ZIP 解壓縮後的檔案與原始檔案完全相同。\n在本文：所有有效壓縮結果皆須通過精確還原驗證。",
+            "text": "lossless compression",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "根據目標與限制，自動生成符合需求的程式。\n例子：根據一組數列，自動寫出生成數列的函式。\n在本文：用來生成每個檔案專屬的解壓縮程式。",
+            "kind": "term",
+            "reason": "根據目標與限制，自動生成符合需求的程式。\n例子：根據一組數列，自動寫出生成數列的函式。\n在本文：用來生成每個檔案專屬的解壓縮程式。",
+            "text": "program synthesis",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "從多種候選方案中挑出最佳結果的比較基準。\n例子：對同一檔案嘗試多種工具，選最小的結果。\n在本文：從18種壓縮工具家族中逐檔挑選最佳結果。",
+            "kind": "term",
+            "reason": "從多種候選方案中挑出最佳結果的比較基準。\n例子：對同一檔案嘗試多種工具，選最小的結果。\n在本文：從18種壓縮工具家族中逐檔挑選最佳結果。",
+            "text": "oracle",
+            "unavailable": false
+          },
+          {
+            "color": "#dfeefc",
+            "explanation": "同時考量描述規律的成本與剩餘資料的成本。\n例子：儲存簡短公式，再記錄公式無法解釋的部分。\n在本文：同時最小化解壓縮程式與剩餘資料的大小。",
+            "kind": "term",
+            "reason": "同時考量描述規律的成本與剩餘資料的成本。\n例子：儲存簡短公式，再記錄公式無法解釋的部分。\n在本文：同時最小化解壓縮程式與剩餘資料的大小。",
+            "text": "Minimum Description Length",
+            "unavailable": false
+          }
+        ],
+        "model": "chatgpt-web",
+        "provider": "chatgpt",
+        "unlocatedHighlights": [],
+        "unlocatedTerms": [],
+        "url": "https://arxiv.org/html/2612.43157v1"
+      },
+      "mindmap": {
+        "generatedAt": 1798686278499,
+        "outline": "# Data Compression via Coding Agents\n- 研究背景\n  - 傳統統計式壓縮\n    - 局部資料關聯\n    - 缺乏全域規律建模\n  - Kolmogorov complexity\n    - 最短資料生成程式\n- 核心方法\n  - Coding Agent\n    - 分析原始資料\n    - 探索生成規律\n    - 撰寫解壓縮程式\n    - 驗證並反覆改善\n  - .kolm 檔案格式\n    - Header\n    - Decoder\n    - Payload\n  - 解壓縮環境\n    - 不需要 LLM\n    - Sandbox 隔離\n    - SHA-256 驗證\n- 實驗設計與結果\n  - 50 個測試檔案\n    - 標準壓縮資料集\n    - 真實世界資料\n    - 未見過的新資料\n    - 隨機資料對照組\n  - Oracle 比較基準\n    - 18 種壓縮工具家族\n    - 逐檔挑選最佳結果\n  - 整體效能\n    - 42/49 個檔案勝出\n    - 壓縮大小減少23.7%\n    - 解壓縮速度5.1倍\n  - 成功案例\n    - osdb：還原生成規則\n    - nci：消除重複表示\n    - mozilla：二進位建模\n    - dickens：文字結構建模\n    - APK/PDF：巢狀資料拆解\n  - Scaling\n    - 推理時間\n    - 模型能力\n    - 多次執行的穩定性\n- 相關理論\n  - 最短程式描述\n  - Minimum Description Length\n  - 統計與神經網路壓縮\n  - 結構感知壓縮\n- 限制\n  - 壓縮成本與延遲\n  - 運算資源不對稱\n  - 小檔案額外負擔\n  - 高熵資料難以壓縮\n  - 執行環境相依性\n- 未來方向\n  - 有損壓縮\n  - 共享先驗知識\n  - Agent Harness 改善\n  - 更強模型與本地模型\n  - 可重複使用的壓縮器\n    - 同類型檔案遷移\n    - 不需再次呼叫 LLM",
+        "title": "Data Compression via Coding Agents"
+      },
+      "readingDesk": {
+        "cards": [
+          {
+            "collapsed": false,
+            "id": "article-context",
+            "text": "",
+            "type": "context",
+            "x": 1339.32,
+            "y": 104.629
+          }
+        ],
+        "updatedAt": 1798686689902,
+        "version": 1
+      }
+    },
+    {
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
       "title": "隆重介紹 Gemini 4 Carbon",
       "tags": [

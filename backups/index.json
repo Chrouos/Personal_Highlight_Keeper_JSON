@@ -8,7 +8,7 @@
       "tag": null,
       "untagged": true,
       "file": "categories/_untagged.json",
-      "pageCount": 699
+      "pageCount": 698
     },
     {
       "tag": "人工智慧",
@@ -18,7 +18,7 @@
     {
       "tag": "大型語言模型",
       "file": "categories/大型語言模型.json",
-      "pageCount": 18
+      "pageCount": 19
     },
     {
       "tag": "多模態模型",
@@ -38,17 +38,17 @@
     {
       "tag": "模型評測",
       "file": "categories/模型評測.json",
+      "pageCount": 12
+    },
+    {
+      "tag": "AI 代理人",
+      "file": "categories/AI 代理人.json",
       "pageCount": 11
     },
     {
       "tag": "系統設計",
       "file": "categories/系統設計.json",
       "pageCount": 11
-    },
-    {
-      "tag": "AI 代理人",
-      "file": "categories/AI 代理人.json",
-      "pageCount": 10
     },
     {
       "tag": "延遲優化",
@@ -246,6 +246,11 @@
       "pageCount": 1
     },
     {
+      "tag": "程式合成",
+      "file": "categories/程式合成.json",
+      "pageCount": 1
+    },
+    {
       "tag": "簡報生成",
       "file": "categories/簡報生成.json",
       "pageCount": 1
@@ -266,8 +271,18 @@
       "pageCount": 1
     },
     {
+      "tag": "資料壓縮",
+      "file": "categories/資料壓縮.json",
+      "pageCount": 1
+    },
+    {
       "tag": "資料庫",
       "file": "categories/資料庫.json",
+      "pageCount": 1
+    },
+    {
+      "tag": "資訊理論",
+      "file": "categories/資訊理論.json",
       "pageCount": 1
     },
     {

@@ -16978,47 +16978,6 @@
       "mindmap": null
     },
     {
-      "url": "https://arxiv.org/html/2612.43157v1",
-      "title": "Data Compression via Coding Agents",
-      "tags": [],
-      "entries": [
-        {
-          "color": "#fff5b8",
-          "createdAt": 1798685133662,
-          "id": "hk-1798685133624-33645",
-          "note": "",
-          "range": {
-            "anchors": {
-              "createdAt": 1798685133624,
-              "end": {
-                "css": "p#abstract1\\.1",
-                "textOffset": 43
-              },
-              "quote": {
-                "exact": "data compression paradigm,",
-                "prefix": "mail: leviathan@google.com\n\n\nAbstract\n    \nWe present a new ",
-                "suffix": " where an autonomous coding agent synthesizes a self-contain"
-              },
-              "start": {
-                "css": "p#abstract1\\.1",
-                "textOffset": 17
-              },
-              "version": 1
-            },
-            "endOffset": 43,
-            "endXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[1]",
-            "startOffset": 17,
-            "startXPath": "/html[1]/body[1]/div[2]/div[2]/article[1]/div[2]/p[1]/text()[1]",
-            "text": "data compression paradigm,"
-          },
-          "text": "data compression paradigm,",
-          "url": "https://arxiv.org/html/2612.43157v1"
-        }
-      ],
-      "note": null,
-      "mindmap": null
-    },
-    {
       "url": "https://aws.amazon.com/tw/compare/the-difference-between-machine-learning-supervised-and-unsupervised/",
       "title": "監督式與非監督式學習 - 機器學習演算法之間的區別 - AWS",
       "tags": [],
